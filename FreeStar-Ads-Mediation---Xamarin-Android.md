@@ -16,11 +16,11 @@ FreeStar Ads Mediation provides support for Xamarin Android in C# by providing t
 </table>
 
 <h2>Getting Started</h2>
-Start displaying FreeStar Ads in your Xamarin app today by following the steps below.
+Start displaying FreeStar Ads in your Xamarin app today by following the simple steps below.
 
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working Xamarin app running on an Android device.  Creating your Xamarin app is beyond the scope of FreeStar and this document.  This document will only focus on how to integrate the ads for Android.
+• Before we begin, you must have a working Xamarin app running on an Android device.  This document will not show how to create a Xamarin app for Android as that would be beyond the scope of FreeStar Ads Mediation.
 
 • Your Xamarin app must target <code>MonoAndroid 9.0 or higher</code>.
 
@@ -46,7 +46,7 @@ In Visual Studio, INSTALL the following NuGet packages:
 <tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
 </table>
 
-<h2>Initialization</h2>
+<h2>FreeStar Initialization</h2>
 
 In the <code>onCreate</code> of your starting Activity:
 
@@ -114,7 +114,7 @@ bannerAd.LoadAd(adRequest); //Note: you may pass an optional "placement" string 
 </pre>
 
 Next, you will receive <code>OnBannerAdLoaded</code> of your <code>IBannerAdListener</code>.
-Here is <i>example</i> implementation:
+Here is an <i>example</i> implementation:
 
 <pre>
 public void OnBannerAdLoaded(View bannerAdView, string placement)
