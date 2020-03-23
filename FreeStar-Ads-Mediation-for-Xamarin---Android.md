@@ -16,8 +16,10 @@ Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
 </table>
 
 <h2>Requirements</h2>
-* Xamarin App:  Before we begin, you must have a working Xamarin app running on an Android device.  Creating a Xamarin app is beyond the scope of FreeStar and this document.
-* Your Xamarin app must target MonoAndroid 9.0 or higher.
+
+• Before we begin, you must have a working Xamarin app running on an Android device.  Creating your Xamarin app is beyond the scope of FreeStar and this document.  This document will only focus on how to integrate the ads.
+
+• Your Xamarin app must target <code>MonoAndroid 9.0 or higher</code>.
 
 <h2>NuGet Dependencies</h2>
 In Visual Studio, INSTALL the following NuGet packages:
