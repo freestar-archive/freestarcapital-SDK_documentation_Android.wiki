@@ -6,6 +6,8 @@ This document describes how to integrate the FreeStar SDK into your native Andro
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
+<h2>Supported Ad Partners</h2>
+
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
