@@ -113,16 +113,16 @@ bannerAd.LoadAd(adRequest); //Note: you may pass an optional "placement" string 
 Next, you will receive <code>OnBannerAdLoaded</code> of your <code>IBannerAdListener</code>.
 Here is <i>example</i> implementation:
 
-<i>Note: <code>bannerAdContainer</code> (below) is a container view of a sample app and NOT part of the FreeStar SDK.</i>
+<i>Note: <code>bannerAdContainer</code> (below) is a view that contains the FreeStar ad view and is NOT part of the FreeStar SDK.</i>
 
 <pre>
-public void OnBannerAdLoaded(View banner, string placement)
+public void OnBannerAdLoaded(View bannerAdView, string placement)
 {
-    BannerAd ad = (BannerAd)banner;
+    BannerAd ad = (BannerAd)bannerAdView;
     if (ad.AdSize == AdSize.Banner32050)
     {
         bannerAdContainer.RemoveAllViews();
-        bannerAdContainer.AddView(banner);
+        bannerAdContainer.AddView(bannerAdView);
     }
 }
 </pre>
