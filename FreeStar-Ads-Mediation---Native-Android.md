@@ -171,7 +171,7 @@ the <strong>Activity Context</strong> since some of the ad providers require it.
 public class MyActivity extends AppCompatActivity {
 
     private static final String API_KEY = "XqjhRR";   //Feel free to use this test key for now!
-    private LVDOAdRequest adRequest;
+    private AdRequest adRequest;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -252,16 +252,11 @@ When the banner ad is ready, the <strong>onBannerAdLoaded</strong> callback will
 <pre>
     @Override
     public void onBannerAdLoaded(View bannerAd, String placement) {
-        //Note: Placement will be null if not specified in the original loadAd request.
-        
-        if (view.getParent() != null) {
-            if (view.getParent() instanceof ViewGroup) {
-                ((ViewGroup)view.getParent()).removeView(view);
-            }
-        }
 
+        //Note: Placement will be null if not specified in the original loadAd request.
         ((ViewGroup) findViewById(R.id.banner_container)).removeAllViews();
-        ((ViewGroup) findViewById(R.id.banner_container)).addView(view);        
+        ((ViewGroup) findViewById(R.id.banner_container)).addView(bannerAd);
+   
     }
 </pre>
 
