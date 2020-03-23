@@ -56,6 +56,11 @@ FreeStarAds.Init(this, "XqjhRR"); //Use our test key
 
 How to display full screen Interstitial ads:
 
+First, implement the <code>IInterstitialAdListener</code> interface. 
+<blockquote>
+<i>Note: How to implement an interface in C# is beyond the scope of this document.</i>
+</blockquote>
+
 <pre>
 InterstitialAd interstitialAd = new InterstitialAd( [YOUR Parent Activity] , [YOUR IInterstitialAdListener] );
 
