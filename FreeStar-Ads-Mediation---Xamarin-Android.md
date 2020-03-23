@@ -1,3 +1,5 @@
+FreeStar Ads Mediation provides support for Xamarin Android in C# by providing the necessary NuGet packages.
+
 <h2>Supported Ad Partners</h2>
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
