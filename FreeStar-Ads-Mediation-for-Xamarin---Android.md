@@ -20,7 +20,7 @@ Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
 * Your Xamarin app must target MonoAndroid 9.0 or higher.
 
 <h2>NuGet Dependencies</h2>
-INSTALL the following nuget packages:
+In Visual Studio, INSTALL the following NuGet packages:
 <table>
 <tr><td>NuGet Package Name</td><td>Version</td></tr>
 <tr><td>Xamarin.Android.Support.Compat</td><td>28.0.0.3</td></tr>
