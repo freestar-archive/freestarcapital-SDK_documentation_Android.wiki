@@ -16,7 +16,7 @@ FreeStar Ads Mediation provides support for Xamarin Android in C# by providing t
 </table>
 
 <h2>Getting Started</h2>
-Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
+Start displaying FreeStar Ads in your Xamarin app today by following the steps below.
 
 <h2>Requirements</h2>
 
