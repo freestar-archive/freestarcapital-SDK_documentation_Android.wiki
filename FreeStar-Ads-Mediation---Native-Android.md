@@ -26,6 +26,9 @@ This document describes how to integrate the FreeStar SDK into your native Andro
   <tr>  <td>Vungle</td> <td>6.4.11</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
 </table>
 
+<h2>Getting Started</h2>
+Follow the simple steps below to start monetizing with FreeStar Ads in your native Android app today!
+
 <h2>Project Setup</h2>
 
 Your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a> should have the following:
