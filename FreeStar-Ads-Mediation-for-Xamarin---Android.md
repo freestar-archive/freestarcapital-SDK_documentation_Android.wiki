@@ -1,1 +1,44 @@
-Currently under construction...
+<h2>Getting Started</h2>
+Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
+
+<h2>Supported Ad Partners</h2>
+<table>
+  <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
+  
+  <tr>  <td>AdColony</td> <td>4.1.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AppLovin</td> <td>9.8.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  
+  <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+</table>
+
+<h2>Requirements</h2>
+* Xamarin App:  Before we begin, you must have a working Xamarin app running on an Android device.  Creating a Xamarin app is beyond the scope of FreeStar and this document.
+* Your Xamarin app must target MonoAndroid 9.0 or higher.
+
+<h2>NuGet Dependencies</h2>
+INSTALL the following nuget packages:
+<table>
+<tr><td>NuGet Package Name</td><td>Version</td></tr>
+<tr><td>Xamarin.Android.Support.Compat</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.Core.UI</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.Fragment</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.Annotations</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.VersionedParcelable</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.v4</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.Android.Support.Media.Compat</td><td>28.0.0.3</td></tr>
+<tr><td>Xamarin.GooglePlayServices.Ads</td><td>71.1720.1</td></tr>
+<tr><td>xam.android.freestar_ads</td><td>3.2.2</td></tr>
+<tr><td>xam.android.freestar_adcolony_adapter</td><td>4.1.2</td></tr>
+<tr><td>xam.android.freestar_admob_adapter</td><td>17.2.0</td></tr>
+<tr><td>xam.android.freestar_amazon_adapter</td><td>5.9.0</td></tr>
+<tr><td>xam.android.freestar_applovin_adapter</td><td>9.8.5</td></tr>
+<tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0</td></tr>
+<tr><td>xam.android.freestar_criteo_adapter</td><td>3.4.0</td></tr>
+<tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
+</table>
+
+
