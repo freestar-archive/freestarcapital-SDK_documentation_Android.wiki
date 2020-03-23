@@ -1,6 +1,3 @@
-<h2>Getting Started</h2>
-Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
-
 <h2>Supported Ad Partners</h2>
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -15,9 +12,12 @@ Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
   <tr>  <td>Unity Ads</td> <td>3.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
 </table>
 
+<h2>Getting Started</h2>
+Integrating FreeStar Ads Mediation into your Xamarin app for Android is easy.
+
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working Xamarin app running on an Android device.  Creating your Xamarin app is beyond the scope of FreeStar and this document.  This document will only focus on how to integrate the ads.
+• Before we begin, you must have a working Xamarin app running on an Android device.  Creating your Xamarin app is beyond the scope of FreeStar and this document.  This document will only focus on how to integrate the ads for Android.
 
 • Your Xamarin app must target <code>MonoAndroid 9.0 or higher</code>.
 
@@ -43,4 +43,29 @@ In Visual Studio, INSTALL the following NuGet packages:
 <tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
 </table>
 
+<h2>Initialization</h2>
 
+In the <code>onCreate</code> of your starting Activity:
+
+<pre>
+FreeStarAds.EnableTestAds(true);  //set 'false' for production
+FreeStarAds.Init(this, "XqjhRR"); //Use our test key
+</pre>
+
+<h2>Interstitial Ads</h2>
+
+How to display full screen interstitial ads:
+
+<pre>
+InterstitialAd interstitialAd = new InterstitialAd(<code>YOUR Parent Activity</code>, <code>YOUR IInterstitialAdListener</code>);
+
+AdRequest adRequest = new AdRequest(<code>YOUR Parent Activity</code>);
+
+interstitialAd.LoadAd(adRequest);  //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
+</pre>
+
+When you receive <code>OnInterstitialLoaded</code> from your <code>IInterstitialAdListener</code>, you may show the ad:
+
+<pre>
+interstitialAd.Show();
+</pre>
