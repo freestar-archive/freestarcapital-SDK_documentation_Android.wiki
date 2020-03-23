@@ -49,7 +49,7 @@ In the <code>onCreate</code> of your starting Activity:
 
 <pre>
 FreeStarAds.EnableTestAds(true);  //set 'false' for production
-FreeStarAds.Init(this, "XqjhRR"); //Use our test key
+FreeStarAds.Init( [YOUR PARENT ACTIVITY], "XqjhRR"); //Use our test key
 </pre>
 
 <h2>Interstitial Ads</h2>
@@ -79,6 +79,11 @@ interstitialAd.Show();
 
 How to display full screen Rewarded ads:
 
+First, implement the <code>IRewardedAdListener</code> interface. 
+<blockquote>
+<i>Note: How to implement an interface in C# is beyond the scope of this document.</i>
+</blockquote>
+
 <pre>
 RewardedAd rewardedAd = new RewardedAd ( [YOUR Parent Activity] , [YOUR IRewardedAdListener] );
 
@@ -98,6 +103,26 @@ rewardedAd.Show();
 How to display Banner ads:
 
 <pre>
-
+AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
+BannerAd bannerAd = new BannerAd( [YOUR PARENT ACTIVITY] );
+bannerAd.AdSize = AdSize.Banner32050;  //For MREC size, use AdSize.MediumRectangle300250
+bannerAd.SetBannerAdListener( [YOUR IBannerAdListener] );
+bannerAd.LoadAd(adRequest); //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
 </pre>
 
+Next, you will receive <code>OnBannerAdLoaded</code> of your <code>IBannerAdListener</code>.
+Here is <i>example</i> implementation:
+
+<i>Note: <code>bannerAdContainer</code> (below) is a container view of a sample app and NOT part of the FreeStar SDK.</i>
+
+<pre>
+public void OnBannerAdLoaded(View banner, string placement)
+{
+    BannerAd ad = (BannerAd)banner;
+    if (ad.AdSize == AdSize.Banner32050)
+    {
+        bannerAdContainer.RemoveAllViews();
+        bannerAdContainer.AddView(banner);
+    }
+}
+</pre>
