@@ -127,3 +127,6 @@ public void OnBannerAdLoaded(View bannerAdView, string placement)
     }
 }
 </pre>
+
+<h2>Sample Reference App</h2>
+Finally, we have a <a href="https://www.dropbox.com/s/w0gkshlj3e23g4v/fs_sample.zip?dl=1">Sample Reference Xamarin Android app</a>.  Please use for reference purposes only as the Visual Studio project <i>will NOT build or compile</i> on your local machine.
