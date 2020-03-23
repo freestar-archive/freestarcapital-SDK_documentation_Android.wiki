@@ -123,7 +123,7 @@ public void OnBannerAdLoaded(View bannerAdView, string placement)
     if (ad.AdSize == AdSize.Banner32050)
     {
         YOUR_AdContainer.RemoveAllViews();
-        YOUR_AdContainer.AddView(bannerAdView);
+        YOUR_AdContainer.AddView(bannerAdView); //FreeStar ad will be displayed now
     }
 }
 </pre>
