@@ -254,6 +254,8 @@ When the banner ad is ready, the <strong>onBannerAdLoaded</strong> callback will
     public void onBannerAdLoaded(View bannerAd, String placement) {
 
         //Note: Placement will be null if not specified in the original loadAd request.
+        //'banner_container' is your ad container
+
         ((ViewGroup) findViewById(R.id.banner_container)).removeAllViews();
         ((ViewGroup) findViewById(R.id.banner_container)).addView(bannerAd);
    
