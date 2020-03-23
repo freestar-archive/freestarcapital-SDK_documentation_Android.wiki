@@ -54,12 +54,12 @@ FreeStarAds.Init(this, "XqjhRR"); //Use our test key
 
 <h2>Interstitial Ads</h2>
 
-How to display full screen interstitial ads:
+How to display full screen Interstitial ads:
 
 <pre>
-InterstitialAd interstitialAd = new InterstitialAd(<code>YOUR Parent Activity</code>, <code>YOUR IInterstitialAdListener</code>);
+InterstitialAd interstitialAd = new InterstitialAd( [YOUR Parent Activity] , [YOUR IInterstitialAdListener] );
 
-AdRequest adRequest = new AdRequest(<code>YOUR Parent Activity</code>);
+AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
 
 interstitialAd.LoadAd(adRequest);  //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
 </pre>
@@ -69,3 +69,30 @@ When you receive <code>OnInterstitialLoaded</code> from your <code>IInterstitial
 <pre>
 interstitialAd.Show();
 </pre>
+
+<h2>Rewarded Ads</h2>
+
+How to display full screen Rewarded ads:
+
+<pre>
+RewardedAd rewardedAd = new RewardedAd ( [YOUR Parent Activity] , [YOUR IRewardedAdListener] );
+
+AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
+
+rewardedAd.LoadAd(adRequest);  //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
+</pre>
+
+When you receive <code>OnRewardedVideoLoaded</code> from your <code>IRewardedAdListener</code>, you may show the ad:
+
+<pre>
+rewardedAd.Show();
+</pre>
+
+<h2>Banner Ads</h2>
+
+How to display Banner ads:
+
+<pre>
+
+</pre>
+
