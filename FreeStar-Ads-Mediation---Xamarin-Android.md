@@ -40,7 +40,7 @@ In Visual Studio, INSTALL the following NuGet packages:
 <tr><td>xam.android.freestar_adcolony_adapter</td><td>4.1.2</td></tr>
 <tr><td>xam.android.freestar_admob_adapter</td><td>17.2.0</td></tr>
 <tr><td>xam.android.freestar_amazon_adapter</td><td>5.9.0</td></tr>
-<tr><td>xam.android.freestar_applovin_adapter</td><td>9.8.4.2</td></tr>
+<tr><td>xam.android.freestar_applovin_adapter</td><td>9.11.4.5</td></tr>
 <tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0</td></tr>
 <tr><td>xam.android.freestar_criteo_adapter</td><td>3.4.0</td></tr>
 <tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
