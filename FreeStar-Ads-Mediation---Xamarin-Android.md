@@ -52,15 +52,15 @@ Please add the following meta-data tags to the <code>Application</code> tag of t
 <i>Note: The Google and AppLovin values below are non-production values.</i>
 
 <pre>
-    <meta-data
+    &lt;meta-data
         android:name="com.google.android.gms.ads.APPLICATION_ID"
-        android:value="ca-app-pub-3940256099942544~3347511713"/>
+        android:value="ca-app-pub-3940256099942544~3347511713"/&gt;
 
-    <meta-data
+    &lt;meta-data
         android:name="applovin.sdk.key"
-        android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" />
+        android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
 
-    <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+    &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
 </pre>
 
 
