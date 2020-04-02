@@ -128,6 +128,10 @@ dependencies {
 
 <h3>AndroidManifest.xml</h3>
 
+<blockquote>
+Note: The values will be different for your final production build.
+</blockquote>
+
 <pre>
 Within the application tag of your AndroidManifest.xml, make sure to add
 
