@@ -1,3 +1,5 @@
+<a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Change-Log">Change Log</a>
+
 FreeStar provides an effective ad mediation solution.  The FreeStar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
 This document describes how to integrate the FreeStar SDK into your native Android app quickly and easily.  This repo is a fully integrated Android sample app.  Feel free to clone it, open with Android Studio and run it on a device.
 
