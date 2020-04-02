@@ -1,8 +1,14 @@
 4/1/2020 - Native Android
-freestar 3.2.2:  previous version 3.2.1.  Simplified AdRequest methods by removing cumbersome enums and replacing with primitives; making the core sdk more portable with other platforms.  Previous integrations utilizing affected methods will encounter these protocol breaking changes, but the necessary adjustments are trivial.
-freestar-adcolony-adapter 4.1.1.1:  previous version 4.1.1. Conforms to the core changes.
-freestar-mopub-adapter 5.8.0.1: previous version 5.8.0. Conforms to the core changes.
-freestar-applovin-adapter  9.11.6: previous version 9.8.5.  Upgraded from AppLovin 5.8.0 sdk.  Requires adding applovin app id to <code>AndroidManifest.xml</code>
-freestar-facebook-adapter 5.8.0: previous version 4.9.  Upgraded from Facebook Audience Network sdk 4.9 to 5.8.0.
-freestar-admob-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
-freestar-google-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
+* freestar 3.2.2:  previous version 3.2.1.  Simplified AdRequest methods by removing cumbersome enums and replacing with primitives; making the core sdk more portable with other platforms.  Previous integrations utilizing affected methods will encounter these protocol breaking changes, but the necessary adjustments are trivial.
+
+* freestar-adcolony-adapter 4.1.1.1:  previous version 4.1.1. Conforms to the core changes.
+
+* freestar-mopub-adapter 5.8.0.1: previous version 5.8.0. Conforms to the core changes.
+
+* freestar-applovin-adapter  9.11.6: previous version 9.8.5.  Upgraded from AppLovin 5.8.0 sdk.  Requires adding applovin app id to <code>AndroidManifest.xml</code>
+
+* freestar-facebook-adapter 5.8.0: previous version 4.9.  Upgraded from Facebook Audience Network sdk 4.9 to 5.8.0.
+
+* freestar-admob-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
+
+* freestar-google-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
