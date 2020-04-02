@@ -12,3 +12,5 @@
 * freestar-admob-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
 
 * freestar-google-adapter 17.2.0.1: previous version 17.0.2. Conforms to the core changes.
+
+* Tapjoy - was previously using Tapjoy 12.2.1.  Now can use Tapjoy 12.4.2.
