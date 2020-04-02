@@ -142,6 +142,10 @@ Within the application tag of your AndroidManifest.xml, make sure to add
             
    &lt;/application&gt;
 
+       &lt;meta-data
+            android:name="applovin.sdk.key"
+            android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
+
 </pre>
 
 See the <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml">AndroidManifest.xml</a>:
