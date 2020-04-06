@@ -1,4 +1,4 @@
-FreeStar Ads Mediation provides support for Xamarin Android in C# by providing the necessary NuGet packages.
+Freestar Ads Mediation provides support for Xamarin Android in C# by providing the necessary NuGet packages.
 
 <h2>Supported Ad Partners</h2>
 <i>Note: The supported list for Xamarin may differ from our Native Android</i>
@@ -16,11 +16,11 @@ FreeStar Ads Mediation provides support for Xamarin Android in C# by providing t
 </table>
 
 <h2>Getting Started</h2>
-Start displaying FreeStar Ads in your Xamarin app today by following the simple steps below.
+Start displaying Freestar Ads in your Xamarin app today by following the simple steps below.
 
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working Xamarin app running on an Android device.  This document will not show how to create a Xamarin app for Android as that would be beyond the scope of FreeStar Ads Mediation.
+• Before we begin, you must have a working Xamarin app running on an Android device.  This document will not show how to create a Xamarin app for Android as that would be beyond the scope of Freestar Ads Mediation.
 
 • Your Xamarin app must target <code>MonoAndroid 9.0 or higher</code>.
 
@@ -64,7 +64,7 @@ Please add the following meta-data tags to the <code>Application</code> tag of t
 </pre>
 
 
-<h2>FreeStar Initialization</h2>
+<h2>Freestar Initialization</h2>
 
 In the <code>onCreate</code> of your starting Activity:
 
