@@ -1,7 +1,7 @@
 <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Change-Log">Change Log</a>
 
-FreeStar provides an effective ad mediation solution.  The FreeStar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
-This document describes how to integrate the FreeStar SDK into your native Android app quickly and easily.  This repo is a fully integrated Android sample app.  Feel free to clone it, open with Android Studio and run it on a device.
+Freestar provides an effective ad mediation solution.  The Freestar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
+This document describes how to integrate the Freestar SDK into your native Android app quickly and easily.  This repo is a fully integrated Android sample app.  Feel free to clone it, open with Android Studio and run it on a device.
 
 <blockquote>
   Note: You can remotely toggle on/off any of the following ad providers as you see fit using our web dashboard.  
@@ -29,7 +29,7 @@ This document describes how to integrate the FreeStar SDK into your native Andro
 </table>
 
 <h2>Getting Started</h2>
-Follow the simple steps below to start monetizing with FreeStar Ads in your native Android app today!
+Follow the simple steps below to start monetizing with Freestar Ads in your native Android app today!
 
 <h2>Project Setup</h2>
 
@@ -87,7 +87,7 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/bui
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
-    //begin FreeStar
+    //begin Freestar
     implementation 'com.freestar.android.ads:freestar:3.2.2'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.1'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.11.6'
@@ -161,21 +161,21 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
 
 <h3>GDPR Support</h3>
 
-FreeStar is GDPR-ready and supports the IAB Standards for GDPR compliance.
+Freestar is GDPR-ready and supports the IAB Standards for GDPR compliance.
 
 Use the following simple api in conjunction with your existing Consent Management Provider.  If you do not have a CMP solution, that’s ok, too!  Our mediation sdk will detect if the user is in the EU and automatically apply GDPR actions to the ad request.  So, by default, you do not have to do any extra work to use our sdk in a GDPR-compliant fashion.
 
 <pre>
 // Save GDPR consent string
-FreeStarAds.setGDPR(Context context, boolean isSubjectToGDPR, String iabConsentString);
+FreestarAds.setGDPR(Context context, boolean isSubjectToGDPR, String iabConsentString);
 
 // Indicates if the device is subject to GDPR by checking device locale.  No network required!
-FreeStarAds.isSubjectToGDPR(Context context);
+FreestarAds.isSubjectToGDPR(Context context);
 </pre>
 
-<h2>Initialize FreeStar</h2>
+<h2>Initialize Freestar</h2>
 
-FreeStar must be initialized in the <b>onCreate</b> of your Activity and must be initialized with
+Freestar must be initialized in the <b>onCreate</b> of your Activity and must be initialized with
 the <strong>Activity Context</strong> since some of the ad providers require it.
 
 <pre>
@@ -245,7 +245,7 @@ does not result in a fill.  Please see the <a href="https://github.com/freestarc
 
 <h2>Banner Ad</h2>
 
-FreeStar supports <strong>300x250</strong> and <strong>320x50</strong> banner ad formats and allows you to
+Freestar supports <strong>300x250</strong> and <strong>320x50</strong> banner ad formats and allows you to
 control the refresh intervals remotely.
 
 <pre>
