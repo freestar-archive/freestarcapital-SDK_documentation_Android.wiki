@@ -120,7 +120,7 @@ When you receive <code>OnRewardedVideoLoaded</code> from your <code>IRewardedAdL
 
 <pre>
 /*
-  Secret is any arbitrary string you want to identify the reward with. e.g. "12345678"
+  Secret is any arbitrary string you want to identify the reward with. e.g. "12345678".  Cannot be blank.
   User - can be the username of the user trying to obtain the reward; may be blank or null.
   Coin - the name of the type of reward. e.g. gold coin;  may be blank or null.
   30 - the amount of the reward in string.  may be blank or null.
