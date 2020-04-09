@@ -12,6 +12,7 @@ Freestar Ads Mediation provides support for Xamarin Android in C# by providing t
   
   <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Facebook Ads</td> <td>5.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
 </table>
 
@@ -36,13 +37,15 @@ In Visual Studio, INSTALL the following NuGet packages:
 <tr><td>Xamarin.Android.Support.v4</td><td>28.0.0.3</td></tr>
 <tr><td>Xamarin.Android.Support.Media.Compat</td><td>28.0.0.3</td></tr>
 <tr><td>Xamarin.GooglePlayServices.Ads</td><td>71.1720.1</td></tr>
-<tr><td>xam.android.freestar_ads</td><td>3.2.2</td></tr>
-<tr><td>xam.android.freestar_adcolony_adapter</td><td>4.1.2</td></tr>
-<tr><td>xam.android.freestar_admob_adapter</td><td>17.2.0</td></tr>
+<tr><td>Xamarin.Facebook.AudienceNetwork.Android</td><td>5.+</td></tr>
+<tr><td>xam.android.freestar_ads</td><td>3.2.2.2</td></tr>
+<tr><td>xam.android.freestar_adcolony_adapter</td><td>4.1.2.1</td></tr>
+<tr><td>xam.android.freestar_admob_adapter</td><td>17.2.0.1</td></tr>
 <tr><td>xam.android.freestar_amazon_adapter</td><td>5.9.0</td></tr>
-<tr><td>xam.android.freestar_applovin_adapter</td><td>9.11.4.5</td></tr>
-<tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0</td></tr>
+<tr><td>xam.android.freestar_applovin_adapter</td><td>9.11.6.1</td></tr>
+<tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0.1</td></tr>
 <tr><td>xam.android.freestar_criteo_adapter</td><td>3.4.0</td></tr>
+<tr><td>xam.android.freestar_facebook_adapter</td><td>5.8.0</td></tr>
 <tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
 </table>
 
