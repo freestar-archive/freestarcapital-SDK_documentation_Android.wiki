@@ -120,12 +120,12 @@ When you receive <code>OnRewardedVideoLoaded</code> from your <code>IRewardedAdL
 
 <pre>
 /*
-  Secret is any arbitrary string you want to identify the reward with. e.g. "12345678".  Cannot be blank.
-  User - can be the username of the user trying to obtain the reward; may be blank or null.
-  Coin - the name of the type of reward. e.g. gold coin;  may be blank or null.
-  30 - the amount of the reward in string.  may be blank or null.
+  Secret:  Any arbitrary string you want to identify the reward by. e.g. "12345678".  Cannot be blank.
+  User Name:  Can be the username of the user trying to obtain the reward; may be blank or null.
+  Coin:  The name of the type of reward. e.g. gold coin;  may be blank or null.
+  30:  The amount of the reward in string.  may be blank or null.
 */
-rewardedAd.ShowRewardAd("mysecret", "User", "Gold Coins", "30");
+rewardedAd.ShowRewardAd("mysecret", "MyUsername", "Gold Coins", "30");
 </pre>
 
 <h2>Banner Ads</h2>
