@@ -173,15 +173,18 @@ FreestarAds.setGDPR(Context context, boolean isSubjectToGDPR, String iabConsentS
 FreestarAds.isSubjectToGDPR(Context context);
 </pre>
 
-<h2>Initialize Freestar</h2>
+<h2>Initialize Freestar Ads</h2>
 
 Freestar Ads must be initialized before you start requesting ads.
 
 <pre>
-        //May be application or activity context
+        //You may use application or activity context
         adRequest = new AdRequest(context);
         adRequest.addCustomTargeting("some target", "my value"); //optional
         FreeStarAds.init(context, API_KEY, adRequest);
+
+        //If you do not have custom targeting parameters, then you
+        //can just call FreeStarAds.init(context, API_KEY)
 
 </pre>
 
