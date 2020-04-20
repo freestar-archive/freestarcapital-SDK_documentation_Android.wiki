@@ -1,10 +1,13 @@
+4/20/2020 - Freestar Native Android
+* freestar 3.2.3: Ads sdk initialization can now take any Context.  Previously, initialization required Activity.  AdRequest now allows adding custom targeting parameters.  These will be passed along to the Google Ads Manager mediation adapter.
+
 4/8/2020 - Freestar Xamarin Android
 * Added Facebook Ads
 * Ingest changes from Freestar Native Android from 4/1/2020
 * Freestar Xamarin Sample updated
 
 4/1/2020 - Freestar Native Android
-* freestar 3.2.2:  previous version 3.2.1.  Core changes. Simplified AdRequest methods by removing cumbersome enums and replacing with primitives; this will make the core sdk more portable with other platforms.  Previous integrations utilizing affected methods will encounter these protocol breaking changes, but the necessary adjustments are trivial.
+* freestar 3.2.2:  Simplified AdRequest methods by removing cumbersome enums and replacing with primitives; this will make the core sdk more portable with other platforms.  Previous integrations utilizing affected methods will encounter these protocol breaking changes, but the necessary adjustments are trivial.
 
 * freestar-adcolony-adapter 4.1.1.1:  previous version 4.1.1. Conforms to the core changes.
 
