@@ -175,31 +175,20 @@ FreestarAds.isSubjectToGDPR(Context context);
 
 <h2>Initialize Freestar</h2>
 
-Freestar must be initialized in the <b>onCreate</b> of your Activity and must be initialized with
-the <strong>Activity Context</strong> since some of the ad providers require it.
+Freestar Ads must be initialized before you start requesting ads.
 
 <pre>
-public class MyActivity extends AppCompatActivity {
+        //May be application or activity context
+        adRequest = new AdRequest(context);
+        adRequest.addCustomTargeting("some target", "my value"); //optional
+        FreeStarAds.init(context, API_KEY, adRequest);
 
-    private static final String API_KEY = "XqjhRR";   //Feel free to use this test key for now!
-    private AdRequest adRequest;
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-
-        adRequest = new LVDOAdRequest(this);
-        FreeStarAds.init(this, API_KEY);
-    }   
-
-}
 </pre>
 
 <h2>Interstitial Ad</h2>
 
 <pre>
-InterstitialAd interstitialAd = new InterstitialAd(this, this); //Requires Activity for context
+InterstitialAd interstitialAd = new InterstitialAd(this, this); //Requires Activity context
 interstitialAd.loadAd(adRequest);
 
 //You can also load associated to a placement as follows
