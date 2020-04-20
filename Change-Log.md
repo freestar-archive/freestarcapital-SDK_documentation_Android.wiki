@@ -1,5 +1,9 @@
 4/20/2020 - Freestar Native Android
 * freestar 3.2.3: Ads sdk initialization can now take any Context.  Previously, initialization required Activity.  AdRequest now allows adding custom targeting parameters.  These will be passed along to the Google Ads Manager mediation adapter.
+* freestar-adcolony-adapter 4.1.4.1: Updated to AdColony 4.1.4 sdk.  Initialize AdColony with application, not activity.
+* freestar-criteo-adapter 3.4.0.1: Initialize Criteo with application, not activity.
+* freestar-google-adapter 17.2.0.2: Utilize custom targeting parameters.
+* freestar-unity-adapter 3.4.2.1: Initialize UnityAds sdk at time of ad request since UnityAds can only be initialized via Activity.
 
 4/8/2020 - Freestar Xamarin Android
 * Added Facebook Ads
