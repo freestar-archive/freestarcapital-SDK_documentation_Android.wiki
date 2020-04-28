@@ -1,6 +1,7 @@
-4/28/2020 - Freestar Native Android
+4/28/2020 - Freestar Native Android and Freestar Xamarin
 * freestar facebook adapter 5.8.0.1 - fixed interstitial crash when receiving ad fill from facebook
 Please use: implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.1'
+Uploaded nuget package for Xamarin as well.
 
 4/20/2020 - Freestar Native Android
 * freestar 3.2.3: Ads sdk initialization can now take any Context.  Previously, initialization required Activity.  AdRequest now allows adding custom targeting parameters.  These will be passed along to the Google Ads Manager mediation adapter.
