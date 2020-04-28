@@ -1,3 +1,7 @@
+4/28/2020 - Freestar Native Android
+* freestar facebook adapter 5.8.0.1 - fixed interstitial crash when receiving ad fill from facebook
+Please use: implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.1'
+
 4/20/2020 - Freestar Native Android
 * freestar 3.2.3: Ads sdk initialization can now take any Context.  Previously, initialization required Activity.  AdRequest now allows adding custom targeting parameters.  These will be passed along to the Google Ads Manager mediation adapter.
 * freestar-adcolony-adapter 4.1.4.1: Updated to AdColony 4.1.4 sdk.  Initialize AdColony with application, not activity.
