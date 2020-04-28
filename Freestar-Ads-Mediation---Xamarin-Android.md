@@ -45,7 +45,7 @@ In Visual Studio, INSTALL the following NuGet packages:
 <tr><td>xam.android.freestar_applovin_adapter</td><td>9.11.6.1</td></tr>
 <tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0.1</td></tr>
 <tr><td>xam.android.freestar_criteo_adapter</td><td>3.4.0</td></tr>
-<tr><td>xam.android.freestar_facebook_adapter</td><td>5.8.0</td></tr>
+<tr><td>xam.android.freestar_facebook_adapter</td><td>5.8.0.1</td></tr>
 <tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
 </table>
 
