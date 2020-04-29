@@ -1,4 +1,5 @@
 4/29/2020 - Freestar applovin adapter 9.11.6.1 - enable applovin small banner ads (320x50)
+            Same adapter available as a NuGet package for Xamarin 9.11.6.2 https://www.nuget.org/packages/xam.android.freestar_applovin_adapter/9.11.6.2
 
 4/28/2020 - Freestar Native Android and Freestar Xamarin
 * freestar facebook adapter 5.8.0.1 - fixed interstitial crash when receiving ad fill from facebook
