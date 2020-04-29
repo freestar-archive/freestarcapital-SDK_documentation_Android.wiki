@@ -98,7 +98,7 @@ dependencies {
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.1'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.4.11'
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.1'
-    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.4.2'
+    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.8.0.1'
 
     implementation 'com.applovin:applovin-sdk:9.11.6'
