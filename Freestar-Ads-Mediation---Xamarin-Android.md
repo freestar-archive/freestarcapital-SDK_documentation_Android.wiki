@@ -156,6 +156,6 @@ public void OnBannerAdLoaded(View bannerAdView, string placement)
 </pre>
 
 <h2>Sample Reference App</h2>
-Please see the <code>Xamarin_Android_Sample</code> subfolder under https://github.com/freestarcapital/SDK_documentation_Android
+Please see the <code>Xamarin_Android_Sample</code> subfolder under <a href="https://github.com/freestarcapital/SDK_documentation_Android">this repo</a>
 
 Open using Microsoft Visual Studio
