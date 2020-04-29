@@ -90,7 +90,7 @@ dependencies {
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:3.2.3'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.1'
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.11.6'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.11.6.1'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.1'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.2'
