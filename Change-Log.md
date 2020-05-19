@@ -1,3 +1,8 @@
+## 5/19/2020
+  **Features**
+  - Mopub 5.12.0 from Mopub 5.8.0
+  - Must increase minimum Android SDK from 17 to 19
+
 ## 4/29/2020
   **Features**
   - Enable applovin small banner ads (320x50)
