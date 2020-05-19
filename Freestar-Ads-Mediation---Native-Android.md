@@ -41,6 +41,8 @@ android {
 
     defaultConfig {
 
+        minSdkVersion 19
+
         // ... existing settings ...
     
         multiDexEnabled true
