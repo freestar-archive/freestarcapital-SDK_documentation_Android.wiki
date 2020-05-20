@@ -1,3 +1,7 @@
+## 5/20/2020
+  **Bug Fixes**
+  - 3.2.4: Fixed crash when using non-Activity context in BannerAd
+
 ## 5/19/2020
   **Features**
   - Mopub 5.12.0 from Mopub 5.8.0
