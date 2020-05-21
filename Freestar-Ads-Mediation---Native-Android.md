@@ -18,7 +18,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AppLovin</td> <td>9.11.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
-  <tr>  <td>Facebook</td> <td>5.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   
@@ -109,7 +109,7 @@ dependencies {
         exclude group: 'com.android.support'
         exclude group: 'com.google.code.gson', module: 'gson'
     }
-    implementation('com.facebook.android:audience-network-sdk:5.8.0') {
+    implementation('com.facebook.android:audience-network-sdk:5.9.0') {
         exclude group: 'com.google.android.exoplayer'
         exclude group: 'com.google.android.gms'
         exclude group: 'com.android.support'
