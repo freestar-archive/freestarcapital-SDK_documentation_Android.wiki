@@ -1,4 +1,7 @@
 ## 5/20/2020
+  **Features**
+  - Approved for Facebook SDK 5.9.0
+
   **Bug Fixes**
   - 3.2.4: Fixed crash when using non-Activity context in BannerAd
 
