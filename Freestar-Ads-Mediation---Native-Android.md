@@ -196,7 +196,8 @@ Freestar Ads allows for custom targeting parameters that will be sent to our Goo
 
 <pre>
         adRequest = new AdRequest(context);
-        adRequest.addCustomTargeting("some target", "my value"); //optional
+        adRequest.addCustomTargeting("target1", "value1"); //optional
+        adRequest.addCustomTargeting("target2", "value2"); //optional
 </pre>
 
 <h2>Interstitial Ad</h2>
