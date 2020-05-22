@@ -190,6 +190,15 @@ Freestar Ads must be initialized before you start requesting ads.
 
 </pre>
 
+<h2>Custom Targeting</h2>
+
+Freestar Ads allows for custom targeting parameters that will be sent to our Google Ads Manager adapter.
+
+<pre>
+        adRequest = new AdRequest(context);
+        adRequest.addCustomTargeting("some target", "my value"); //optional
+</pre>
+
 <h2>Interstitial Ad</h2>
 
 <pre>
