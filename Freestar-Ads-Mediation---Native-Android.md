@@ -21,6 +21,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google IMA SDK</td> <td>3.11.2</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -95,7 +96,7 @@ dependencies {
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.11.6.1'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.1'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.2'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.3'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.1'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.2'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.4.11'
