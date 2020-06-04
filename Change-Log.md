@@ -1,3 +1,7 @@
+## 5/28/2020
+  **Features**
+  - Google Ads Manager adapter: preroll supports custom targeting parameters
+
 ## 5/20/2020
   **Features**
   - Approved for Facebook SDK 5.9.0
