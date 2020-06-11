@@ -1,3 +1,7 @@
+## 6/11/2020
+  **Bug Fixes**
+  - 5.9.0.1 Amazon ads adapter - fixed bug in the Amazon ads SDK where it was calling setCookie in WebView across multiple instances too many times and causing many devices to ANR.
+
 ## 5/28/2020
   **Features**
   - Google Ads Manager adapter: preroll supports custom targeting parameters
