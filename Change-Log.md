@@ -1,3 +1,7 @@
+## 6/26/2020
+  **Bug Fixes**
+  - 3.2.5 freestar (core) - fixed preroll ads where 300x250 preroll size was not reporting data properly.
+
 ## 6/11/2020
   **Bug Fixes**
   - 5.9.0.1 Amazon ads adapter - fixed bug in the Amazon ads SDK where it was calling setCookie in WebView across multiple instances too many times and causing many devices to ANR.
