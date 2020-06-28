@@ -165,7 +165,7 @@ FreestarReactBridge.loadRewardAd(null);
 <h3>Small Banner Ad 320x50</h3>
 
 <pre>
-      <BannerAd
+      &lt;BannerAd
          style={{width: 320, height: 50}}    //Do not use other values besides 320 and 50 for small banner
          requestOptions={
             {
@@ -181,13 +181,13 @@ FreestarReactBridge.loadRewardAd(null);
          }
          onBannerAdLoaded={someBannerLoadedHandler}
          onBannerAdFailedToLoad={someBannerFailedHandler}
-      />
+      /&gt;
 </pre>
 
 <h3>Medium Rectangle Banner Ad 300x250 - MREC</h3>
 
 <pre>
-      <BannerAd
+      &lt;BannerAd
          style={{width: 300, height: 250}}    //Do not use other values besides 300 and 250 for mrec banner
          requestOptions={
             {
@@ -203,7 +203,7 @@ FreestarReactBridge.loadRewardAd(null);
          }
          onBannerAdLoaded={someBannerLoadedHandler}
          onBannerAdFailedToLoad={someBannerFailedHandler}
-      />
+      /&gt;
 </pre>
 
 Please have a look at our sample code to see how it all works: <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React_Native_Android_Sample/AwesomeProject/App.js">App.js</a>
