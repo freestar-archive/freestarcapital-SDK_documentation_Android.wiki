@@ -15,7 +15,7 @@ Open the Android native build project using Android Studio.  It is located in <b
 
 Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Native-Android">Native Android Project Setup Guide here</a>, which is modification of the <b>build.gradle</b> and <b>AndroidManifest.xml</b> 
 
-After making the changes to build.gradle and AndroidManifest.xml, return to here.  It should not take very long.
+After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
 
 <h2>Install our npm package</h2>
 
