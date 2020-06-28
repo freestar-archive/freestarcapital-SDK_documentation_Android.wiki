@@ -155,7 +155,7 @@ FreestarReactBridge.subscribeToRewardCallbacks((eventName, rewardName = '', rewa
    });
 </pre>
 
-To load an interstitial ad:
+To load a Rewarded ad:
 
 <pre>
 //In this case, we use the default placement, so we pass null for the placement name.
