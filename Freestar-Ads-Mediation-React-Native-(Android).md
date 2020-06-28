@@ -11,7 +11,7 @@ Start displaying Freestar Ads in your existing React Native app running on Andro
 
 <h2>Modify Android Project</h2>
 
-Open the Android native build project using Android Studio.  It is located in <b><your project>/android</b> folder.
+Open the Android native build project using Android Studio.  It is located in <b>[your react project]/android</b> folder.
 
 Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Native-Android">Native Android Project Setup Guide here</a>, which is modification of the <b>build.gradle</b> and <b>AndroidManifest.xml</b> 
 
@@ -29,9 +29,9 @@ npm i 'freestar-plugin-react'
 
 <b>Manually copy</b> 3 java files:
 <pre> 
-<your react project>/node_modules/freestar-plugin-react/android/FreestarReactPackage.java
-<your react project>/node_modules/freestar-plugin-react/android/FreestarReactBridge.java
-<your react project>/node_modules/freestar-plugin-react/android/FreestarBannerAdViewManager.java
+[your react project]/node_modules/freestar-plugin-react/android/FreestarReactPackage.java
+[your react project]/node_modules/freestar-plugin-react/android/FreestarReactBridge.java
+[your react project]/node_modules/freestar-plugin-react/android/FreestarBannerAdViewManager.java
 </pre>
 
 to the same folder where your <b>MainApplication.java</b> resides in your Android project.  You will need to modify the package names of these 3 files to the same package name as that of your MainApplication.java.  The package name is at the top of the java source file.
