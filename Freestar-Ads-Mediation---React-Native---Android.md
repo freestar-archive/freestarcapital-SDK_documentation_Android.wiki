@@ -82,7 +82,7 @@ In the <b>OnCreate</b> method of <b>MainApplication.java</b> initialize Freestar
 
 The final piece to the puzzle is displaying ads in React Native js code. 
 
-In your application js, make sure to import our Freestar plugin:
+In your application js, make sure to import our Freestar React plugin:
 
 <pre>
 import FreestarReactBridge from 'freestar-plugin-react';
