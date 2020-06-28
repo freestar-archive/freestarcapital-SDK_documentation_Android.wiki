@@ -40,7 +40,7 @@ to the same folder where your <b>MainApplication.java</b> resides in your Androi
 
 In Android Studio, open <b>MainApplication.java</b>
 
-In the <b>getPackages()</b> method, add our FreestarReactPackage:
+In the <b>getPackages()</b> method, add our <b>FreestarReactPackage</b>:
 
 It should look <i>something</i> like this:
 
