@@ -1,3 +1,7 @@
+## 6/28/2020
+  **Features**
+  - Added React Native Support for Interstitial, Rewarded, Banner Ads 300x250 and 320x50
+
 ## 6/26/2020
   **Bug Fixes**
   - 3.2.5 freestar (core) - fixed preroll ads where 300x250 preroll size was not reporting data properly.
