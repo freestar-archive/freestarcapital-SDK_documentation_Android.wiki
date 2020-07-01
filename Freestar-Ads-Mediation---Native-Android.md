@@ -258,8 +258,7 @@ control the refresh intervals remotely.
         bannerAd.setAdSize(AdSize.BANNER_320_50);
         bannerAd.loadAd(adRequest);
         
-        //Note: bannerAd.loadAd(adRequest, "my_banner_placement_p1") //'placement' is OPTIONAL and only if 
-                                                       //you plan to have more than one Banner placement.
+        //Note: you may pass in a "placement" parameter in loadAd but it requires prior remote staff setup
         
 </pre>
 
@@ -273,12 +272,16 @@ When the banner ad is ready, the <strong>onBannerAdLoaded</strong> callback will
         //'banner_container' is your ad container
 
         ((ViewGroup) findViewById(R.id.banner_container)).removeAllViews();
-        ((ViewGroup) findViewById(R.id.banner_container)).addView(bannerAd);
+        ((ViewGroup) findViewById(R.id.banner_container)).addView(bannerAd);   //You MUST add the banner to your container here!
    
     }
 </pre>
 
-Banner ads can also be specified in XML layout and will be automatically loaded.
+Another way to display banner ads is to put BannerAd directly into your XML layout as follows.
+<b>NOTE: If you choose this route, then you do not need any code in java or kotlin as the ad
+will automatically be fetched.</b>  Also, if you need to set targeting parameters in the 
+AdRequest, then please use the programmatic approach and do not put the banner in the layout.
+
 See <strong>com.freestar.android.ads.BannerAd</strong> in the <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/res/layout/activity_main.xml">sample layout</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/res/layout/activity_main.xml
@@ -288,7 +291,6 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
             android:id="@+id/freestarBannerAd_2"
             android:layout_width="320dp"
             android:layout_height="50dp"
-            android:layout_gravity="center"
             ads:FreeStarAdSize="BANNER"/&gt;
 </pre>
 
