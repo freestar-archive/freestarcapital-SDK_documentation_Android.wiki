@@ -1,6 +1,6 @@
 ## 7/1/2020
   **Features**
-  - 3.2.5 freestar (core) - updated max concurrent request count from 3 to 5 for banner ads
+  - 3.2.6 freestar (core) - updated max concurrent request count from 3 to 5 for banner ads
 
 ## 6/28/2020
   **Features**
