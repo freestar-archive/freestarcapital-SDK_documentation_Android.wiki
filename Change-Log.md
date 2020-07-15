@@ -1,6 +1,22 @@
+## 7/15/2020
+  **Features**
+  - 3.2.7 freestar mediation (core) - Allow concurrent banner ad requests using an internal queue
+  - internal maintenance enhancements for the following adapters:
+    - freestar-applovin-adapter:9.13.1.1
+    - freestar-admob-adapter:17.2.0.3
+    - freestar-amazon-adapter:5.9.0.2
+    - freestar-google-adapter:17.2.0.4
+    - freestar-criteo-adapter:3.4.0.2
+    - freestar-facebook-adapter:5.8.0.3
+    - freestar-mopub-adapter:5.8.0.2
+
+  **Bug Fixes**
+  - AppLovin adapter - fixed cache issue where sometimes an AppLovin ad would appear only once
+                       even across several requests.
+
 ## 7/1/2020
   **Features**
-  - 3.2.6 freestar (core) - updated max concurrent request count from 3 to 5 for banner ads
+  - 3.2.6 freestar mediation (core) - updated max concurrent request count from 3 to 5 for banner ads
 
 ## 6/28/2020
   **Features**
