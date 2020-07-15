@@ -15,7 +15,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   
   <tr>  <td>AdColony</td> <td>4.1.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>AppLovin</td> <td>9.11.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>AppLovin</td> <td>9.13.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
@@ -91,9 +91,9 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:3.2.6'
+    implementation 'com.freestar.android.ads:freestar:3.2.7'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.3'
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.11.6.2'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.1'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0.2'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.1'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.4'
@@ -104,7 +104,7 @@ dependencies {
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.8.0.2'
 
-    implementation 'com.applovin:applovin-sdk:9.11.6'
+    implementation 'com.applovin:applovin-sdk:9.13.1'
     implementation 'com.google.android.gms:play-services-ads:17.2.1' //11.0.4 minimum is required, 16.0.0 or newer recommended!
     implementation('com.google.android.ads.consent:consent-library:1.0.7') {
         exclude group: 'com.android.support'
