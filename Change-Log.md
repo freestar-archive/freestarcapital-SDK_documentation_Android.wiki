@@ -1,6 +1,6 @@
 ## 7/15/2020
   **Features**
-  - 3.2.7 freestar mediation (core) - Allow concurrent banner ad requests using an internal queue
+  - 3.2.7 freestar mediation (core) - Allow concurrent banner ad requests using an internal queue.
   - AppLovin SDK dependency updated to AppLovin 9.13.1
   - internal maintenance enhancements for the following adapters:
     - freestar-applovin-adapter:9.13.1.1
