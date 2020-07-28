@@ -1,6 +1,5 @@
 ## 7/28/2020
   **Features**
-  - 3.2.8 freestar mediation (core) - internal server migration
   - freestar-vungle-adapter:6.7.0 - updated to Vungle 6.7.0 SDK
 
 ## 7/15/2020
