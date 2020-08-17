@@ -184,10 +184,10 @@ Freestar Ads must be initialized before you start requesting ads.
         //You may use application or activity context
         adRequest = new AdRequest(context);
         adRequest.addCustomTargeting("some target", "my value"); //optional
-        FreeStarAds.init(context, API_KEY, adRequest);
+        FreeStarAds.init(context, "XqjhRR", adRequest);    //Use our test key until our solutions team creates your own key!
 
         //If you do not have custom targeting parameters, then you
-        //can just call FreeStarAds.init(context, API_KEY)
+        //can just call FreeStarAds.init(context, "XqjhRR")
 
 </pre>
 
