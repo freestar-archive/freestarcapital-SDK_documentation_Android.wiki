@@ -5,6 +5,19 @@
      - improved auto-refresh behavior for banner, mrec ads
      - fixed bug when fullscreen ads are requested during SDK initialization
      - new domain for end-points
+    Details below:  The adapters (below freestar:3.2.8) had internal maintenance updates.
+       implementation 'com.freestar.android.ads:freestar:3.2.8' //previously 3.2.7
+       implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.4'  //previously 17.2.0.3
+       implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.2'  //previously 9.13.1.1
+       implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0.3'  //previously 5.9.0.2
+       implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.2'  //previously 4.1.4.1
+       implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.5'  //previously 17.2.0.4
+       implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'  //previously 3.4.0.2
+       implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.3'  //previously 3.4.2.2
+       implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'   //not changed
+       implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.4'  //previously 5.8.0.3
+       implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //not changed
+       implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.8.0.3'   //previously 5.8.0.2
 
 ## 7/28/2020
   **Features**
