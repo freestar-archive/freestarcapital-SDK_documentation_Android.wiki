@@ -91,18 +91,18 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:3.2.7'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.3'
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.1'
-    implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0.2'
-    implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.1' //only fullscreen ads
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.4'
-    implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.2'
-    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.2'
-    implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.3'
-    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //only fullscreen ads
-    implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.8.0.2'
-    implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //only fullscreen ads
+    implementation 'com.freestar.android.ads:freestar:3.2.8'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.4'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.2'
+    implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0.3'
+    implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.2' //Fullscreen ads only
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.5'
+    implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'
+    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.3'
+    implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //Fullscreen ads only
+    implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.4'
+    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //Fullscreen ads only
+    implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.8.0.3'
 
     implementation 'com.applovin:applovin-sdk:9.13.1'
     implementation 'com.google.android.gms:play-services-ads:17.2.1' //11.0.4 minimum is required, 16.0.0 or newer recommended!
