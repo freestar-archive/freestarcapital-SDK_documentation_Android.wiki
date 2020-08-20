@@ -1,8 +1,9 @@
 ## 8/19/2020
   **Features**
   - 3.2.8 freestar mediation (core) 
-     - upgraded to AndroidX, improved auto-refresh on banner ads
-     - fixed bug when fullscreen ads are requested during initialization
+     - upgraded to AndroidX
+     - improved auto-refresh behavior for banner, mrec ads
+     - fixed bug when fullscreen ads are requested during SDK initialization
      - new domain for end-points
 
 ## 7/28/2020
