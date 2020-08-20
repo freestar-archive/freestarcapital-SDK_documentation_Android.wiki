@@ -1,3 +1,7 @@
+## 8/19/2020
+  **Features**
+  - 3.2.8 freestar mediation (core) - upgraded to AndroidX, improved auto-refresh on banner ads, Fixed bug when fullscreen ads are requested during initialization, new domain for end-points
+
 ## 7/28/2020
   **Features**
   - freestar-vungle-adapter:6.7.0 - updated to Vungle 6.7.0 SDK
