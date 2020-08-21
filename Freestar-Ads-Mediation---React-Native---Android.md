@@ -22,7 +22,7 @@ After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return 
 In your React Native project root folder, install our Freestar npm package:
 
 <pre>
-npm i 'freestar-plugin-react'
+npm i freestar-plugin-react
 </pre>
 
 <h2>Copy java files</h2>
