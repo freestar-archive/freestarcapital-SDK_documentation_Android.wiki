@@ -165,9 +165,10 @@ Before going to production, you will need to modify the following values.  For n
 
 Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
 
-This working sample shows how to initialize and show fullscreen Interstitial and Rewarded ads.  
+This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads.  
+**SampleFreestar.scene** is also included.
 
-**You can use the test keys in the sample code**.
+**You can use the test key in SampleFreestarAds.cs**
 
 Some publishers like to create a singleton class from this sample.  Please modify it as you see fit.
 
