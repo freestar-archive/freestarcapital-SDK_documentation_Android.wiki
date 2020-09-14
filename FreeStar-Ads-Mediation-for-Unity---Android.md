@@ -158,11 +158,13 @@ Before going to production, you will need to modify the following values.  For n
 </pre>
 
 
-<h2>Freestar Initialization</h2>
+<h2>Freestar Initialization and Displaying Ads</h2>
 
 **FreestarMediation.unitypackage contains SampleFreestarAds.cs**
 
-This one file shows how to initialize and show fullscreen Interstitial and Rewarded ads.  **You can use the test keys in the sample code**.
+This sample file shows how to initialize and show fullscreen Interstitial and Rewarded ads.  **You can use the test keys in the sample code**.
 
 Some publishers like to create a singleton class from this sample.  Please modify it as you see fit.
+
+
 
