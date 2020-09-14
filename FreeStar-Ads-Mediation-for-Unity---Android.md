@@ -81,7 +81,7 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 
 ### Remove the following section:
-_Note: the reason the remove the entire section is because this causes a build issue in Unity 2018._
+_Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018._
 
 <pre>
 
@@ -183,7 +183,7 @@ Before going to production, you will need to modify the following values.  For n
 Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
 
 This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads.  
-**SampleFreestar.scene** is also included.
+**SampleFreestar.scene** is also included.  
 
 **You can use the test key in SampleFreestarAds.cs**
 
