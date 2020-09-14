@@ -122,7 +122,7 @@ multiDexEnabled true
 
 </pre>
 
-It should look like:
+The section should look similar to:
 
 <pre>
 
