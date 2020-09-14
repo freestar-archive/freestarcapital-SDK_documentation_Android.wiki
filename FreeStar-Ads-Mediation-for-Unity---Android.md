@@ -17,7 +17,7 @@ Freestar Ads Mediation - Unity Integration Guide for Android
 
 </table>
 
-<h2>Getting Started</h2>
+<h1>Getting Started</h1>
 Start displaying Freestar Ads in your Unity game today by following the simple steps below.
 
 <h2>Requirements</h2>
@@ -26,13 +26,19 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 • Minimum Android API Level: 19 or higher
 
+<h1>Begin</h1>
+
+Make sure you switched to Android:
+
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/android-platform.png)
+
 <h2>Unity Player Settings</h2>
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/other-unity-settings.png)
 
-**Other settings: Minimum API level: 19**
+**Other settings: Minimum API Level: 19**
 
-**Other settings: Target:  Highest Installed**
+**Other settings: Target API Level:  Highest Installed**
 
 **Other settings: Api Compatability Level: .NET 4.x**
 
