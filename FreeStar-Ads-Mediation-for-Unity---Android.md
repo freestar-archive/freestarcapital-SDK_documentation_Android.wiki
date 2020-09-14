@@ -111,7 +111,7 @@ allprojects {
 </pre>
 
 
-Add this to the **defaultConfig ** section:
+Add the following to the **defaultConfig** section:
 
 <pre>
 
@@ -141,8 +141,9 @@ It should look like:
 
 <h2>AndroidManifest.xml</h2>
 
-Please add the following meta-data tags to the <code>Application</code> tag of the <code>AndroidManifest.xml</code>
-<i>Note: The Google and AppLovin values below are non-production values.</i>
+Take a look at file [Unity Project Folder]/Assets/Plugins/Android/AndroidManifest.xml
+
+Before going to production, you will need to modify the following values.  For now, you can use what's already there.
 
 <pre>
     &lt;meta-data
@@ -161,7 +162,7 @@ Please add the following meta-data tags to the <code>Application</code> tag of t
 
 **FreestarMediation.unitypackage contains SampleFreestarAds.cs**
 
-This one file shows how to initialize and show fullscreen Interstitial and Rewarded ads.
+This one file shows how to initialize and show fullscreen Interstitial and Rewarded ads.  **You can use the test keys in the sample code**.
 
 Some publishers like to create a singleton class from this sample.  Please modify it as you see fit.
 
