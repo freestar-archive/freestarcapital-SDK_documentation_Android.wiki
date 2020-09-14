@@ -39,7 +39,7 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/publisher-settings.png)
 
-**Publisher Settings:  Custom Gradle Template (Checked)**
+**Publisher Settings:  Custom Gradle Template ✅**
 
 <h2>Install Unity Ads</h2>
 
