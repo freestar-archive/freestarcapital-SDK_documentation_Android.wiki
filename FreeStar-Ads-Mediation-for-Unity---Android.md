@@ -28,13 +28,13 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Unity Player Settings</h2>
 
-Other settings: Minimum API level: **19**
+### Other settings: Minimum API level: 19
 
-Other settings: Target:  **Highest Installed**
+### Other settings: Target:  Highest Installed
 
-Other settings: Api Compatability Level: **.NET 4.x**
+### Other settings: Api Compatability Level: .NET 4.x
 
-**Important** Publisher Settings:  Custom Gradle Template (Checked) 
+### Publisher Settings:  Custom Gradle Template (Checked) 
 
 <h2>Install Unity Ads</h2>
 
