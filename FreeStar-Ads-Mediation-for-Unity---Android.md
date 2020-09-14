@@ -42,6 +42,8 @@ Package Manager:  Advertisement - make sure 3.4.2 (or higher) is installed.
 
 <h2>Import Custom Package</h2>
 
+[[https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/FreestarMediationPlugin.png|alt=octocat]]
+
 Assets:  Import Package:  Custom Package
 
 Download and install the <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
