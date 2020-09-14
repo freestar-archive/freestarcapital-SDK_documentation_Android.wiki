@@ -52,7 +52,7 @@ After importing the package, resolve Android dependencies via Assets.. External 
 
 ## Edit mainTemplate.gradle
 
-Edit [Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle
+Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 ### Remove the top line:
 
@@ -143,7 +143,7 @@ It should look like:
 
 <h2>AndroidManifest.xml</h2>
 
-Take a look at file [Unity Project Folder]/Assets/Plugins/Android/AndroidManifest.xml
+Take a look at file **[Unity Project Folder]/Assets/Plugins/Android/AndroidManifest.xml**
 
 Before going to production, you will need to modify the following values.  For now, you can use what's already there.
 
@@ -162,7 +162,7 @@ Before going to production, you will need to modify the following values.  For n
 
 <h2>Freestar Initialization and Displaying Ads</h2>
 
-Take a look at **SampleFreestarAds.cs** which was imported into your project.
+Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
 
 This working sample shows how to initialize and show fullscreen Interstitial and Rewarded ads.  
 
