@@ -103,7 +103,7 @@ allprojects {
             dirs 'libs'
         }
         maven {
-            url "https://dl.bintray.com/vdopiacorp/fsdk" // Assets/FreestarMediation/Editor/FreestarMediationDependencies.xml:11
+            url "https://dl.bintray.com/vdopiacorp/fsdk" 
         }
     }
 }
