@@ -64,6 +64,7 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 
 ### Remove the following section:
+_Note: the reason the remove the entire section is because this causes a build issue in Unity 2018._
 
 <pre>
 
