@@ -28,11 +28,11 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Unity Player Settings</h2>
 
-Other settings: Minimum API level: 19
+Other settings: Minimum API level: **19**
 
-Other settings: Target:  Highest Installed
+Other settings: Target:  **Highest Installed**
 
-Other settings: Api Compatability Level:  .NET 4.x
+Other settings: Api Compatability Level: ** .NET 4.x**
 
 **Important** Publisher Settings:  Custom Gradle Template (Checked) 
 
@@ -91,7 +91,7 @@ Edit [Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle
 
 </pre>
 
-**And should look like:**
+**It should look like:**
 
 <pre>
 
@@ -111,6 +111,31 @@ allprojects {
 </pre>
 
 
+Add this to the **defaultConfig ** section:
+
+<pre>
+
+multiDexEnabled true
+
+</pre>
+
+It should look like:
+
+<pre>
+
+    defaultConfig {
+        minSdkVersion **MINSDKVERSION**
+        targetSdkVersion **TARGETSDKVERSION**
+        applicationId '**APPLICATIONID**'
+        ndk {
+            abiFilters **ABIFILTERS**
+        }
+        versionCode **VERSIONCODE**
+        versionName '**VERSIONNAME**'
+        multiDexEnabled true
+    }
+
+</pre>
 
 
 
@@ -134,93 +159,9 @@ Please add the following meta-data tags to the <code>Application</code> tag of t
 
 <h2>Freestar Initialization</h2>
 
-In the <code>onCreate</code> of your starting Activity:
+**FreestarMediation.unitypackage contains SampleFreestarAds.cs**
 
-<pre>
-FreeStarAds.EnableTestAds(true);  //set 'false' for production
-FreeStarAds.Init( [YOUR PARENT ACTIVITY], "XqjhRR"); //Use our test key
-</pre>
+This one file shows how to initialize and show fullscreen Interstitial and Rewarded ads.
 
-<h2>Interstitial Ads</h2>
+Some publishers like to create a singleton class from this sample.  Please modify it as you see fit.
 
-How to display full screen Interstitial ads:
-
-First, implement the <code>IInterstitialAdListener</code> interface. 
-<blockquote>
-<i>Note: How to implement an interface in C# is beyond the scope of this document.</i>
-</blockquote>
-
-<pre>
-InterstitialAd interstitialAd = new InterstitialAd( [YOUR Parent Activity] , [YOUR IInterstitialAdListener] );
-
-AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
-
-interstitialAd.LoadAd(adRequest);  //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
-</pre>
-
-When you receive <code>OnInterstitialLoaded</code> from your <code>IInterstitialAdListener</code>, you may show the ad:
-
-<pre>
-interstitialAd.Show();
-</pre>
-
-<h2>Rewarded Ads</h2>
-
-How to display full screen Rewarded ads:
-
-First, implement the <code>IRewardedAdListener</code> interface. 
-<blockquote>
-<i>Note: How to implement an interface in C# is beyond the scope of this document.</i>
-</blockquote>
-
-<pre>
-RewardedAd rewardedAd = new RewardedAd ( [YOUR Parent Activity] , [YOUR IRewardedAdListener] );
-
-AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
-
-rewardedAd.LoadAd(adRequest);  //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
-</pre>
-
-When you receive <code>OnRewardedVideoLoaded</code> from your <code>IRewardedAdListener</code>, you may show the ad:
-
-<pre>
-/*
-  Secret:  Any arbitrary string you want to identify the reward by. e.g. "12345678".  Cannot be blank.
-  User Name:  Can be the username of the user trying to obtain the reward; may be blank or null.
-  Coin:  The name of the type of reward. e.g. gold coin;  may be blank or null.
-  30:  The amount of the reward in string.  may be blank or null.
-*/
-rewardedAd.ShowRewardAd("mysecret", "MyUsername", "Gold Coins", "30");
-</pre>
-
-<h2>Banner Ads</h2>
-
-How to display Banner ads:
-
-<pre>
-AdRequest adRequest = new AdRequest( [YOUR Parent Activity] );
-BannerAd bannerAd = new BannerAd( [YOUR PARENT ACTIVITY] );
-bannerAd.AdSize = AdSize.Banner32050;  //For MREC size, use AdSize.MediumRectangle300250
-bannerAd.SetBannerAdListener( [YOUR IBannerAdListener] );
-bannerAd.LoadAd(adRequest); //Note: you may pass an optional "placement" string as 2nd parameter if you wish.
-</pre>
-
-Next, you will receive <code>OnBannerAdLoaded</code> of your <code>IBannerAdListener</code>.
-Here is an <i>example</i> implementation:
-
-<pre>
-public void OnBannerAdLoaded(View bannerAdView, string placement)
-{
-    BannerAd ad = (BannerAd)bannerAdView;
-    if (ad.AdSize == AdSize.Banner32050)
-    {
-        YOUR_AdContainer.RemoveAllViews();
-        YOUR_AdContainer.AddView(bannerAdView); //FreeStar ad will be displayed now
-    }
-}
-</pre>
-
-<h2>Sample Reference App</h2>
-Please see the <code>Xamarin_Android_Sample</code> subfolder under <a href="https://github.com/freestarcapital/SDK_documentation_Android">this repo</a>
-
-Open using Microsoft Visual Studio
