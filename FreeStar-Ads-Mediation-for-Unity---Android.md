@@ -85,7 +85,7 @@ _Note: the reason the remove the entire section is because this causes a build i
 </pre>
 
 
-### Add this section to **repositories**:
+### Add to the **repositories** section:
 <pre>
 
         maven {
