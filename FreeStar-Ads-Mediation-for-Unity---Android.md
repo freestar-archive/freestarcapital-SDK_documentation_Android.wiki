@@ -58,7 +58,7 @@ Download <a href="https://github.com/freestarcapital/SDK_documentation_Android/t
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/FreestarMediationPlugin.png)
 
 
-## Resolve Android Dependencies
+<h2>Resolve Android Dependencies</h2>
 
 After importing the package, resolve Android dependencies via Assets.. External Dependency Manager... Android Resolver... Resolve.
 
