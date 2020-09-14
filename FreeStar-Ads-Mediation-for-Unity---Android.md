@@ -28,15 +28,22 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Unity Player Settings</h2>
 
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/other-unity-settings.png)
+
 **Other settings: Minimum API level: 19**
 
 **Other settings: Target:  Highest Installed**
 
 **Other settings: Api Compatability Level: .NET 4.x**
 
+
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/publisher-settings.png)
+
 **Publisher Settings:  Custom Gradle Template (Checked)**
 
 <h2>Install Unity Ads</h2>
+
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/unity-ads.png)
 
 **Package Manager:  Advertisement - make sure 3.4.2 (or higher) is installed.**
 
