@@ -163,7 +163,7 @@ The section should look similar to:
 
 </pre>
 
-
+**Save your changes to mainTemplate.gradle**
 
 <h2>AndroidManifest.xml</h2>
 
@@ -184,14 +184,14 @@ Before going to production, you will need to modify the following values.  For n
 </pre>
 
 
-<h2>Freestar Initialization and Displaying Ads</h2>
+<h1>Freestar Initialization and Displaying Ads</h1>
 
 Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
 
 This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads.  
 **SampleFreestar.scene** is also included.  
 
-Some publishers like to create a singleton class from this sample.  Please modify it as you see fit.
+Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
 
 **You can use the test key in SampleFreestarAds.cs**
 
