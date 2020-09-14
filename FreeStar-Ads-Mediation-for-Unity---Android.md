@@ -28,6 +28,8 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h1>Begin</h1>
 
+Please follow the instructions in order.
+
 Make sure you switched to Android:
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/android-platform.png)
