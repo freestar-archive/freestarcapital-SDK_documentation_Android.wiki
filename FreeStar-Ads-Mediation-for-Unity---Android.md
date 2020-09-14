@@ -77,6 +77,8 @@ After importing our custom package, resolve Android dependencies via **Assets.. 
 
 ## Manually Edit mainTemplate.gradle
 
+Use your favorite file editor.
+
 Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 ### Remove the top line:
