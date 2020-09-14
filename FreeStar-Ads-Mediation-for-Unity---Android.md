@@ -28,7 +28,7 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Unity Player Settings</h2>
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/other-unity-settings.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/other-unity-settings.png)
 
 **Other settings: Minimum API level: 19**
 
@@ -37,32 +37,32 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 **Other settings: Api Compatability Level: .NET 4.x**
 
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/publisher-settings.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/publisher-settings.png)
 
 **Publisher Settings:  Custom Gradle Template ✅**
 
 <h2>Install Unity Ads</h2>
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/unity-ads.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/unity-ads.png)
 
 **Package Manager:  Advertisement - make sure 3.4.2 (or higher) is installed.**
 
 <h2>Import Custom Package</h2>
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/import-custom-package.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/import-custom-package.png)
 
 **Assets:  Import Package:  Custom Package**
 
 Download <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a> and click on the **Import** button.
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/FreestarMediationPlugin.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/FreestarMediationPlugin.png)
 
 
 <h2>Resolve Android Dependencies</h2>
 
 After importing the package, resolve Android dependencies via Assets.. External Dependency Manager... Android Resolver... Resolve.
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/resolve-android.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/resolve-android.png)
 
 ## Edit mainTemplate.gradle
 
