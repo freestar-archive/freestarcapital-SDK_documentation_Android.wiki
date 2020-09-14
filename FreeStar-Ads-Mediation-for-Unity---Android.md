@@ -44,7 +44,7 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Unity-Integration/FreestarMediationPlugin.png)
 
-Assets:  Import Package:  Custom Package
+**Assets:  Import Package:  Custom Package**
 
 Download and install the <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
 
