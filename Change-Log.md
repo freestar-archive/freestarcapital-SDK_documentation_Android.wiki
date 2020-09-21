@@ -1,3 +1,7 @@
+## 9/21/2020
+  **Features**
+  Added support for Unity 3D!  
+
 ## 8/19/2020
   **Features**
   - 3.2.8 freestar mediation (core) 
