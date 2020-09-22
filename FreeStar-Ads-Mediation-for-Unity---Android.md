@@ -91,6 +91,9 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 
 ### Remove the following section:
+
+Remove everything in between "**Android Resolver Repos Start**" and "**Android Resolver Repos End**"
+
 _Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018._
 
 <pre>
@@ -112,7 +115,7 @@ _Note: The reason for removing the entire section is because this causes a build
 </pre>
 
 
-### Add to the **repositories** section:
+### Add the following to the **repositories** section:
 <pre>
 
         maven {
