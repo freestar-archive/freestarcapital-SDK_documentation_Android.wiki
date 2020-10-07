@@ -94,10 +94,13 @@ import BannerAd from 'freestar-plugin-react/BannerAd';
 We start by subscribing to the Interstitial callbacks:
 
 <pre>
-FreestarReactBridge.subscribeToInterstitialCallbacks((eventName) => {
+FreestarReactBridge.subscribeToInterstitialCallbacks((eventName, placement) => {
        if(eventName === "onInterstitialLoaded") {
 
-         FreestarReactBridge.showInterstitialAd();
+         if (placement == 'not defined') {  //Important: Check if the placement comes in as the literal 'not defined'
+             placement = null;
+         }
+         FreestarReactBridge.showInterstitialAd(placement);  //placement cannot be empty string '', but can be null or any string.
 
        } else if (eventName === "onInterstitialClicked") {
 
@@ -127,7 +130,7 @@ FreestarReactBridge.loadInterstitialAd(null);
 We start by subscribing to the Rewarded callbacks:
 
 <pre>
-FreestarReactBridge.subscribeToRewardCallbacks((eventName, rewardName = '', rewardAmount = 0) => {
+FreestarReactBridge.subscribeToRewardCallbacks((eventName, placement, rewardName = '', rewardAmount = 0) => {
      if (eventName === "onRewardedFailed") {
 
           Alert.alert('Reward Ad not available');
@@ -136,11 +139,14 @@ FreestarReactBridge.subscribeToRewardCallbacks((eventName, rewardName = '', rewa
 
      } else if(eventName === "onRewardedLoaded") {
 
-         FreestarReactBridge.showRewardAd("Coins", 50, "myuserId", "12345678");
+         if (placement == 'not defined') {  //Important: Check if the placement comes in as the literal 'not defined'
+             placement = null;  
+         }
+         //placement cannot be empty string '', but can be null or any string.
+         FreestarReactBridge.showRewardAd(placement, "Coins", 50, "myuserId", "12345678");
 
      } else if (eventName === "onRewardedCompleted") {
 
-         //Alert.alert("reward ad completed: awarded " + rewardAmount + ' ' + rewardName );
          console.log("reward ad completed: awarded " + rewardAmount + ' ' + rewardName);
 
      } else if (eventName === "onRewardedShown") {
