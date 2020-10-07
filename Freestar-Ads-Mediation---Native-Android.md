@@ -25,7 +25,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   
   <tr>  <td>MoPub</td> <td>5.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
 </table>
 
@@ -98,7 +98,7 @@ dependencies {
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.2' //Fullscreen ads only
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.5'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'
-    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.4.2.3'
+    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.5.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //Fullscreen ads only
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:5.8.0.4'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //Fullscreen ads only
