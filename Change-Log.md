@@ -1,9 +1,11 @@
 ## 10/07/2020
   **Features**
-  Upgrade to Unity Ads 3.5.0 in our Unity Ads adapter and improved fetch efficiency.
+  - Upgrade to Unity Ads 3.5.0 in our Unity Ads adapter 
+      - also improved Unity ads fetch efficiency
 
   **Bugs fixes**
-  freestar-plugin-react v1.1.3 fixed bug where placement was not getting passed to client js
+  - freestar-plugin-react v1.1.3 
+     - fixed bug where placement was not getting passed to client js
 
 
 ## 9/21/2020
