@@ -351,12 +351,12 @@ When the user has closed the rewarded ad, the following callback will occur:
 
 <blockquote>
 ❗⚠ Please assume that ads will expire in about 1 hour after the loaded callback.  Meaning, you may <i>cache</i> an ad 
-  in your app or game, but must be displayed with the alloted hour.
+  in your app or game, but must be displayed within the alloted hour.  Also note that some SDK partners, at their own discretion, may expire their ads earlier than one hour.
 </blockquote>
 
 <h2>Proguard</h2>
 If you choose to use <code>Proguard</code> in your app, please add our
-<a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/proguard-rules.pro">proguard settings</a>.
+<a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/proguard-rules.pro">proguard settings</a> to your <code>android/app/proguard-rules.pro</code> file.
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/proguard-rules.pro
 
