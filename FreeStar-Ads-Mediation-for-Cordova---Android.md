@@ -54,45 +54,45 @@ to the `application` tag:
 
 <pre>
    
-   /*  USAGE: `window.plugins.freestarPlugin.showBannerAd(placement, bannerAdSize, bannerAdPosition)`
+   /*  USAGE: window.plugins.freestarPlugin.showBannerAd(placement, bannerAdSize, bannerAdPosition)
     *
-    *  1st parameter is the placement. Please pass `null`
+    *  1st parameter is the placement. Please pass null
     *  if you aren't using one or the string placement.
     *
     *  2nd parameter can be one of the following:
-    *  `window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50`
-    *  `window.plugins.freestarPlugin.BANNER_AD_SIZE_300x250`
+    *  window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50
+    *  window.plugins.freestarPlugin.BANNER_AD_SIZE_300x250
     * 
     *  3rd parameter can be one of the following:
-    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM`
-    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER`
-    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER`
+    *  window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM
+    *  window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER
+    *  window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER
    */
   
 //EXAMPLE: Show a banner ad at the bottom of the screen with default null placement:
-`window.plugins.freestarPlugin.showBannerAd(null,`
-                                           `window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50,`
-                                           `window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM);`
+window.plugins.freestarPlugin.showBannerAd(null,
+                                           window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50,
+                                           window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM);
 
 //CLOSING THE BANNER AD
-`window.plugins.freestarPlugin.closeBannerAd(placement, bannerAdSize);`  //Closes the banner ad
+window.plugins.freestarPlugin.closeBannerAd(placement, bannerAdSize);  //Closes the banner ad
 
 Define the following function callbacks for banner ads:
-`function onBannerAdShowing(data) {`
-   `console.log('banner showing. placement: ' + data.placement 
-                              + ' bannerAdSize: ' + data.banner_ad_size);`
-`}`
+function onBannerAdShowing(data) {
+   console.log('banner showing. placement: ' + data.placement 
+                              + ' bannerAdSize: ' + data.banner_ad_size);
+}
 
-`function onBannerAdFailed(data) {`
-   `console.log('banner show failed. placement: ' + data.placement 
+function onBannerAdFailed(data) {
+   console.log('banner show failed. placement: ' + data.placement 
                                  + ' bannerAdSize: ' + data.banner_ad_size 
-                                 + ' error: ' + data.error);`
-`}`
+                                 + ' error: ' + data.error);
+}
 
-`function onBannerAdClicked(data) {`
-   `console.log('banner clicked. placement: ' + data.placement 
-                             + ' bannerAdSize: ' + data.banner_ad_size);`
-`}`
+function onBannerAdClicked(data) {`
+   console.log('banner clicked. placement: ' + data.placement 
+                             + ' bannerAdSize: ' + data.banner_ad_size);
+}
 
 
 </pre>
