@@ -59,17 +59,17 @@ to the `application` tag:
     *  1st parameter is the placement. Please pass null
     *  if you aren't using one or the string placement.
     *
-    *  2nd parameter can be one of the following:
+    *  2nd parameter can be ONE of the following:
     *  window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50
     *  window.plugins.freestarPlugin.BANNER_AD_SIZE_300x250
     * 
-    *  3rd parameter can be one of the following:
+    *  3rd parameter can be ONE of the following:
     *  window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM
     *  window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER
-    *  window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER
+    *  window.plugins.freestarPlugin.BANNER_AD_POSITION_TOP
    */
   
-//EXAMPLE: Show a banner ad at the bottom of the screen with default null placement:
+//EXAMPLE: Show a small banner ad at the bottom of the screen with default null placement:
 window.plugins.freestarPlugin.showBannerAd(null,
                                            window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50,
                                            window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM);
@@ -77,10 +77,11 @@ window.plugins.freestarPlugin.showBannerAd(null,
 //CLOSING THE BANNER AD
 window.plugins.freestarPlugin.closeBannerAd(placement, bannerAdSize);  //Closes the banner ad
 
-Define the following function callbacks for banner ads:
+//Define the following function callbacks for banner ads:
+
 function onBannerAdShowing(data) {
    console.log('banner showing. placement: ' + data.placement 
-                              + ' bannerAdSize: ' + data.banner_ad_size);
+                            + ' bannerAdSize: ' + data.banner_ad_size);
 }
 
 function onBannerAdFailed(data) {
@@ -91,7 +92,7 @@ function onBannerAdFailed(data) {
 
 function onBannerAdClicked(data) {`
    console.log('banner clicked. placement: ' + data.placement 
-                             + ' bannerAdSize: ' + data.banner_ad_size);
+                            + ' bannerAdSize: ' + data.banner_ad_size);
 }
 
 
