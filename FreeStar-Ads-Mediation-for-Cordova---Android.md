@@ -1,0 +1,101 @@
+Freestar Ads Mediation provides support for Cordova
+
+<h2>Getting Started</h2>
+Maximize your revenue and start displaying Freestar Mediation Ads in your existing Cordova mobile app running on Android today.
+
+<h2>Requirements</h2>
+
+• Before we begin, you must have a working Cordova app running on an Android device.  
+
+• Make sure you have the latest version of Android Studio.
+
+<h2>Install our npm package</h2>
+
+In your Cordova root project folder:
+
+<pre>
+cordova plugin add cordova-plugin-freestar
+</pre>
+
+
+<h2>config.xml</h2>
+
+Add the following to **config.xml**:
+
+<pre>
+&lt;preference name="AndroidXEnabled" value="true" /&gt;
+</pre>
+
+
+<h2>AndroidManifest.xml</h2>
+
+Add the following to **[Cordova project root]/platforms/android/app/src/main/AndroidManifest.xml**
+to the `application` tag:
+
+<pre>
+        &lt;meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" /&gt;
+        &lt;meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" /&gt;
+        &lt;meta-data
+            android:name="applovin.sdk.key"
+            android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
+        &lt;meta-data
+            android:name="com.freestar.android.ads.API_KEY"
+            android:value="XqjhRR" /&gt;
+</pre>
+
+**Important Note: The above are test values that will need to be changed before releasing to production.**
+
+
+<h2>Banner Ads</h2>
+
+<pre>
+   
+   /*  USAGE: `window.plugins.freestarPlugin.showBannerAd(placement, bannerAdSize, bannerAdPosition)`
+    *
+    *  1st parameter is the placement. Please pass `null`
+    *  if you aren't using one or the string placement.
+    *
+    *  2nd parameter can be one of the following:
+    *  `window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50`
+    *  `window.plugins.freestarPlugin.BANNER_AD_SIZE_300x250`
+    * 
+    *  3rd parameter can be one of the following:
+    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM`
+    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER`
+    *  `window.plugins.freestarPlugin.BANNER_AD_POSITION_CENTER`
+   */
+  
+//EXAMPLE: Show a banner ad at the bottom of the screen with default null placement:
+`window.plugins.freestarPlugin.showBannerAd(null,`
+                                           `window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50,`
+                                           `window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM);`
+
+//CLOSING THE BANNER AD
+`window.plugins.freestarPlugin.closeBannerAd(placement, bannerAdSize);`  //Closes the banner ad
+
+Define the following function callbacks for banner ads:
+`function onBannerAdShowing(data) {`
+   `console.log('banner showing. placement: ' + data.placement 
+                              + ' bannerAdSize: ' + data.banner_ad_size);`
+`}`
+
+`function onBannerAdFailed(data) {`
+   `console.log('banner show failed. placement: ' + data.placement 
+                                 + ' bannerAdSize: ' + data.banner_ad_size 
+                                 + ' error: ' + data.error);`
+`}`
+
+`function onBannerAdClicked(data) {`
+   `console.log('banner clicked. placement: ' + data.placement 
+                             + ' bannerAdSize: ' + data.banner_ad_size);`
+`}`
+
+
+</pre>
+
+
+
