@@ -20,7 +20,7 @@ cordova plugin add cordova-plugin-freestar
 
 <h2>config.xml</h2>
 
-Add the following to **config.xml**:
+Add the following to **config.xml** in your root project folder:
 
 <pre>
 &lt;preference name="AndroidXEnabled" value="true" /&gt;
