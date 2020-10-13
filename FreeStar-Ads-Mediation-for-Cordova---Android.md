@@ -93,7 +93,7 @@ function onBannerAdFailed(data) {
                                  + ' error: ' + data.error);
 }
 
-function onBannerAdClicked(data) {`
+function onBannerAdClicked(data) {
    console.log('banner clicked. placement: ' + data.placement 
                             + ' bannerAdSize: ' + data.banner_ad_size);
 }
