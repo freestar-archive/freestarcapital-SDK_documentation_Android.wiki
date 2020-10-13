@@ -104,7 +104,7 @@ function onBannerAdClicked(data) {`
 
 <pre>
 
-//Register for the following interstitial callbacks and define their functions:
+//Register for the following interstitial callbacks and declare/define their functions:
 document.addEventListener('onInterstitialLoaded', onInterstitialLoaded, false);
 document.addEventListener('onInterstitialFailed', onInterstitialFailed, false);
 document.addEventListener('onInterstitialShown', onInterstitialShown, false);
@@ -114,8 +114,7 @@ document.addEventListener('onInterstitialClicked', onInterstitialClicked, false)
 //Load the interstitial ad.  Pass in the string placement, or null if you don't use one.
 window.plugins.freestarPlugin.loadInterstitialAd(null);
 
-//2nd, declare the following function and show the interstitial ad when it has been invoked.
-//don't forget to pass the placement to show.
+//Declare the following function and show the interstitial ad within it.
 function onInterstitialLoaded(data) {
    console.log("onInterstitialLoaded: "+ data.placement);
 
@@ -149,7 +148,7 @@ function onInterstitialClicked(data) {
 
 <pre>
 
-//Register for the following rewarded ad callbacks and define their functions:
+//Register for the following rewarded ad callbacks and declare/define their functions:
 
 document.addEventListener('onRewardedVideoLoaded', onRewardedVideoLoaded, false);
 document.addEventListener('onRewardedVideoFailed', onRewardedVideoFailed, false);
@@ -172,7 +171,7 @@ function onRewardedVideoLoaded(data) {
    window.plugins.freestarPlugin.showRewardedAd(data.placement, "MySecret123", "MyUserId", "Gold Coins", "100");
 }
 
-//Lastly, define the rest of the rewarded ad callbacks:
+//Define the rest of the rewarded ad callbacks:
 
 function onRewardedVideoFailed(data) {
    console.log("onRewardedVideoFailed: "+ data.placement + " " + data.error);
