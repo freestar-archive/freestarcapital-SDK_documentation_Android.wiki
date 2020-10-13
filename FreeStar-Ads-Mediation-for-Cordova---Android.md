@@ -134,3 +134,52 @@ function onInterstitialClicked(data) {
 }
 
 </pre>
+
+<h2>Rewarded Ads</h2>
+
+<pre>
+
+//1st, load the rewarded ad.  Pass in the string placement, or null if you don't use one.
+window.plugins.freestarPlugin.loadRewardedAd(null);
+
+//2nd, declare the following function and show the interstitial ad when it has been loaded.
+//don't forget to pass the placement to show.
+function onRewardedVideoLoaded(data) {
+   console.log("onRewardedVideoLoaded: "+ data.placement);
+   //MySecret123 - optional, can be any string
+   //MyUserId - optional, can be any string
+   //Gold Coins - optional, type of reward, can be any string like 'V-Bucks', 'Gold Coins', etc
+   //100 - optional, string value representing the amount of type of reward
+   window.plugins.freestarPlugin.showRewardedAd(data.placement, "MySecret123", "MyUserId", "Gold Coins", "100");
+}
+
+//Lastly, define the rest of the interstitial callbacks:
+
+function onRewardedVideoFailed(data) {
+   console.log("onRewardedVideoFailed: "+ data.placement + " " + data.error);
+
+   //Note: It is not recommended to call loadRewardedAd here as it can cause eternal loop.
+}
+
+function onRewardedVideoShown(data) {
+   console.log("onRewardedVideoShown: "+ data.placement);
+}
+
+function onRewardedVideoShownError(data) {
+   console.log("onRewardedVideoShownError: "+ data.placement + " " + data.error);
+}
+
+function onRewardedVideoDismissed(data) {
+   console.log("onRewardedVideoDismissed: "+ data.placement);
+   
+   //Note: It is not recommended to pre-fetch the next ad in here because we already do that internally.
+}
+
+function onRewardedVideoCompleted(data) {
+   console.log("onRewardedVideoCompleted: "+ data.placement);
+   //This callback means the user has completed watching the video and you may reward them at this time.
+
+   //Note: It is not recommended to pre-fetch the next ad in here because we already do that internally.
+}
+
+</pre>
