@@ -74,10 +74,13 @@ window.plugins.freestarPlugin.showBannerAd(null,
                                            window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50,
                                            window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM);
 
-//Closing the banner ad:
+//To close the banner ad:
 window.plugins.freestarPlugin.closeBannerAd(placement, bannerAdSize);  //Closes the banner ad
 
-//Define the following function callbacks for banner ads:
+//Register for the following banner ad callbacks and define their functions:
+document.addEventListener('onBannerAdShowing', onBannerAdShowing, false);
+document.addEventListener('onBannerAdFailed', onBannerAdFailed, false);
+document.addEventListener('onBannerAdClicked', onBannerAdClicked, false);
 
 function onBannerAdShowing(data) {
    console.log('banner showing. placement: ' + data.placement 
@@ -101,17 +104,24 @@ function onBannerAdClicked(data) {`
 
 <pre>
 
-//1st, load the interstitial ad.  Pass in the string placement, or null if you don't use one.
+//Register for the following interstitial callbacks and define their functions:
+document.addEventListener('onInterstitialLoaded', onInterstitialLoaded, false);
+document.addEventListener('onInterstitialFailed', onInterstitialFailed, false);
+document.addEventListener('onInterstitialShown', onInterstitialShown, false);
+document.addEventListener('onInterstitialDismissed', onInterstitialDismissed, false);
+document.addEventListener('onInterstitialClicked', onInterstitialClicked, false);
+
+//Load the interstitial ad.  Pass in the string placement, or null if you don't use one.
 window.plugins.freestarPlugin.loadInterstitialAd(null);
 
-//2nd, declare the following function and show the interstitial ad when it has been loaded.
+//2nd, declare the following function and show the interstitial ad when it has been invoked.
 //don't forget to pass the placement to show.
 function onInterstitialLoaded(data) {
    console.log("onInterstitialLoaded: "+ data.placement);
+
+   //Don't forget to pass in the placement
    window.plugins.freestarPlugin.showInterstitialAd(data.placement);
 }
-
-//Lastly, define the rest of the interstitial callbacks:
 
 function onInterstitialFailed(data) {
    console.log("onInterstitialFailed: "+ data.placement + " " + data.error);
@@ -139,21 +149,30 @@ function onInterstitialClicked(data) {
 
 <pre>
 
-//1st, load the rewarded ad.  Pass in the string placement, or null if you don't use one.
+//Register for the following rewarded ad callbacks and define their functions:
+
+document.addEventListener('onRewardedVideoLoaded', onRewardedVideoLoaded, false);
+document.addEventListener('onRewardedVideoFailed', onRewardedVideoFailed, false);
+document.addEventListener('onRewardedVideoShown', onRewardedVideoShown, false);
+document.addEventListener('onRewardedVideoShownError', onRewardedVideoShownError, false);
+document.addEventListener('onRewardedVideoDismissed', onRewardedVideoDismissed, false);
+document.addEventListener('onRewardedVideoCompleted', onRewardedVideoCompleted, false);
+
+//Load the rewarded ad.  Pass in the string placement, or null if you don't use one.
 window.plugins.freestarPlugin.loadRewardedAd(null);
 
-//2nd, declare the following function and show the interstitial ad when it has been loaded.
-//don't forget to pass the placement to show.
+//Declare the following function and show the rewarded ad within it.
 function onRewardedVideoLoaded(data) {
    console.log("onRewardedVideoLoaded: "+ data.placement);
    //MySecret123 - optional, can be any string
    //MyUserId - optional, can be any string
    //Gold Coins - optional, type of reward, can be any string like 'V-Bucks', 'Gold Coins', etc
    //100 - optional, string value representing the amount of type of reward
+   //don't forget to pass the placement to show.
    window.plugins.freestarPlugin.showRewardedAd(data.placement, "MySecret123", "MyUserId", "Gold Coins", "100");
 }
 
-//Lastly, define the rest of the interstitial callbacks:
+//Lastly, define the rest of the rewarded ad callbacks:
 
 function onRewardedVideoFailed(data) {
    console.log("onRewardedVideoFailed: "+ data.placement + " " + data.error);
