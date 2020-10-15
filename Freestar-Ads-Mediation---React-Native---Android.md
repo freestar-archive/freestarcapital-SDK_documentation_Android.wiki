@@ -54,30 +54,6 @@ It should look <i>something</i> like this:
     }
 </pre>
 
-In the <b>OnCreate</b> method of <b>MainApplication.java</b> initialize Freestar.  It should look <i>something</i> like this:
-
-<pre>
-  @Override
-  public void onCreate() {
-    super.onCreate();
-    SoLoader.init(this, /* native exopackage */ false);
-    initializeFlipper(this); // Remove this line if you don't want Flipper enabled
-
-    if (!BuildConfig.DEBUG) {
-      UpdatesController.initialize(this);
-    }
-
-    //Freestar begin
-    FreeStarAds.enableTestAds(BuildConfig.DEBUG); //make sure these are false for production
-    FreeStarAds.enableLogging(BuildConfig.DEBUG);
-    AdRequest adRequest = new AdRequest(this);
-    adRequest.addCustomTargeting("someParam1", "someValue1"); //optional targeting param for pre-fetched ads
-    adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
-    FreeStarAds.init(this, "XqjhRR", adRequest);  //You may use our test key "XqjhRR"
-    //Freestar end
-  }
-</pre>
-
 
 <h2>Modify MainActivity.java</h2>
 
