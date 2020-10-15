@@ -78,6 +78,31 @@ In the <b>OnCreate</b> method of <b>MainApplication.java</b> initialize Freestar
   }
 </pre>
 
+
+<h2>Modify MainActivity.java</h2>
+
+In Android Studio, open <b>MainActivity.java</b>
+
+In the <b>OnCreate</b> method of <b>MainActivity.java</b> initialize Freestar.  It should look <i>something</i> like this:
+
+<pre>
+  @Override
+  public void onCreate() {
+    super.onCreate();
+
+    //Freestar begin
+    FreeStarAds.enableTestAds(true); //set false for production
+    FreeStarAds.enableLogging(true); //set false for production
+    AdRequest adRequest = new AdRequest(this);
+    adRequest.addCustomTargeting("someParam1", "someValue1"); //optional targeting param for pre-fetched ads
+    adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
+    FreeStarAds.init(this, "XqjhRR", adRequest);  //Use our test key "XqjhRR" for all testing runs
+    //Freestar end
+  }
+</pre>
+
+
+
 <h2>Displaying Ads</h2>
 
 The final piece to the puzzle is displaying ads in React Native js code. 
