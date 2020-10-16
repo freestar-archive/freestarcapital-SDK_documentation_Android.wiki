@@ -14,7 +14,7 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 In your Cordova root project folder:
 
 <pre>
-cordova plugin add cordova-plugin-freestar
+cordova plugin add @freestar/cordova-plugin-freestar
 </pre>
 
 
