@@ -1,3 +1,8 @@
+## 10/16/2020
+  **Bugs fixes**
+  - 3.2.9 freestar mediation (core)
+     - fixed bug where startup pre-fetched Admob rewarded ad fails to display
+
 ## 10/07/2020
   **Features**
   - Upgrade to Unity Ads 3.5.0 in our Unity Ads adapter 
@@ -39,7 +44,7 @@
 
 ## 7/15/2020
   **Features**
-  - 3.2.7 freestar mediation (core) - Allow concurrent banner ad requests using an internal queue.
+  - 3.2.7 freestar mediation (core) - Allow concurrent banner ad requests using an internal queue
   - AppLovin SDK dependency updated to AppLovin 9.13.1
   - internal maintenance enhancements for the following adapters:
     - freestar-applovin-adapter:9.13.1.1
@@ -64,11 +69,11 @@
 
 ## 6/26/2020
   **Bug Fixes**
-  - 3.2.5 freestar (core) - fixed preroll ads where 300x250 preroll size was not reporting data properly.
+  - 3.2.5 freestar (core) - fixed preroll ads where 300x250 preroll size was not reporting data properly
 
 ## 6/11/2020
   **Bug Fixes**
-  - 5.9.0.1 Amazon ads adapter - fixed bug in the Amazon ads SDK where it was calling setCookie in WebView across multiple instances too many times and causing many devices to ANR.
+  - 5.9.0.1 Amazon ads adapter - fixed bug in the Amazon ads SDK where it was calling setCookie in WebView across multiple instances too many times and causing many devices to ANR
 
 ## 5/28/2020
   **Features**
