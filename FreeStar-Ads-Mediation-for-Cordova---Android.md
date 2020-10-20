@@ -202,6 +202,14 @@ function onRewardedVideoCompleted(data) {
 
 </pre>
 
+## Toggle Test Mode
+
+You can toggle between test and production mode.  Pass false or omit the following line to turn off test mode.
+
+<pre>
+FreestarPlugin.prototype.setTestModeEnabled( true|false );
+</pre>
+
 
 # Sample Cordova App
 
