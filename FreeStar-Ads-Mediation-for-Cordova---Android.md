@@ -201,3 +201,9 @@ function onRewardedVideoCompleted(data) {
 }
 
 </pre>
+
+
+# Sample Cordova App
+
+Check out our <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Cordova-Sample/hello">Cordova sample</a>.
+
