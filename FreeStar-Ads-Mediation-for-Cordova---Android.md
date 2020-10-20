@@ -207,7 +207,7 @@ function onRewardedVideoCompleted(data) {
 You can toggle between test and production mode.  Pass false or omit the following line to turn off test mode.
 
 <pre>
-FreestarPlugin.prototype.setTestModeEnabled( true|false );
+window.plugins.freestarPlugin.setTestModeEnabled( true|false );
 </pre>
 
 
