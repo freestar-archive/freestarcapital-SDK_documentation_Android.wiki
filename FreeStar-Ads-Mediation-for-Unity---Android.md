@@ -5,7 +5,7 @@ Freestar Ads Mediation - Unity Integration Guide for Android
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
-  <tr>  <td>AdColony</td> <td>4.1.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.3.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>AppLovin</td> <td>9.13.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
