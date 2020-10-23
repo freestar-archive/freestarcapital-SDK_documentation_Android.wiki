@@ -13,7 +13,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
-  <tr>  <td>AdColony</td> <td>4.1.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.3.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>AppLovin</td> <td>9.13.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
@@ -95,7 +95,7 @@ dependencies {
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:17.2.0.4'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.2'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:5.9.0.3'
-    implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.1.4.2' //Fullscreen ads only
+    implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.3.0.0' //Fullscreen ads only
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:17.2.0.5'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.5.0'
