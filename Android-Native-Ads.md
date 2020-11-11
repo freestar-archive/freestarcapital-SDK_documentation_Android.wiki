@@ -1,8 +1,7 @@
 
-<h2>Native Ad</h2>
+# Native Ad
 
 Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
-For example, the ad image or ad icon can be placed on the left and the ad text to the right.  The height of the ad can also be customized.  Many other items can be customized such as colors and font sizes.  Freestar supports 2 templates for Native Ads: **small and medium**.  Developers are welcome to provide overrides of our supplied templates, as long as the elements within the templates are not removed from the files.
 
 <pre>
         NativeAd nativeAd = new NativeAd(this);  //in Activity
@@ -28,7 +27,7 @@ When the native ad is ready, the <strong>onNativeAdLoaded</strong> callback will
 </pre>
 
 Another way to display native ads is to put NativeAd directly into your XML layout as follows.
-<b>NOTE: If you choose this route, then you do not need any code in java or kotlin as the ad
+<b>NOTE: If you choose this route, then you do not need any code in java or kotlin since the ad
 will automatically be fetched and displayed.</b>  Also, if you need to set targeting parameters in the 
 AdRequest, then please use the programmatic approach and do not put the native ad in the layout.
 
@@ -47,15 +46,22 @@ AdRequest, then please use the programmatic approach and do not put the native a
             android:layout_height="wrap_content" /&gt;
 </pre>
 
+# Native Templates
+
+Freestar supports two native ad templates: **small and medium**
+
 ## Modify the Small Template
+
 If you wish to modify the small template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_small_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_small_template_view.xml** in 
-your **app/src/main/res/layout** folder.  You may modify the layout of the template, but do not remove any items as the SDK does require them.
+your **app/src/main/res/layout** folder.  You may modify the template as you wish, but do not delete or remove any items.
 
 
 ## Modify the Medium Template
-If you wish to modify the medium template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_medium_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_medium_template_view.xml** in 
-your **app/src/main/res/layout** folder.
 
+If you wish to modify the medium template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_medium_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_medium_template_view.xml** in 
+your **app/src/main/res/layout** folder.  You may modify the template as you wish, but do not delete or remove any items.
+
+### Modify the colors and font-sizes
 
 If you wish, you can also modify colors and font-sizes by making a copy of 
 <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/fs_native_styles.xml">fs_native_styles.xml</a>
