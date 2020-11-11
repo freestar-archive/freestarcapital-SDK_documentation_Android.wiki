@@ -9,6 +9,7 @@
 
 Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
 
+### Get Started
 <pre>
         NativeAd nativeAd = new NativeAd(this);  //this Activity
         nativeAd.setTemplate( NativeAd.TEMPLATE_SMALL );  //or NativeAd.TEMPLATE_MEDIUM
@@ -32,6 +33,7 @@ When the native ad is ready, the <strong>onNativeAdLoaded</strong> callback will
     }
 </pre>
 
+### Another Way
 Another way to display native ads is to put NativeAd directly into your XML layout as follows.
 <b>NOTE: If you choose this route, then you do not need any code in java or kotlin since the ad
 will automatically be fetched and displayed.</b>  Also, if you need to set targeting parameters in the 
