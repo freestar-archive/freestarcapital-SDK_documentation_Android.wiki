@@ -1,6 +1,12 @@
 
 # Native Ad
 
+### Small Native Ad
+![small native ad](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/small-template-sample.png)
+
+### Medium Native Ad
+![medium native ad](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/medium-template-sample.png)
+
 Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
 
 <pre>
