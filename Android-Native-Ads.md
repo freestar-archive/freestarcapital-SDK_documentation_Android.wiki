@@ -67,9 +67,9 @@ If you wish, you can also modify colors and font-sizes by making a copy of
 <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/fs_native_styles.xml">fs_native_styles.xml</a>
 and copying to your **app/src/main/res/values** folder.
 
+### Small Template Example
+![small native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/small-native-customize.png)
 
+### Medium Template Example
 ![medium native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/medium-native-customize.png)
 
-
-
-![small native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/small-native-customize.png)
