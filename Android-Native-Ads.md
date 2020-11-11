@@ -29,7 +29,7 @@ When the native ad is ready, the <strong>onNativeAdLoaded</strong> callback will
 
 Another way to display native ads is to put NativeAd directly into your XML layout as follows.
 <b>NOTE: If you choose this route, then you do not need any code in java or kotlin as the ad
-will automatically be fetched.</b>  Also, if you need to set targeting parameters in the 
+will automatically be fetched and displayed.</b>  Also, if you need to set targeting parameters in the 
 AdRequest, then please use the programmatic approach and do not put the native ad in the layout.
 
 <pre>
