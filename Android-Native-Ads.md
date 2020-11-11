@@ -56,6 +56,8 @@ AdRequest, then please use the programmatic approach and do not put the native a
 
 Freestar supports two native ad templates: **small and medium**
 
+By default, you are not required to modify the native ad templates.  However, if you want to modify, keep reading...
+
 ## Modify the Small Template
 
 If you wish to modify the small template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_small_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_small_template_view.xml** in 
