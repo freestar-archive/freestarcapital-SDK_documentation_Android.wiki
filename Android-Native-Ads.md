@@ -1,5 +1,4 @@
 
-
 <h2>Native Ad</h2>
 
 Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
@@ -35,9 +34,36 @@ AdRequest, then please use the programmatic approach and do not put the native a
 
 <pre>
             &lt;com.freestar.android.ads.NativeAd xmlns:ads="http://schemas.android.com/apk/res-auto"
-            app:FreestarNativeAdPlacement="test_placement"
-            app:FreestarNativeAdTemplate="SMALL_TEMPLATE"
+            ads:FreestarNativeAdPlacement="test_placement"
+            ads:FreestarNativeAdTemplate="SMALL_TEMPLATE"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" /&gt;
+
+
+            &lt;com.freestar.android.ads.NativeAd xmlns:ads="http://schemas.android.com/apk/res-auto"
+            ads:FreestarNativeAdPlacement="test_placement_2"
+            ads:FreestarNativeAdTemplate="MEDIUM_TEMPLATE"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" /&gt;
 </pre>
 
+## Modify the Small Template
+If you wish to modify the small template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_small_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_small_template_view.xml** in 
+your **app/src/main/res/layout** folder.
+
+
+## Modify the Medium Template
+If you wish to modify the medium template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_medium_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_medium_template_view.xml** in 
+your **app/src/main/res/layout** folder.
+
+
+If you wish, you can also modify colors and font-sizes by making a copy of 
+<a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/fs_native_styles.xml">fs_native_styles.xml</a>
+and copying to your **app/src/main/res/values** folder.
+
+
+![medium native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/medium-native-customize.png)
+
+
+
+![small native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/small-native-customize.png)
