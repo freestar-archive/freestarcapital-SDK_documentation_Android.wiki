@@ -49,7 +49,7 @@ AdRequest, then please use the programmatic approach and do not put the native a
 
 ## Modify the Small Template
 If you wish to modify the small template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_small_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_small_template_view.xml** in 
-your **app/src/main/res/layout** folder.
+your **app/src/main/res/layout** folder.  You may modify the layout of the template, but do not remove any items as the SDK does require them.
 
 
 ## Modify the Medium Template
