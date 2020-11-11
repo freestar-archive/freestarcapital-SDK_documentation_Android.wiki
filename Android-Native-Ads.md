@@ -4,7 +4,7 @@
 Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
 
 <pre>
-        NativeAd nativeAd = new NativeAd(this);  //in Activity
+        NativeAd nativeAd = new NativeAd(this);  //this Activity
         nativeAd.setTemplate( NativeAd.TEMPLATE_SMALL );  //or NativeAd.TEMPLATE_MEDIUM
         nativeAd.setNativeAdListener(...);
         nativeAd.loadAd( adRequest, placement);
