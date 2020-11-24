@@ -11,8 +11,10 @@ Freestar supports the Native Ad unit.  Native ads are well suited for content-ba
 
 ### Get Started
 <pre>
+        import com.freestar.android.ads.NativeAd;
+
         NativeAd nativeAd = new NativeAd(this);  //this Activity
-        nativeAd.setTemplate( NativeAd.TEMPLATE_SMALL );  //or NativeAd.TEMPLATE_MEDIUM
+        nativeAd.setTemplate( com.freestar.android.ads.NativeAd.TEMPLATE_SMALL );  //or NativeAd.TEMPLATE_MEDIUM
         nativeAd.setNativeAdListener(...);
         nativeAd.loadAd( adRequest, placement);
         //Note: you may pass in a "placement" parameter in loadAd but it requires prior remote staff setup
