@@ -76,7 +76,10 @@ Copy **res/drawable/*** to your **app/src/main/res/drawable** folder
 
 
 You may modify ANY of the above files to better meet your needs.  However, when you modify
- **freestar_medium_native_template.xml** or **freestar_small_native_template.xml _please do not remove any elements or rename any id's_**.
+ **freestar_medium_native_template.xml** 
+or 
+**freestar_small_native_template.xml 
+_please do not remove any elements or rename any id's_**.
 
 
 
