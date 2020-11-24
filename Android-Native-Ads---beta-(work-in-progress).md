@@ -60,26 +60,12 @@ Freestar supports two native ad templates: **small and medium**
 
 By default, you are not required to modify the native ad templates.  However, if you want to modify, keep reading...
 
-## Modify the Small Template
+## Modify Small and/or Medium Templates
 
-If you wish to modify the small template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_small_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_small_template_view.xml** in 
-your **app/src/main/res/layout** folder.  You may modify the template as you wish, but do not delete or remove any items.
+If you wish to modify the templates, <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Native-Ads-Templates">get a copy here</a>.  
+You can modify ANY aspect of the layouts:  **freestar_medium_native_template.xml** or **freestar_small_native_template.xml**  
+However, **_please do not remove any elements or rename any id's_**.
 
+Make sure these files exist in your **app/src/main/res/layout** folder.
 
-## Modify the Medium Template
-
-If you wish to modify the medium template, <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/freestar_gnt_medium_template_view.xml">get a copy here</a>.  Make your changes and place **freestar_gnt_medium_template_view.xml** in 
-your **app/src/main/res/layout** folder.  You may modify the template as you wish, but do not delete or remove any items.
-
-### Modify the colors and font-sizes
-
-If you wish, you can also modify colors and font-sizes by making a copy of 
-<a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/fs_native_styles.xml">fs_native_styles.xml</a>
-and copying to your **app/src/main/res/values** folder.
-
-### Small Template Example
-![small native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/small-native-customize.png)
-
-### Medium Template Example
-![medium native template](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/Native-Ads-Templates/medium-native-customize.png)
 
