@@ -69,8 +69,11 @@ By default, you are not required to modify the native ad templates.  However, if
 If you wish to modify the templates, <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Native-Ads-Templates">get a copy here</a>.  
 
 Copy **res/layout/*** to your **app/src/main/res/layout** folder
+
 Copy **res/values/*** to your **app/src/main/res/values** folder
+
 Copy **res/drawable/*** to your **app/src/main/res/drawable** folder
+
 
 You may modify ANY of the above files to better meet your needs.  However, when you modify
  **freestar_medium_native_template.xml** or **freestar_small_native_template.xml _please do not remove any elements or rename any id's_**.
