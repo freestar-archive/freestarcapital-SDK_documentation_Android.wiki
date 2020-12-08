@@ -1,3 +1,7 @@
+## 12/8/2020
+  **Features**
+  - 3.3.0 freestar Native Ad Unit
+
 ## 10/16/2020
   **Bugs fixes**
   - 3.2.9 freestar mediation (core)
