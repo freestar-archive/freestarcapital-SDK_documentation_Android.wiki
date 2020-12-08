@@ -319,7 +319,7 @@ When the rewarded ad is ready, the <strong>onRewardedVideoLoaded</strong> callba
 <pre>
     @Override
     public void onRewardedVideoLoaded(String placement) {
-        rewardedAd.show();  //You can display the rewarded ad now.
+        rewardedAd.showRewardAd("my_optional_secret", "my_optional_userid", "Gold Coins", "100");  //Display Ad
         
         //Note: Placement will be null if not specified in the original <strong>loadAd</strong> request.
     }
@@ -354,6 +354,11 @@ When the user has closed the rewarded ad, the following callback will occur:
 ❗⚠ Please assume that ads will expire in about 1 hour after the loaded callback.  Meaning, you may <i>cache</i> an ad 
   in your app or game, but must be displayed within the alloted hour.  Also note that some SDK partners, at their own discretion, may expire their ads earlier than one hour.
 </blockquote>
+
+
+<h2>Native Ad Unit</h2>
+
+Freestar supports <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Native Ad format</a> where you may customize the look and feel of the ad itself.  
 
 
 <h2>Sample Project</h2>
