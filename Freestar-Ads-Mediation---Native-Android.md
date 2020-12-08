@@ -356,9 +356,14 @@ When the user has closed the rewarded ad, the following callback will occur:
 </blockquote>
 
 
+
+
 <h2>Native Ad Unit</h2>
 
 Freestar supports <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Native Ad format</a> where you may customize the look and feel of the ad itself.  
+
+
+
 
 
 <h2>Sample Project</h2>
