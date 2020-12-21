@@ -357,6 +357,39 @@ When the user has closed the rewarded ad, the following callback will occur:
 
 
 
+<h2>Preroll Ad</h2>
+
+Freestar supports pre-roll video ads.
+
+<pre>
+
+        PrerollAd prerollAd = new PrerollAd(this);  //Activity context
+        preRollVideoAd.loadAd(adRequest, AdSize.PREROLL_320_480, "optional-placement-string", listener);
+       
+</pre>
+
+When the pre-roll ad is ready, the <strong>onPrerollAdLoaded</strong> callback will occur:
+
+<pre>
+    @Override
+    public void onPrerollAdLoaded(View prerollView, String placement) {
+
+        ((ViewGroup) findViewById(R.id.ad_container)).removeAllViews();
+        ((ViewGroup) findViewById(R.id.ad_container)).addView(prerollView);   
+   
+    }
+</pre>
+
+<h2>Additional Preroll Dependency</h2>
+
+Pre-roll ads require the Google IMA SDK.  Please include the following in your <code>app/build.gradle</code>:
+
+<pre>
+implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.11.2'
+</pre>
+
+Please see the <code>MainActivity.java</code> of our sample app at the bottom of this page to see how pre-roll ads work.
+
 
 <h2>Native Ad Unit</h2>
 
