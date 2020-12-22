@@ -364,7 +364,7 @@ Freestar supports preroll video ads.
 <pre>
 
         PrerollAd prerollAd = new PrerollAd(this);  //Activity context
-        preRollVideoAd.loadAd(adRequest, AdSize.PREROLL_320_480, "optional-placement-string", listener);
+        prerollAd.loadAd(adRequest, AdSize.PREROLL_320_480, "optional-placement-string", listener);
        
 </pre>
 
