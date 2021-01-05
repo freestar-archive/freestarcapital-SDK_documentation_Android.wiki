@@ -19,9 +19,9 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>19.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>19.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google IMA SDK</td> <td>3.11.2</td>  <td>Preroll</td> </tr>
+  <tr>  <td>Admob</td> <td>19.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>19.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google IMA SDK</td> <td>3.21.4</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -96,7 +96,7 @@ dependencies {
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.2'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:6.0.0.0'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.3.0.0' //Fullscreen ads only
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:19.5.0.0'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:19.6.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.5.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //Fullscreen ads only
@@ -105,7 +105,7 @@ dependencies {
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.12.0.0'
 
     implementation 'com.applovin:applovin-sdk:9.13.1'
-    implementation 'com.google.android.gms:play-services-ads:19.5.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
+    implementation 'com.google.android.gms:play-services-ads:19.6.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
     implementation('com.google.android.ads.consent:consent-library:1.0.7') {
         exclude group: 'com.android.support'
         exclude group: 'com.google.code.gson', module: 'gson'
@@ -125,8 +125,14 @@ dependencies {
     }
     implementation 'androidx.constraintlayout:constraintlayout:2.0.4' //new dependency requirement
 
-    //Note: if you are using Preroll, un-comment the following line:
-    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.11.2'
+    //Note: if you are using Preroll, un-comment the following lines:
+    //start preroll
+    implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.21.4'
+    implementation 'com.google.android.exoplayer:exoplayer-core:2.12.1'
+    implementation 'com.google.android.exoplayer:exoplayer-ui:2.11.1'
+    implementation 'com.google.android.exoplayer:extension-ima:2.12.1'
+    //end preroll
+
     //end, FreeStar
     
 </pre>
