@@ -1,3 +1,7 @@
+## 1/5/2020
+  **Features**
+  - Updated freestar-google-adapter:19.6.0.0 to support preroll ads per Google IMA SDK v3.21.4
+
 ## 12/8/2020
   **Features**
   - 3.3.0 freestar Native Ad Unit
