@@ -82,6 +82,9 @@ repositories {
 }
 </pre>
 
+
+<h2>Dependencies</h2>
+
 Add all the dependencies in your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle
