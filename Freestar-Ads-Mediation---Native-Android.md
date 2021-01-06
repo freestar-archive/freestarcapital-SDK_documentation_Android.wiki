@@ -136,7 +136,7 @@ dependencies {
     implementation 'com.google.android.exoplayer:extension-ima:2.12.1'
     //end preroll
 
-    //end, FreeStar
+    //end, Freestar
     
 </pre>
 
