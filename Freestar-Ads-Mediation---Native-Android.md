@@ -389,7 +389,7 @@ When the preroll ad is ready, the <strong>onPrerollAdLoaded</strong> callback wi
     }
 </pre>
 
-<h2>Additional Preroll Dependency</h2>
+<h2>Additional Preroll Dependencies</h2>
 
 As mentioned in the dependencies section above, please take of note of the preroll-specific dependencies.
 
@@ -399,8 +399,6 @@ Please see the <code>MainActivity.java</code> of our sample app at the bottom of
 <h2>Native Ad Unit</h2>
 
 Freestar supports <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Native Ad format</a> where you may customize the look and feel of the ad itself.  
-
-
 
 
 
