@@ -388,11 +388,7 @@ When the preroll ad is ready, the <strong>onPrerollAdLoaded</strong> callback wi
 
 <h2>Additional Preroll Dependency</h2>
 
-Preroll ads require the Google IMA SDK.  Please include the following in your <code>app/build.gradle</code>:
-
-<pre>
-implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.11.2'
-</pre>
+As mentioned in the dependencies section above, please take of note of the preroll-specific dependencies.
 
 Please see the <code>MainActivity.java</code> of our sample app at the bottom of this page to see how preroll ads work.
 
