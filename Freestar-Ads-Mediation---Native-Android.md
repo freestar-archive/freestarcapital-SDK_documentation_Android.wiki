@@ -384,7 +384,8 @@ When the preroll ad is ready, the <strong>onPrerollAdLoaded</strong> callback wi
     public void onPrerollAdLoaded(View prerollView, String placement) {
 
         ((ViewGroup) findViewById(R.id.ad_container)).removeAllViews();
-        ((ViewGroup) findViewById(R.id.ad_container)).addView(prerollView);   
+        ((ViewGroup) findViewById(R.id.ad_container)).addView(prerollView); //add view to layout
+        prerollAd.showAd();  //play the video ad
    
     }
 </pre>
