@@ -392,7 +392,7 @@ When the preroll ad is ready, the <strong>onPrerollAdLoaded</strong> callback wi
 
 <h2>Additional Preroll Dependencies</h2>
 
-As mentioned in the dependencies section above, please take of note of the preroll-specific dependencies.
+As mentioned in the <a href="#dependencies">dependencies</a> section above, please take of note of the preroll-specific dependencies.
 
 Please see the <code>MainActivity.java</code> of our sample app at the bottom of this page to see how preroll ads work.
 
