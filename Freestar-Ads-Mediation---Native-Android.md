@@ -88,7 +88,7 @@ android {
 
 <h2>Dependencies</h2>
 
-Merge the following dependencies to your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
+Merge the following dependencies into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle  (example app-level build.gradle)
 
@@ -150,7 +150,7 @@ dependencies {
 Note: The values will be different for your final production build.
 </blockquote>
 
-Within the application tag of your AndroidManifest.xml, merge in the following meta-data tags:
+Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of your **AndroidManifest.xml**
 
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
