@@ -34,8 +34,34 @@ Follow the simple steps below to start monetizing with Freestar Ads in your nati
 
 <h2>Project Setup</h2>
 
-Your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a> should have the following:
+<h3>Modify Gradle</h3>
 
+Specify repositories in your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">top-level build.gradle</a>:
+
+https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle  (top-level build.gradle example)
+
+<pre>
+repositories {
+    maven { url 'https://jitpack.io' }
+    maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
+    maven { url 'https://tapjoy.bintray.com/maven' }
+    maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
+    
+    // If you're using a version of Gradle greater than or equal to 4.1, you must use:
+    google()
+
+    // If you're using a version of Gradle lower than 4.1, you must use:
+    maven { url 'https://maven.google.com' }
+
+    flatDir {
+        dirs 'libs'
+    }
+}
+</pre>
+
+<h3>Modify app-level build.gradle</h3>
+
+Merge the following into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
 
 <pre>
 android {
@@ -59,35 +85,12 @@ android {
 }
 </pre>
 
-Specify repositories in your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">top-level build.gradle</a>:
-
-https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle
-
-<pre>
-repositories {
-    maven { url 'https://jitpack.io' }
-    maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
-    maven { url 'https://tapjoy.bintray.com/maven' }
-    maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
-    
-    // If you're using a version of Gradle greater than or equal to 4.1, you must use:
-    google()
-
-    // If you're using a version of Gradle lower than 4.1, you must use:
-    maven { url 'https://maven.google.com' }
-
-    flatDir {
-        dirs 'libs'
-    }
-}
-</pre>
-
 
 <h2>Dependencies</h2>
 
-Add all the dependencies in your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
+Merge the following dependencies to your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
 
-https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle
+https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle  (example app-level build.gradle)
 
 <pre>
 dependencies {
@@ -147,7 +150,7 @@ dependencies {
 Note: The values will be different for your final production build.
 </blockquote>
 
-Within the application tag of your AndroidManifest.xml, please add the following meta-data tags:
+Within the application tag of your AndroidManifest.xml, merge in the following meta-data tags:
 
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
