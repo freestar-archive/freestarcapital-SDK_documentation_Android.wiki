@@ -150,6 +150,13 @@ Note: The values will be different for your final production build.
 <pre>
 Within the application tag of your AndroidManifest.xml, make sure to add
 
+
+&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.freestar.android.sample"&gt;
+
+
    &lt;application
         
        &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
