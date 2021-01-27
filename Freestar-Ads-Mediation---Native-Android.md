@@ -148,7 +148,7 @@ Note: The values will be different for your final production build.
 </blockquote>
 
 <pre>
-Within the application tag of your AndroidManifest.xml, make sure to add the following meta-data tags:
+Within the application tag of your AndroidManifest.xml, please add the following meta-data tags:
 
 
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
