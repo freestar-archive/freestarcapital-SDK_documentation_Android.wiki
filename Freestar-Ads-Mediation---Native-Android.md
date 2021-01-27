@@ -36,7 +36,7 @@ Follow the simple steps below to start monetizing with Freestar Ads in your nati
 
 <h3>Modify Gradle</h3>
 
-Specify repositories in your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">top-level build.gradle</a>:
+Merge in the following repositories to your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">top-level build.gradle</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle  (top-level build.gradle example)
 
