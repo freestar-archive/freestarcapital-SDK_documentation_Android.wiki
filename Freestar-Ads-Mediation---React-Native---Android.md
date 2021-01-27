@@ -59,9 +59,14 @@ It should look <i>something</i> like this:
 
 In Android Studio, open <b>MainActivity.java</b>
 
-In the <b>OnCreate</b> method of <b>MainActivity.java</b> initialize Freestar.  It should look <i>something</i> like this:
+In the <b>onCreate</b> method of <b>MainActivity.java</b> initialize Freestar.  It should look <i>something</i> like this:
 
 <pre>
+
+//Put these import statements at the top
+import com.freestar.android.ads.AdRequest;
+import com.freestar.android.ads.FreeStarAds;  
+
   @Override
   public void onCreate() {
     super.onCreate();
