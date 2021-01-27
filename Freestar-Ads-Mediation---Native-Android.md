@@ -147,10 +147,9 @@ dependencies {
 Note: The values will be different for your final production build.
 </blockquote>
 
-<pre>
 Within the application tag of your AndroidManifest.xml, please add the following meta-data tags:
 
-
+<pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
