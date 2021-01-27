@@ -91,8 +91,8 @@ The final piece to the puzzle is displaying ads in React Native js code.
 In your application js, make sure to import our Freestar React plugin:
 
 <pre>
-import FreestarReactBridge from 'freestar-plugin-react';
-import BannerAd from 'freestar-plugin-react/BannerAd';
+import FreestarReactBridge from '@freestar/freestar-plugin-react-native';
+import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 </pre>
 
 <h3>Interstitial Ads</h3>
