@@ -36,7 +36,7 @@ Follow the simple steps below to start monetizing with Freestar Ads in your nati
 
 <h3>Modify Gradle</h3>
 
-Merge in the following repositories to your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">top-level build.gradle</a>:
+Merge in the following repositories to your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle">TOP-LEVEL build.gradle</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle  (top-level build.gradle example)
 
@@ -46,32 +46,33 @@ repositories {
     maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
     maven { url 'https://tapjoy.bintray.com/maven' }
     maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
-    
-    // If you're using a version of Gradle greater than or equal to 4.1, you must use:
-    google()
+}
+</pre>
 
-    // If you're using a version of Gradle lower than 4.1, you must use:
-    maven { url 'https://maven.google.com' }
+Use build tools version 4.0.1 or greater:
 
-    flatDir {
-        dirs 'libs'
+<pre>
+buildscript {
+
+    dependencies {
+        classpath("com.android.tools.build:gradle:4.0.1")  //Make sure to use 4.0.1  or greater
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
     }
 }
 </pre>
 
 <h3>Modify app-level build.gradle</h3>
 
-Merge the following into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
+Merge the following into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">APP-LEVEL build.gradle</a>:
 
 <pre>
 android {
 
     defaultConfig {
 
-        minSdkVersion 19
-
-        // ... existing settings ...
-    
+        minSdkVersion 19  //Important: 19 is the minimum SDK int level supported!
+   
         multiDexEnabled true
     }
 
@@ -88,7 +89,7 @@ android {
 
 <h2>Dependencies</h2>
 
-Merge the following dependencies into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">app-level build.gradle</a>:
+Merge the following dependencies into your <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle">APP-LEVEL build.gradle</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle  (example app-level build.gradle)
 
@@ -158,7 +159,6 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     package="com.freestar.android.sample"&gt;
 
 
@@ -167,7 +167,6 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
        &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
 
        &lt;meta-data
-            tools:replace="android:value"
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-3940256099942544~3347511713"/&gt;
 
