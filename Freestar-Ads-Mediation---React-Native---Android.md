@@ -5,7 +5,7 @@ Start displaying Freestar Ads in your existing React Native app running on Andro
 
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working React Native app running on an Android device.  This document will not show how to create a React Native app running under Android as that would be beyond the scope of Freestar Ads Mediation.  This means you will have already done an 'expo eject' to create the native Android and iOS builds.
+• Before we begin, you must have a working React Native app running on an Android device.  This document will not show how to create a React Native app running under Android as that would be beyond the scope of Freestar Ads Mediation. 
 
 • Make sure you have the latest version of Android Studio.
 
