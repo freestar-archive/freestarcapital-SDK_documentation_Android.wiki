@@ -16,6 +16,11 @@ Open the Android native build project using Android Studio.  It is located in <b
 Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Native-Android">Native Android Project Setup Guide here</a>, which is modification of the <b>build.gradle</b> and <b>AndroidManifest.xml</b> 
 
 After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
+Make sure you uncommented the following line in your app/build.gradle:
+<pre>
+implementation 'com.freestar.android.ads:react-native-android:1.0.2'
+</pre>
+
 
 <h2>Install our npm package</h2>
 
@@ -38,7 +43,7 @@ It should look <i>something</i> like this:
     protected List<ReactPackage> getPackages() {
       List<ReactPackage> packages = new PackageList(this).getPackages();
       packages.add(new ModuleRegistryAdapter(mModuleRegistryProvider));
-      packages.add(new FreestarReactPackage());  //Freestar - this is our only line in this method
+      packages.add(new com.freestar.android.ads.react.FreestarReactPackage());  //This is the only Freestar line in this file
       return packages;
     }
 </pre>
@@ -170,7 +175,6 @@ FreestarReactBridge.loadRewardAd(null);
          style={{width: 320, height: 50}}    //Do not use other values besides 320 and 50 for small banner
          requestOptions={
             {
-               size:'BANNER',  //size is mandatory; everything else optional
                //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
                targetingParams: {
                      'someparam1': 'somevalue1',
@@ -188,11 +192,10 @@ FreestarReactBridge.loadRewardAd(null);
 <h3>Medium Rectangle Banner Ad 300x250 - MREC</h3>
 
 <pre>
-      &lt;BannerAd
+      &lt;MrecBannerAd
          style={{width: 300, height: 250}}    //Do not use other values besides 300 and 250 for mrec banner
          requestOptions={
             {
-               size:'MREC',  //size is mandatory; everything else optional
                //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
                targetingParams: {
                      'someparam1': 'somevalue1',
