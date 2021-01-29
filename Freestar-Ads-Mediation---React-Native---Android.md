@@ -90,7 +90,7 @@ import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
 </pre>
 
-<h3>Interstitial Ads</h3>
+<h3>Fullscreen Interstitial Ads</h3>
 
 We start by subscribing to the Interstitial callbacks:
 
@@ -126,7 +126,7 @@ To load an interstitial ad:
 FreestarReactBridge.loadInterstitialAd(null);
 </pre>
 
-<h3>Rewarded Ads</h3>
+<h3>Fullscreen Rewarded Ads</h3>
 
 We start by subscribing to the Rewarded callbacks:
 
