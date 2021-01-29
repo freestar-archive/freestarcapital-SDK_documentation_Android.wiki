@@ -139,6 +139,9 @@ dependencies {
     implementation 'com.google.android.exoplayer:extension-ima:2.12.1'
     //end preroll
 
+    //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
+    //implementation 'com.freestar.android.ads:react-native-android:1.0.2'
+
     //end, Freestar
     
 </pre>
