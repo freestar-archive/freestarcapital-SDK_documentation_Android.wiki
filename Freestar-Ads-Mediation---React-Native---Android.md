@@ -25,17 +25,6 @@ In your React Native project root folder, install our Freestar npm package:
 npm install --save @freestar/freestar-plugin-react-native
 </pre>
 
-<h2>Copy java files</h2>
-
-<b>Manually copy</b> 3 java files:
-<pre> 
-[your react project]/node_modules/freestar-plugin-react/android/FreestarReactPackage.java
-[your react project]/node_modules/freestar-plugin-react/android/FreestarReactBridge.java
-[your react project]/node_modules/freestar-plugin-react/android/FreestarBannerAdViewManager.java
-</pre>
-
-to the same folder where your <b>MainApplication.java</b> resides in your Android project.  You will need to modify the package names of these 3 files to the same package name as that of your MainApplication.java.  The package name is at the top of the java source file.
-
 <h2>Modify MainApplication.java</h2>
 
 In Android Studio, open <b>MainApplication.java</b>
