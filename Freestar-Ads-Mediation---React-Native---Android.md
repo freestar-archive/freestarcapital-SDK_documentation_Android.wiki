@@ -87,6 +87,7 @@ In your application js, make sure to import our Freestar React plugin:
 <pre>
 import FreestarReactBridge from '@freestar/freestar-plugin-react-native';
 import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
+import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
 </pre>
 
 <h3>Interstitial Ads</h3>
