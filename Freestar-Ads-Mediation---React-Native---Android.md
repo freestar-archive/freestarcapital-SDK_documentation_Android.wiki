@@ -121,6 +121,8 @@ FreestarReactBridge.subscribeToInterstitialCallbacks((eventName, placement) => {
 
 To load an interstitial ad:
 
+Note: Please do not "prefetch" the next interstial ad on app startup or after dismissals or no-fills; we do this automatically and internally for you.
+
 <pre>
 //In this case, we use the default placement, so we pass null for the placement name.
 FreestarReactBridge.loadInterstitialAd(null);
@@ -163,6 +165,8 @@ FreestarReactBridge.subscribeToRewardCallbacks((eventName, placement, rewardName
 </pre>
 
 To load a Rewarded ad:
+
+Note: Please do not "prefetch" the next rewarded ad on app startup or after dismissals or no-fills; we do this automatically and internally for you.
 
 <pre>
 //In this case, we use the default placement, so we pass null for the placement name.
