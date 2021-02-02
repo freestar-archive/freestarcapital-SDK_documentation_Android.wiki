@@ -226,6 +226,8 @@ Freestar Ads allows for custom targeting parameters that will be sent to our Goo
 
 <h2>Interstitial Ad</h2>
 
+Note: Please do not "prefetch" the next interstial ad on app startup or after dismissals or no-fills; we do this automatically and internally for you.
+
 <pre>
 InterstitialAd interstitialAd = new InterstitialAd(this, this); //Requires Activity context
 interstitialAd.loadAd(adRequest);
@@ -319,6 +321,8 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
 
 
 <h2>Rewarded Ad</h2>
+
+Note: Please do not "prefetch" the next rewarded ad on app startup or after dismissals or no-fills; we do this automatically and internally for you.
 
 <blockquote>
   A common myth regarding Rewarded Ads is publishers are required to <i>give something</i> to the user.
