@@ -134,14 +134,16 @@ dependencies {
 
     //Note: if you are using Preroll, un-comment the following lines:
     //start preroll
+    /*
     implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.21.4'
     implementation 'com.google.android.exoplayer:exoplayer-core:2.12.1'
     implementation 'com.google.android.exoplayer:exoplayer-ui:2.11.1'
     implementation 'com.google.android.exoplayer:extension-ima:2.12.1'
+    */
     //end preroll
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
-    //implementation 'com.freestar.android.ads:react-native-android:1.0.2'
+    //implementation 'com.freestar.android.ads:react-native-android:1.0.3'
 
     //end, Freestar
     
