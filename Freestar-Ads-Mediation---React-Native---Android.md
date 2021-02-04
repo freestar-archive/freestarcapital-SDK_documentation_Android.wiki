@@ -62,8 +62,8 @@ import com.freestar.android.ads.AdRequest;
 import com.freestar.android.ads.FreeStarAds;  
 
   @Override
-  public void onCreate() {
-    super.onCreate();
+  public void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
 
     //Freestar begin
     FreeStarAds.enableTestAds(true); //set false for production
@@ -72,6 +72,9 @@ import com.freestar.android.ads.FreeStarAds;
     adRequest.addCustomTargeting("someParam1", "someValue1"); //optional targeting param for pre-fetched ads
     adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
     FreeStarAds.init(this, "XqjhRR", adRequest);  //Use our test key "XqjhRR" for all testing runs
+
+    //FreeStarAds.init(this, "XqjhRR");   //also works
+
     //Freestar end
   }
 </pre>
@@ -180,6 +183,7 @@ FreestarReactBridge.loadRewardAd(null);
          style={{width: 320, height: 50}}    //Do not use other values besides 320 and 50 for small banner
          requestOptions={
             {
+               size: 'BANNER',
                //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
                targetingParams: {
                      'someparam1': 'somevalue1',
@@ -195,6 +199,28 @@ FreestarReactBridge.loadRewardAd(null);
 </pre>
 
 <h3>Medium Rectangle Banner Ad 300x250 - MREC</h3>
+
+<pre>
+      &lt;BannerAd
+         style={{width: 300, height: 250}}    //Do not use other values besides 300 and 250 for mrec banner
+         requestOptions={
+            {  
+               size: 'MREC',
+               //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
+               targetingParams: {
+                     'someparam1': 'somevalue1',
+                     'someparam2': 'somevalue2',
+                     'someparam3': 'somevalue3',
+               },
+               testDeviceIds: ['deviceId1','deviceId2', 'deviceId3']
+            }
+         }
+         onBannerAdLoaded={someBannerLoadedHandler}
+         onBannerAdFailedToLoad={someBannerFailedHandler}
+      /&gt;
+</pre>
+
+Another way to display MREC as follows.  Specify 'MrecBannerAd' and do not specify the 'size' in requestOptions.
 
 <pre>
       &lt;MrecBannerAd
