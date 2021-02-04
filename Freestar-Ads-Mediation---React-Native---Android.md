@@ -73,7 +73,8 @@ import com.freestar.android.ads.FreeStarAds;
     adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
     FreeStarAds.init(this, "XqjhRR", adRequest);  //Use our test key "XqjhRR" for all testing runs
 
-    //FreeStarAds.init(this, "XqjhRR");   //also works
+    //The following init also works if you don't use custom targeting 
+    //FreeStarAds.init(this, "XqjhRR");
 
     //Freestar end
   }
