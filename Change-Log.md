@@ -1,3 +1,8 @@
+## 2/20/2020
+  **Features**
+  - Verified Facebook Ads per FAN SDK v6.2.1
+  - Updated freestar-adcolony-adapter:4.4.1.0 using Adcolony SDK v4.4.1
+
 ## 1/5/2020
   **Features**
   - Updated freestar-google-adapter:19.6.0.0 to support preroll ads per Google IMA SDK v3.21.4
