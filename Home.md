@@ -1,6 +1,6 @@
 # Freestar Ads Mediation - Android Documentation
 
-<a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/FreeStar-Ads-Mediation---Native-Android">Native Android</a>
+<a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android">Native Android</a>
 
 <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/FreeStar-Ads-Mediation-for-Unity---Android">Unity 3D Android</a>
 
