@@ -1,3 +1,7 @@
+## 2/22/2021
+  - 3.3.1 freestar mediation (core)
+     - GDPR update - allow all mediation SDK partners to participate in all auctions; no longer filter any out.
+
 ## 2/20/2020
   **Features**
   - Verified Facebook Ads per FAN SDK v6.2.1
