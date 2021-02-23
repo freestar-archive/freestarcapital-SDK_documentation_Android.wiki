@@ -196,7 +196,7 @@ Use the following simple api in conjunction with your existing Consent Managemen
 FreestarAds.setGDPR(Context context, boolean isSubjectToGDPR, String iabConsentString);
 
 // Indicates if the device is subject to GDPR by checking device locale.  No network required!
-FreestarAds.isSubjectToGDPR(Context context);
+FreeStarAds.isSubjectToGDPR(Context context);
 </pre>
 
 <h2>Initialize Freestar Ads</h2>
