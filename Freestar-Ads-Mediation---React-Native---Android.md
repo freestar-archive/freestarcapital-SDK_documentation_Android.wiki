@@ -18,7 +18,7 @@ Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android
 After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
 Make sure you uncommented the following line in your app/build.gradle:
 <pre>
-implementation 'com.freestar.android.ads:react-native-android:1.0.5'
+implementation 'com.freestar.android.ads:react-native-android:1.0.7'
 </pre>
 
 
@@ -92,6 +92,8 @@ In your application js, make sure to import our Freestar React plugin:
 import FreestarReactBridge from '@freestar/freestar-plugin-react-native';
 import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
+import MrecBannerAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
+import MrecBannerAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
 </pre>
 
 <h3>Fullscreen Interstitial Ads</h3>
@@ -239,6 +241,48 @@ Another way to display MREC as follows.  Specify 'MrecBannerAd' and do not speci
          }
          onBannerAdLoaded={someBannerLoadedHandler}
          onBannerAdFailedToLoad={someBannerFailedHandler}
+      /&gt;
+</pre>
+
+<h3>Small Native Ad 360x100</h3>
+
+<pre>
+      &lt;SmallNativeAd
+         style={{width: 360, height: 100}}
+         requestOptions={
+            {
+               //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
+               targetingParams: {
+                     'someparam1': 'somevalue1',
+                     'someparam2': 'somevalue2',
+                     'someparam3': 'somevalue3',
+               },
+               testDeviceIds: ['deviceId1','deviceId2', 'deviceId3']
+            }
+         }
+         onNativeAdLoaded={someNativeLoadedHandler}
+         onNativeAdFailedToLoad={someNativeFailedHandler}
+      /&gt;
+</pre>
+
+<h3>Medium Native Ad 360x350</h3>
+
+<pre>
+      &lt;MediumNativeAd
+         style={{width: 360, height: 350}}
+         requestOptions={
+            {
+               //placement: 'home_page_p1' //NOTE: if this placement has not been setup in the back-end, then do NOT specify placement
+               targetingParams: {
+                     'someparam1': 'somevalue1',
+                     'someparam2': 'somevalue2',
+                     'someparam3': 'somevalue3',
+               },
+               testDeviceIds: ['deviceId1','deviceId2', 'deviceId3']
+            }
+         }
+         onNativeAdLoaded={someNativeLoadedHandler}
+         onNativeAdFailedToLoad={someNativeFailedHandler}
       /&gt;
 </pre>
 
