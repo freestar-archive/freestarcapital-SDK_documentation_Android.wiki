@@ -285,7 +285,7 @@ Another way to display MREC as follows.  Specify 'MrecBannerAd' and do not speci
          onNativeAdFailedToLoad={someNativeFailedHandler}
       /&gt;
 </pre>
-For more information on how to customize the look and feel of the SmallNativeAd or MediumNativeAd please see <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">here</href>.
+For more information on how to customize the look and feel of the **SmallNativeAd **or **MediumNativeAd **please see <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">here</href>.
 
 
 Please have a look at our sample code to see how it all works: <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React_Native_Android_Sample/AwesomeProject/App.js">App.js</a>
