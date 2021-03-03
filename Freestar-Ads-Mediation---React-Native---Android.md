@@ -92,8 +92,8 @@ In your application js, make sure to import our Freestar React plugin:
 import FreestarReactBridge from '@freestar/freestar-plugin-react-native';
 import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
-import MrecBannerAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
-import MrecBannerAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
+import SmallNativeAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
+import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
 </pre>
 
 <h3>Fullscreen Interstitial Ads</h3>
