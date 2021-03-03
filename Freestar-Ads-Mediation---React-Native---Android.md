@@ -223,7 +223,7 @@ FreestarReactBridge.loadRewardAd(null);
       /&gt;
 </pre>
 
-Another way to display MREC as follows.  Specify 'MrecBannerAd' and do not specify the 'size' in requestOptions.
+**Another simple way to display MREC** is as follows.  Specify 'MrecBannerAd' and do not specify the 'size' in requestOptions.
 
 <pre>
       &lt;MrecBannerAd
