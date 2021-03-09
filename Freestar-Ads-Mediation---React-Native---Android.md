@@ -66,6 +66,13 @@ import com.freestar.android.ads.FreeStarAds;
     super.onCreate(savedInstanceState);
 
     //Freestar begin
+
+    /**
+     * Note: When the enable-test-ads flag is set to [true], there will be a dialog prompt to choose 
+     * mediation partners.  Set to [false] to remove that dialog and when getting ready to release
+     * to production.
+     * 
+    */
     FreeStarAds.enableTestAds(true); //set false for production
     FreeStarAds.enableLogging(true); //set false for production
     AdRequest adRequest = new AdRequest(this);
