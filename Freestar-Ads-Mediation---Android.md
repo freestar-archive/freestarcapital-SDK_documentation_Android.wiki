@@ -143,7 +143,7 @@ dependencies {
     //end preroll
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
-    //implementation 'com.freestar.android.ads:react-native-android:1.0.5'
+    //implementation 'com.freestar.android.ads:react-native-android:1.0.7'
 
     //end, Freestar
     
