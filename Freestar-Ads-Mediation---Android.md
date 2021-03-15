@@ -16,7 +16,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AdColony</td> <td>4.4.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Amazon</td> <td>6.0.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>AppLovin</td> <td>9.13.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Admob</td> <td>19.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -24,6 +24,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google IMA SDK</td> <td>3.21.4</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.9.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -46,6 +47,32 @@ repositories {
     maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
     maven { url 'https://tapjoy.bintray.com/maven' }
     maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
+
+    maven {
+            url  "https://timehop.bintray.com/nimbus-android"
+            credentials {
+                username "freestar-stocktwits@timehop"
+                password "82d36f46b76d8f98f10536ec41463157fd724574"
+            }
+            metadataSources {
+                mavenPom()
+                artifact()
+                ignoreGradleMetadataRedirection()
+            }
+    }
+    maven {
+            url  "https://timehop.bintray.com/nimbus-openrtb"
+            credentials {
+                username "freestar-stocktwits@timehop"
+                password "82d36f46b76d8f98f10536ec41463157fd724574"
+            }
+
+            metadataSources {
+                mavenPom()
+                artifact()
+                ignoreGradleMetadataRedirection()
+            }
+    }
 }
 </pre>
 
@@ -98,18 +125,19 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:3.3.1'
+    implementation 'com.freestar.android.ads:freestar:3.3.2'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:19.5.0.0'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.13.1.2'
     implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:6.0.0.0'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.4.1.0' //Fullscreen ads only
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:19.6.0.0'
-    implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:3.4.0.3'
+    implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.0'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.5.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //Fullscreen ads only
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.0'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //Fullscreen ads only
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.12.0.0'
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.9.1.0'
 
     implementation 'com.applovin:applovin-sdk:9.13.1'
     implementation 'com.google.android.gms:play-services-ads:19.6.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
@@ -141,6 +169,10 @@ dependencies {
     implementation 'com.google.android.exoplayer:extension-ima:2.12.1'
     */
     //end preroll
+
+    //nimbus
+    implementation "com.adsbynimbus.android:nimbus:1.9.1" // Full Nimbus SDK with NimbusAdManager
+    implementation "com.adsbynimbus.android:extension-okhttp:1.9.1" // Use OkHttp with NimbusAdManager
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.0.7'
