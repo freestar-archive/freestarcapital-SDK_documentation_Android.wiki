@@ -5,7 +5,7 @@
   - Added Tablet banner 728x90
   - Added Skip button for preroll ads
   - Updated our React Native plugin offering
-  - See <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android">Freestar-Ads-Mediation - Android</href> integration instructions.
+  - See <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android">Freestar-Ads-Mediation - Android</a> integration instructions.
 
 ## 2/22/2021
   - 3.3.1 freestar mediation (core)
