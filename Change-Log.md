@@ -1,5 +1,4 @@
 ## 3/15/2021
-  **Features**
   - Freestar core SDK v3.3.2
   - Updated our Criteo adapter to use the Criteo 4.2.1 SDK
   - Added new Nimbus demand source partner using Nimbus 1.9.1 SDK
