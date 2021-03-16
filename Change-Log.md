@@ -1,3 +1,12 @@
+## 3/15/2021
+  **Features**
+  - Freestar core SDK v3.3.2
+  - Updated our Criteo adapter to use the Criteo 4.2.1 SDK
+  - Added new Nimbus demand source partner using Nimbus 1.9.1 SDK
+  - Added Tablet banner 728x90
+  - Added Skip button for preroll ads
+  - Updated our React Native plugin offering
+
 ## 2/22/2021
   - 3.3.1 freestar mediation (core)
      - GDPR update - allow all mediation SDK partners to participate in all auctions; no longer filter any out.
