@@ -258,6 +258,7 @@ FreestarReactBridge.loadRewardAd(null);
 <h3>Small Native Ad 360x100</h3>
 
 <pre>
+      //Note: The ad width should actually be the full screen width.  360 (below) is for demonstration purposes.
       &lt;SmallNativeAd
          style={{width: 360, height: 100}}
          requestOptions={
@@ -279,6 +280,7 @@ FreestarReactBridge.loadRewardAd(null);
 <h3>Medium Native Ad 360x350</h3>
 
 <pre>
+      //Note: The ad width should actually be the full screen width.  360 (below) is for demonstration purposes.
       &lt;MediumNativeAd
          style={{width: 360, height: 350}}
          requestOptions={
