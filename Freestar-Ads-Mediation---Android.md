@@ -169,7 +169,7 @@ dependencies {
     implementation "com.adsbynimbus.android:extension-okhttp:1.9.1" // Use OkHttp with NimbusAdManager
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
-    //implementation 'com.freestar.android.ads:react-native-android:1.0.7'
+    //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
 
     //end, Freestar
     
