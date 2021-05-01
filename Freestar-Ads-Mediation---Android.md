@@ -45,7 +45,7 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.g
 repositories {
     maven { url 'https://jitpack.io' }
     maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
-    maven { url 'https://tapjoy.bintray.com/maven' }
+    maven { url "https://sdk.tapjoy.com/" }
     maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
 
     maven {
