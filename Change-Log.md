@@ -1,6 +1,6 @@
 ## 5/1/2021
   - Freestar core SDK 4.0.0
-    - now GDPR compliant see <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">GDPR FAQ</a>
+    - GDPR compliant see <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">GDPR FAQ</a>
   - updated Unity Ads Adapter: implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.0'
 
 ## 3/15/2021
@@ -14,7 +14,7 @@
 
 ## 2/22/2021
   - 3.3.1 freestar mediation (core)
-     - GDPR update - allow all mediation SDK partners to participate in all auctions; no longer filter any out.
+     - Allow all mediation SDK partners to participate in all auctions; no longer filter any out.
 
 ## 2/20/2020
   **Features**
