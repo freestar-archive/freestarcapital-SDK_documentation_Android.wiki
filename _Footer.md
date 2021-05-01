@@ -1,5 +1,5 @@
 # GDPR
-Freestar SDK is GDPR compliant.  In order for your users to be able to receive any ad fills in GDPR-affected countries, you, as a publisher, will need to implement a Consent Management Platform.  Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details.
+Freestar SDK is GDPR compliant.  In order for your users to be able to receive any ad fills in GDPR-affected countries, you, as a publisher, will need to implement a 3rd party Consent Management Platform (CMP).  Freestar SDK will automatically detect user interactions with the CMP and act accordingly. Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details.
 
 # Testing
 
