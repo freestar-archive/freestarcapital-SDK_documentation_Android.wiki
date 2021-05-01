@@ -1,3 +1,6 @@
+# GDPR
+Freestar SDK is GDPR compliant.  In order to be able to receive any ad fills in GDPR-affected countries, as a publisher, you will need to implement a Consent Management Platform in your game or app.  Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details.
+
 # Testing
 
 For Android, please use our test key **XqjhRR** for all your testing runs and enable test mode true.  You will usually get 100% fill on all ad units.  It is not recommended to use your production key for testing runs as that is strictly prohibited by our partners and bad things may happen to us on the business side of things.  
