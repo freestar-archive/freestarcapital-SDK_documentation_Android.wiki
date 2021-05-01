@@ -1,6 +1,6 @@
 ## 5/1/2021
   - Freestar core SDK 4.0.0
-    - GDPR compliant see <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">GDPR FAQ</a>
+    - GDPR compliant; see <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">GDPR FAQ</a>
   - updated Unity Ads Adapter: implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.0'
 
 ## 3/15/2021
