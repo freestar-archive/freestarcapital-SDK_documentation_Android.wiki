@@ -207,10 +207,6 @@ See the <a href="https://github.com/freestarcapital/SDK_documentation_Android/bl
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml
 
-<h3>GDPR Support</h3>
-
-Freestar is now GDPR-compliant.  In order to be able to show ads to your users in GDPR-affected countries, you will need to implement a Consent Management Platform.  Please take a look at <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR - Frequently Asked Questions</a>
-
 <h2>Initialize Freestar Ads</h2>
 
 Freestar Ads must be initialized before you start requesting ads.
