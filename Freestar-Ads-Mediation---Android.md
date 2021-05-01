@@ -209,17 +209,7 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
 
 <h3>GDPR Support</h3>
 
-Freestar is GDPR-ready and supports the IAB Standards for GDPR compliance.
-
-Use the following simple api in conjunction with your existing Consent Management Provider.  If you do not have a CMP solution, that’s ok, too!  Our mediation sdk will detect if the user is in the EU and automatically apply GDPR actions to the ad request.  So, by default, you do not have to do any extra work to use our sdk in a GDPR-compliant fashion.
-
-<pre>
-// Save GDPR consent string
-FreeStarAds.setGDPR(Context context, boolean isSubjectToGDPR, String iabConsentString);
-
-// Indicates if the device is subject to GDPR by checking device locale.  No network required!
-FreeStarAds.isSubjectToGDPR(Context context);
-</pre>
+Freestar is now GDPR-compliant.  In order to be able to show ads to your users in GDPR-affected countries, you will need to implement a Consent Management Platform.  Please take a look at <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR - Frequently Asked Questions</a>
 
 <h2>Initialize Freestar Ads</h2>
 
