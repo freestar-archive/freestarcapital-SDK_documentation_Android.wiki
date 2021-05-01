@@ -43,29 +43,25 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.g
 
 <pre>
 repositories {
-    maven { url 'https://jitpack.io' }
-    maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
-    maven { url "https://sdk.tapjoy.com/" }
-    maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
+        google()
+        jcenter()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        maven { url "https://dl.bintray.com/vdopiacorp/fsdk" }
+        maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
+        maven { url "https://sdk.tapjoy.com/" }
 
-    maven {
-            url  "https://timehop.bintray.com/nimbus-android"
-
+        maven {
+            url = uri("https://adsbynimbus-public.s3.amazonaws.com/android/sdks")
+            credentials {
+                username = "*"
+            }
+            // Publisher on SDK versions below 1.10.0 must add the following block
             metadataSources {
                 mavenPom()
-                artifact()
                 ignoreGradleMetadataRedirection()
             }
-    }
-    maven {
-            url  "https://timehop.bintray.com/nimbus-openrtb"
-
-            metadataSources {
-                mavenPom()
-                artifact()
-                ignoreGradleMetadataRedirection()
-            }
-    }
+        }
 }
 </pre>
 
