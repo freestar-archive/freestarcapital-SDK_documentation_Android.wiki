@@ -196,7 +196,7 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
 
        &lt;meta-data
             android:name="applovin.sdk.key"
-            android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
+            android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP" /&gt;
 
             
    &lt;/application&gt;
