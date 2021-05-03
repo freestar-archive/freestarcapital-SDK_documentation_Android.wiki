@@ -144,7 +144,7 @@ dependencies {
     implementation('com.github.vungle:vungle-android-sdk:6.7.0') {
         exclude group: 'com.android.support'
     }
-    implementation('com.mopub:mopub-sdk:5.12@aar') {
+    implementation('com.mopub:mopub-sdk:5.12.0@aar') {
         transitive = true
         exclude group: 'com.android.support'
     }
