@@ -1,3 +1,14 @@
+## 5/17/2021
+  - Freestar core SDK 4.1.1
+    - Bug Fixes server-to-server rewarded ads 
+
+  - Freestar Unity Ads Adapter 3.7.1.1
+    - Bug fixes for rewarded ads
+
+  - Freestar Adcolony Adapter 4.4.1.1
+    - Bug fixes for rewarded ads
+     
+
 ## 5/1/2021
   - Freestar core SDK 4.0.0
     - GDPR compliant; see <a href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">GDPR FAQ</a>
