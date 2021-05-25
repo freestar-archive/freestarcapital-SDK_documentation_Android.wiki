@@ -44,7 +44,6 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.g
 <pre>
 repositories {
         google()
-        jcenter()
         mavenCentral()
         maven { url 'https://jitpack.io' }
         maven { url "https://freestar.jfrog.io/artifactory/freestar-mediation-android-sdk" }
