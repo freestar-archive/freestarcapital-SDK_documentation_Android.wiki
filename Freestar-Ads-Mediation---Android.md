@@ -360,7 +360,7 @@ When the rewarded ad is ready, the <strong>onRewardedVideoLoaded</strong> callba
         //Note: If you want to use server-to-server rewarded callbacks, the Freestar team will provide
         //      you with a secret and only that will work.
         //      However, if you want to use client-side only rewarded callbacks, then you can supply
-        //      your own "secret" as the first parameter.
+        //      your own "secret" or null as the first parameter.
     }
 </pre>
 
