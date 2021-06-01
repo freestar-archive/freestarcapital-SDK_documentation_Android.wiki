@@ -356,6 +356,11 @@ When the rewarded ad is ready, the <strong>onRewardedVideoLoaded</strong> callba
         rewardedAd.showRewardAd("my_optional_secret", "my_optional_userid", "Gold Coins", "100");  //Display Ad
         
         //Note: Placement will be null if not specified in the original <strong>loadAd</strong> request.
+
+        //Note: If you want to use server-to-server rewarded callbacks, the Freestar team will provide
+        //      you with a secret and only that will work.
+        //      However, if you want to use client-side only rewarded callbacks, then you can supply
+        //      your own "secret" as the first parameter.
     }
 </pre>
 
