@@ -1,13 +1,12 @@
 ## 6/10/2021
+  - Added multi instance support for banner and native ad units
+    - freestar-mopub-adapter:5.16.4.1
+    - freestar-admob-adapter:19.6.0.1
+    - freestar-google-adapter:19.6.0.4	
+    - freestar-applovin-adapter:9.14.8.2
 
-	- Added multi instance support for banner and native ad units
-	  - freestar-mopub-adapter:5.16.4.1
-	  - freestar-admob-adapter:19.6.0.1
-	  - freestar-google-adapter:19.6.0.4	
-	  - freestar-applovin-adapter:9.14.8.2
-
-	- Added Facebook support to Nimbus adapter
-	  - freestar-nimbus-adapter:1.9.1.1
+  - Added Facebook support to Nimbus adapter
+    - freestar-nimbus-adapter:1.9.1.1
 
 
 ## 5/17/2021
