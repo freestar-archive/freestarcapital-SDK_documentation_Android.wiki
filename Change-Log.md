@@ -1,3 +1,9 @@
+## 6/11/2021
+  - Released new mediation partner adapter: Amazon Transparent Ads Marketplace (TAM), along with minor changes to core SDK to support it
+    - freestar-tam-adapter: 8.4.3.0
+    - freestar:4.2.0
+  - NOTE: Amazon TAM will replace the Amazon adapter (freestar-amazon-adapter:6.0.0.0) as these will not be able to run or even build together.
+
 ## 6/10/2021
   - Added multi instance support for banner and native ad units
     - freestar-mopub-adapter:5.16.4.1
