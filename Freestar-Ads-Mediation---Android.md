@@ -11,10 +11,9 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <h2>Supported Ad Partners</h2>
 
 <table>
-  <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
-  
+  <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
+  <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.4.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>6.0.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>AppLovin</td> <td>9.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
@@ -114,10 +113,9 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:4.1.1'
+    implementation 'com.freestar.android.ads:freestar:4.2.0'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:19.6.0.1'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.14.8.2'
-    implementation 'com.freestar.android.ads.amazon:freestar-amazon-adapter:6.0.0.0'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.4.1.1' //Fullscreen ads only
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:19.6.0.4'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.1'
@@ -127,6 +125,7 @@ dependencies {
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1'  //Fullscreen ads only
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.16.4.1'
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.9.1.1'
+    implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.0'
 
     implementation 'com.applovin:applovin-sdk:9.14.8'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
@@ -163,6 +162,9 @@ dependencies {
     //nimbus
     implementation "com.adsbynimbus.android:nimbus:1.9.1" // Full Nimbus SDK with NimbusAdManager
     implementation "com.adsbynimbus.android:extension-okhttp:1.9.1" // Use OkHttp with NimbusAdManager
+
+    //Amazon Transparent Ads Marketplace
+    implementation 'com.amazon.android:aps-sdk:8.4.3@aar'
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
