@@ -1,3 +1,8 @@
+## 6/29/2021
+  - New admob adapter and new gam adapter based on GMA SDK 20.2.0 (play-services-ads:20.2.0)
+    - freestar-admob-adapter:20.2.0.0
+    - freestar-google-adapter:20.2.0.0
+
 ## 6/11/2021
   - Released new mediation partner adapter: Amazon Transparent Ads Marketplace (TAM), along with minor changes to core SDK to support it
     - freestar-tam-adapter: 8.4.3.0
