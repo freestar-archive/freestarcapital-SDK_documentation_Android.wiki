@@ -1,5 +1,5 @@
 ## 6/29/2021
-  - New admob adapter and new gam adapter based on GMA SDK 20.2.0 (play-services-ads:20.2.0)
+  - Updated admob adapter and gam adapter based on GMA SDK 20.2.0 (play-services-ads:20.2.0)
     - freestar-admob-adapter:20.2.0.0
     - freestar-google-adapter:20.2.0.0
 
