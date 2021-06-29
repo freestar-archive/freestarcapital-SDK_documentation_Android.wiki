@@ -18,8 +18,8 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>19.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>19.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.16.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -114,11 +114,11 @@ dependencies {
 
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:4.2.0'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:19.6.0.1'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.2.0.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.0'  //replaces freestar-amazon-adapter
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.14.8.2'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.4.1.1' //Fullscreen ads only
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:19.6.0.4'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.2.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.1'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.1'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0'  //Fullscreen ads only
@@ -130,7 +130,7 @@ dependencies {
 
     implementation 'com.applovin:applovin-sdk:9.14.8'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
-    implementation 'com.google.android.gms:play-services-ads:19.6.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
+    implementation 'com.google.android.gms:play-services-ads:20.2.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
     implementation('com.google.android.ads.consent:consent-library:1.0.8') {
         exclude group: 'com.android.support'
         exclude group: 'com.google.code.gson', module: 'gson'
