@@ -163,6 +163,7 @@ dependencies {
     //nimbus
     implementation "com.adsbynimbus.android:nimbus:1.9.1" // Full Nimbus SDK with NimbusAdManager
     implementation "com.adsbynimbus.android:extension-okhttp:1.9.1" // Use OkHttp with NimbusAdManager
+    implementation "com.adsbynimbus.android:extension-facebook:1.9.1" 
 
     //Amazon Transparent Ads Marketplace
     implementation 'com.amazon.android:aps-sdk:8.4.3@aar'
