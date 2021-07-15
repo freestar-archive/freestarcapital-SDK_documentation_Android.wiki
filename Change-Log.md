@@ -1,3 +1,7 @@
+## 7/15/2021
+  - Updated core sdk and all the adapters with better error reporting (pfr).
+  - Updated Nimbus adapter to be able to work with Flutter.
+
 ## 6/29/2021
   - Updated admob adapter and gam adapter based on GMA SDK 20.2.0 (play-services-ads:20.2.0)
     - freestar-admob-adapter:20.2.0.0
