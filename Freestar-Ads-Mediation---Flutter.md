@@ -1,1 +1,1 @@
-<a href="https://github.com/freestarcapital/freestar_flutter_plugin/wiki">Flutter Plugin</a>
+## If you are a Flutter/Dart publisher, see our <a href="https://github.com/freestarcapital/freestar_flutter_plugin/wiki">Freestar Flutter Plugin here</a>
