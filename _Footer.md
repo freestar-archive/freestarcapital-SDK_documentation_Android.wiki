@@ -14,6 +14,19 @@ Do not forget to uninstall and re-install your app when changing keys on your de
 
 When you are satisfied with your testing, please make a release build with your production key, and turn test mode off.  Publish to store.
 
+# Automated Testing
+
+Are your automated tests failing after integrating Freestar Mediation Ads into your mobile application or game?  Are you not sure it could be due to Freestar or something else?  We have a feature called **Automated Test Mode** where you can run your automated tests to bypass Freestar or run Freestar in 'Limited Mediation' mode without making drastic changes to your code:
+
+In your automated test suite code, before FreeStarAds.init is called:
+```
+FreeStarAds.setAutomatedTestMode( FreeStarAds.AutomatedTestMode.BYPASS_ALL_ADS )  
+  //OR
+FreeStarAds.setAutomatedTestMode( FreeStarAds.AutomatedTestMode.LIMITED_MEDIATION )    //only runs Admob & GAM
+```
+
+Again, this is only for your automated tests and not for production use.
+
 # Release Build
 
 Final note when creating your release build: if you use **proguard or minify**, please add our <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/proguard-rules.pro">proguard rules</a> to your app proguard file.
