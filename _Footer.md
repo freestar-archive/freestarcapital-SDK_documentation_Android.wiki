@@ -18,7 +18,7 @@ When you are satisfied with your testing, please make a release build with your 
 
 Are your automated tests failing after integrating Freestar Mediation Ads into your mobile application or game?  Are you not sure it could be due to Freestar or something else?  We have a feature called **Automated Test Mode** where you can run your automated tests to bypass Freestar or run Freestar in 'Limited Mediation' mode without making drastic changes to your code:
 
-In your automated test suite code, before FreeStarAds.init is called:
+In your automated test suite code, **before** FreeStarAds.init is called:
 ```
 FreeStarAds.setAutomatedTestMode( FreeStarAds.AutomatedTestMode.BYPASS_ALL_ADS )  
   //OR
