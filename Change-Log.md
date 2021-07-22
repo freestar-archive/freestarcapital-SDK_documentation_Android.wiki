@@ -1,3 +1,8 @@
+## 7/22/2021
+  freestar:4.4.0
+    - Automated Test Mode
+    - Enhanced Tablet Banner Support (728x90)
+
 ## 7/15/2021
   - Updated core sdk and all the adapters with better error reporting (pfr).
   - Updated Nimbus adapter to be able to work with Flutter.
