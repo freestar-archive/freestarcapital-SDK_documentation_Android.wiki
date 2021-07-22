@@ -1,5 +1,6 @@
 ## 7/22/2021
   freestar:4.4.0
+
     - Automated Test Mode
     - Enhanced Tablet Banner Support (728x90)
 
