@@ -1,3 +1,7 @@
+## 8/11/2021
+  - Freestar core SDK 4.4.1
+    - Fixed crash in onSharedPreferenceChanged where key is somehow null
+
 ## 7/22/2021
   - Freestar core SDK 4.4.0
     - Automated Test Mode
