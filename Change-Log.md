@@ -1,3 +1,14 @@
+## 8/16/2021
+  - Freestar core SDK 4.5.0
+    - Country filtering
+  - freestar-pangle-adapter:3.6.0.0
+    - new mediation adapter supporting banner, native, interstitial, and rewarded ads
+  - freestar-tam-adapter:8.4.3.2 
+    - updated; interstitial test ads were not displaying
+  - frestar-nimbus-adapter:1.10.4.0
+    - updated nimbus adapter to their latest SDK
+
+
 ## 8/11/2021
   - Freestar core SDK 4.4.1
     - Fixed crash in onSharedPreferenceChanged where key is somehow null
