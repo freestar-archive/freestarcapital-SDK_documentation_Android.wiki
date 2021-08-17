@@ -61,6 +61,10 @@ repositories {
             includeGroup("com.adsbynimbus.android")
           }
         }
+
+        maven {
+            url 'https://artifact.bytedance.com/repository/pangle'
+        }
 }
 </pre>
 
@@ -161,9 +165,10 @@ dependencies {
     //end preroll
 
     //nimbus
-    implementation "com.adsbynimbus.android:nimbus:1.9.1" // Full Nimbus SDK with NimbusAdManager
-    implementation "com.adsbynimbus.android:extension-okhttp:1.9.1" // Use OkHttp with NimbusAdManager
-    implementation "com.adsbynimbus.android:extension-facebook:1.9.1" 
+    implementation "com.adsbynimbus.android:nimbus:1.10.4" // Full Nimbus SDK with NimbusAdManager
+    implementation "com.adsbynimbus.android:extension-okhttp:1.10.4" // Use OkHttp with NimbusAdManager
+    implementation "com.adsbynimbus.android:extension-facebook:1.10.4"
+    implementation "com.adsbynimbus.openrtb:kotlin:0.7.4"
 
     //Amazon Transparent Ads Marketplace
     implementation 'com.amazon.android:aps-sdk:8.4.3@aar'
