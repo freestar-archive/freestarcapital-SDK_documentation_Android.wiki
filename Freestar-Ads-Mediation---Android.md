@@ -23,10 +23,11 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.16.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Nimbus</td> <td>1.9.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -51,15 +52,14 @@ repositories {
         maven { url "https://sdk.tapjoy.com/" }
 
         maven {
-            url = uri("https://adsbynimbus-public.s3.amazonaws.com/android/sdks")
-            credentials {
-                username = "*"
-            }
-            // Publisher on SDK versions below 1.10.0 must add the following block
-            metadataSources {
-                mavenPom()
-                ignoreGradleMetadataRedirection()
-            }
+          url = uri("https://adsbynimbus-public.s3.amazonaws.com/android/sdks")
+          credentials {
+            username = "*"
+          }
+          content {
+            includeGroup("com.adsbynimbus.openrtb")
+            includeGroup("com.adsbynimbus.android")
+          }
         }
 }
 </pre>
@@ -113,10 +113,10 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:4.4.1'
+    implementation 'com.freestar.android.ads:freestar:4.5.0'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.2.0.1'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.14.8.3'
-    implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.1'
+    implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.2'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.4.1.2'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.2.0.1'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
@@ -125,8 +125,8 @@ dependencies {
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1.1'
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.16.4.2'
-    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.9.1.2'
-    
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.0'
+    implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
 
     implementation 'com.applovin:applovin-sdk:9.14.8'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
@@ -167,6 +167,9 @@ dependencies {
 
     //Amazon Transparent Ads Marketplace
     implementation 'com.amazon.android:aps-sdk:8.4.3@aar'
+
+    //Pangle; also requires play-services-ads-identifier but already in Criteo
+    implementation 'com.pangle.global:ads-sdk:3.6.0.4'
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
