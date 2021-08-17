@@ -12,18 +12,18 @@ This document describes how to integrate the Freestar SDK into your native Andro
 
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
-  <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>  
+  <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.4.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>9.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AppLovin</td> <td>9.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
-  <tr>  <td>Facebook</td> <td>6.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Facebook</td> <td>6.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
-  <tr>  <td>MoPub</td> <td>5.16.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
+  <tr>  <td>MoPub</td> <td>5.16.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
