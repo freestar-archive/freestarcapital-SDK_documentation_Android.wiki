@@ -50,6 +50,7 @@ repositories {
         maven { url "https://freestar.jfrog.io/artifactory/freestar-mediation-android-sdk" }
         maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
         maven { url "https://sdk.tapjoy.com/" }
+        maven { url 'https://artifact.bytedance.com/repository/pangle' }
 
         maven {
           url = uri("https://adsbynimbus-public.s3.amazonaws.com/android/sdks")
@@ -62,9 +63,6 @@ repositories {
           }
         }
 
-        maven {
-            url 'https://artifact.bytedance.com/repository/pangle'
-        }
 }
 </pre>
 
