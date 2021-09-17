@@ -17,12 +17,12 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AppLovin</td> <td>9.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
-  <tr>  <td>Facebook</td> <td>6.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
+  <tr>  <td>Facebook</td> <td>6.5.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
   <tr>  <td>Admob</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
-  <tr>  <td>MoPub</td> <td>5.16.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>MoPub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
@@ -137,7 +137,7 @@ dependencies {
         exclude group: 'com.android.support'
         exclude group: 'com.google.code.gson', module: 'gson'
     }
-    implementation('com.facebook.android:audience-network-sdk:6.2.1') {
+    implementation('com.facebook.android:audience-network-sdk:6.5.1') {
         exclude group: 'com.google.android.exoplayer'
         exclude group: 'com.google.android.gms'
         exclude group: 'com.android.support'
@@ -146,7 +146,7 @@ dependencies {
     implementation('com.github.vungle:vungle-android-sdk:6.7.0') {
         exclude group: 'com.android.support'
     }
-    implementation('com.mopub:mopub-sdk:5.16.4@aar') {
+    implementation('com.mopub:mopub-sdk:5.18.0@aar') {
         transitive = true
         exclude group: 'com.android.support'
     }
