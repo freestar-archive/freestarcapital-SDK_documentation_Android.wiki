@@ -1,6 +1,8 @@
 ## 9/23/2021
   - Freestar Mopub Adapter Updated to Mopub 5.18.0
+
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.18.0.0'
+
     implementation 'com.mopub.mediation:facebookaudiencenetwork:6.5.1.0'    
      
 
