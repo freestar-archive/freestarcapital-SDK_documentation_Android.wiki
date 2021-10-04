@@ -133,10 +133,10 @@ dependencies {
     implementation 'com.applovin:applovin-sdk:9.14.8'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
     implementation 'com.google.android.gms:play-services-ads:20.2.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
-    implementation('com.google.android.ads.consent:consent-library:1.0.8') {
-        exclude group: 'com.android.support'
-        exclude group: 'com.google.code.gson', module: 'gson'
-    }
+    //implementation('com.google.android.ads.consent:consent-library:1.0.8') {
+    //    exclude group: 'com.android.support'
+    //    exclude group: 'com.google.code.gson', module: 'gson'
+    //}
     implementation 'com.mopub.mediation:facebookaudiencenetwork:6.5.1.0'
     implementation('com.facebook.android:audience-network-sdk:6.5.1') {
         exclude group: 'com.google.android.exoplayer'
