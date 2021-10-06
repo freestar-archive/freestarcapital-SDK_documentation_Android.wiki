@@ -346,7 +346,7 @@ In order to start displaying Adaptive Banner Ads today, we recommend setting you
 FreeStarAds.showAdaptiveBannerAdsWhenAvailable( true );  //default is false
 </pre>
 
-If there is no-fill from AdMob and Google Ads Manager, then a standard sized banner ad (320x50) will be provided.
+If there is no-fill from AdMob and Google Ads Manager, then Freestar will fallback to the standard sized banner ad (320x50) provided by our other demand source partners.
 
 
 <h2>Rewarded Ad</h2>
