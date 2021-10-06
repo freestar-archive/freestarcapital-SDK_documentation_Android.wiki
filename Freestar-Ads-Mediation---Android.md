@@ -14,19 +14,19 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.4.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>9.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
+  <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.5.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>20.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>20.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.3.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.10.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
 </table>
 
@@ -116,11 +116,11 @@ dependencies {
 
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:4.5.0'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.2.0.1'
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:9.14.8.3'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.3.0.0'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:10.3.1.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.2'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.4.1.2'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.2.0.1'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.2'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0.1'
@@ -130,9 +130,9 @@ dependencies {
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.0'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
 
-    implementation 'com.applovin:applovin-sdk:9.14.8'
+    implementation 'com.applovin:applovin-sdk:10.3.1'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
-    implementation 'com.google.android.gms:play-services-ads:20.2.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
+    implementation 'com.google.android.gms:play-services-ads:20.3.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
     //implementation('com.google.android.ads.consent:consent-library:1.0.8') {
     //    exclude group: 'com.android.support'
     //    exclude group: 'com.google.code.gson', module: 'gson'
@@ -144,7 +144,7 @@ dependencies {
         exclude group: 'com.android.support'
     }
     implementation 'com.tapjoy:tapjoy-android-sdk:12.4.2@aar'
-    implementation('com.github.vungle:vungle-android-sdk:6.7.0') {
+    implementation('com.github.vungle:vungle-android-sdk:6.10.2') {
         exclude group: 'com.android.support'
     }
     implementation('com.mopub:mopub-sdk:5.18.0@aar') {
