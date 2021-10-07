@@ -1,8 +1,13 @@
 ## 10/06/2021
   - Freestar core SDK 4.6.0
      - Adaptive Banner Ad support
+     - Disable Adaptive Banner by default
+     - Detect and track connection type
+     - Serve ads if non-GDPR country
+
   - Freestar Admob and GAM Adapter Updates
      - Adaptive Banner Ad Support
+
   - Freestar Vungle Adapter Update to Vungle SDK 6.10.2
   
 
