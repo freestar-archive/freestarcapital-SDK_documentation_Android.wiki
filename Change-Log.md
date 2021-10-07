@@ -1,9 +1,9 @@
 ## 10/06/2021
   - Freestar core SDK 4.6.0
-     - Adaptive banner support
+     - Adaptive Banner Ad support
   - Freestar Admob and GAM Adapter Updates
-     - Adaptive banner support
-  - Freestar Vungle Adapter Update to Vungle 6.10.2
+     - Adaptive Banner Ad Support
+  - Freestar Vungle Adapter Update to Vungle SDK 6.10.2
   
 
 ## 9/23/2021
