@@ -340,13 +340,16 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
 <h2>Adaptive Banner Ad (new)</h2>
 
 Freestar now supports Adaptive Banner Ads, which are 320x50 banner ads that will automatically fill the full width of the device.  AdMob and Google Ads Manager are two supporting demand source partners at this time.  
-In order to start displaying Adaptive Banner Ads today, we recommend setting your ad container to WRAP_CONTENT x WRAP_CONTENT.  Then, call the following method before or after our init method:
+To start displaying Adaptive Banner Ads today, follow the same instructions per our standard banner ads (above).  We recommend setting your ad container dimensions to WRAP_CONTENT x WRAP_CONTENT.  Then, call the following method before or after our init method:
 
 <pre>
+FreeStarAds.init(....)
 FreeStarAds.showAdaptiveBannerAdsWhenAvailable( true );  //default is false
 </pre>
 
-If there is no-fill from AdMob and Google Ads Manager, then Freestar will fallback to the standard sized banner ad (320x50) provided by our other demand source partners.
+So, using Adaptive Banner Ads is not much different from our standard 320x50 banner ads.
+
+NOTE: If there is no-fill for Adaptive Banner (from AdMob or Google Ads Manager), then Freestar will fallback to the standard sized banner ad (320x50) provided by our other demand source partners.  You may receive a banner ad that fills the full width of the screen OR you may get a banner ad that fills 320x50. 
 
 
 <h2>Rewarded Ad</h2>
