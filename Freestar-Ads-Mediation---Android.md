@@ -123,7 +123,7 @@ dependencies {
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.2'
-    implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.7.0.1'
+    implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.2.1'
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1.1'
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.18.0.0'
