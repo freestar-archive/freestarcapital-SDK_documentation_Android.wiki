@@ -1,3 +1,15 @@
+## 10/20/2021
+
+  - freestar-vungle-adapter:6.10.2.2
+    - fixed bug where rewarded completions could get called twice
+    - added banner ads support
+
+  - freestar-applovin-adapter:10.3.1.1
+    - fixed 728x90 bug
+
+  - freestar-adcolony-adapter:4.6.4.0
+    - added banner ads support
+
 ## 10/06/2021
   - Freestar core SDK 4.6.0
      - Adaptive Banner Ad support
