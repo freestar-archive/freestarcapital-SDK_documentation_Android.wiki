@@ -15,7 +15,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.6.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
-  <tr>  <td>Criteo</td> <td>4.2.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
+  <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.5.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
   <tr>  <td>Admob</td> <td>20.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
@@ -131,7 +131,7 @@ dependencies {
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
 
     implementation 'com.applovin:applovin-sdk:10.3.1'
-    implementation 'com.criteo.publisher:criteo-publisher-sdk:4.2.1'
+    implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.3.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
     //implementation('com.google.android.ads.consent:consent-library:1.0.8') {
     //    exclude group: 'com.android.support'
