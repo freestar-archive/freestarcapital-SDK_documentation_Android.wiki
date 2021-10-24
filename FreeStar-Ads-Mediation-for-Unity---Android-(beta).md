@@ -121,9 +121,9 @@ Before going to production, you will need to modify the following values.  For n
 
 <h1>Freestar Initialization and Displaying Ads</h1>
 
-Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
+Take a look at **[Unity Project Folder]/Assets/FreestarMediation/SampleFreestarAds.cs** which was imported into your Unity project.
 
-This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads.  
+This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads as well as Banner Ads.
 **SampleFreestar.scene** is also included.  
 
 Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
