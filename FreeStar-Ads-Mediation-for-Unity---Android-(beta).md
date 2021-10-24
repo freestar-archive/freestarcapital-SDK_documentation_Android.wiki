@@ -88,7 +88,9 @@ Manually download <a href="https://gradle.org/releases/">Gradle v5.6.4</a>.
 
   - Unity... Preferences... Enter in the path to your Gradle v5.6.4
 
-  - Edit mainTemplate.gradle or baseProjectTemplate.gradle (whichever file contains 'com.android.tools.build:gradle:')
+  - cd [Unity Project Folder]/Assets/Plugins/Android
+
+  - edit **mainTemplate.gradle or baseProjectTemplate.gradle** (whichever file contains 'com.android.tools.build:gradle:')
 
      Change: classpath 'com.android.tools.build:gradle:3.4.0' 
          To: classpath 'com.android.tools.build:gradle:3.6.0'
