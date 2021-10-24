@@ -5,15 +5,19 @@ Freestar Ads Mediation - Unity Integration Guide for Android
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
-  <tr>  <td>AdColony</td> <td>4.3.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>AppLovin</td> <td>9.13.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.6.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Amazon APS</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Facebook</td> <td>6.5.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>20.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.10.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, Banner 300x250</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, Banner 300x250</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, Banner 300x250</td> </tr>
+  <tr>  <td>Mopub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, Banner 300x250</td> </tr>
 
 </table>
 
@@ -22,9 +26,9 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Requirements</h2>
 
-• Unity 2018 or newer
+• Unity 2019 or newer
 
-• Minimum Android API Level: 19 or higher
+• Minimum Android API Level: 21 or higher
 
 <h1>Begin</h1>
 
@@ -38,7 +42,7 @@ Make sure you switched to Android:
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/other-unity-settings.png)
 
-**Other settings: Minimum API Level: 19**
+**Other settings: Minimum API Level: 21**
 
 **Other settings: Target API Level:  Highest Installed**
 
@@ -47,17 +51,19 @@ Make sure you switched to Android:
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/publisher-settings.png)
 
-**Publisher Settings:  Custom Gradle Template ✅**
+**Publisher Settings:  Custom Gradle Template ✅**  (if available in dialog)
 
-<h2>Install Unity Ads</h2>
+**Publisher Settings:  Base Gradle Template ✅** (if available in dialog)
+
+<h2>Remove Advertisement Package</h2>
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/unity-ads.png)
 
-**Package Manager:  Advertisement - make sure 3.4.2 (or higher) is installed.**
+**Package Manager:  Advertisement - make sure you REMOVE this package (causes conflict).**
 
 <h2>Import Custom Package</h2>
 
-Download <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
+Download the latest <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
 
 Next, we will import it into Unity as a Custom Package.
 
@@ -67,110 +73,30 @@ Next, we will import it into Unity as a Custom Package.
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/FreestarMediationPlugin.png)
 
-**Hit the Import button.**
+**Click the Import button.**
 
 <h2>Resolve Android Dependencies</h2>
 
-After importing our custom package, resolve Android dependencies via **Assets.. External Dependency Manager... Android Resolver... Resolve**.
-
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/resolve-android.png)
 
-## Manually Edit mainTemplate.gradle
+## Unity 2019
 
-Use your favorite file editor.
+If you have Unity 2019 or earlier, things can get a little tricky because Unity 2019 uses an older version of the Gradle build system.
+Manually download <a href="https://gradle.org/releases/">Gradle v5.6.4</a>.  
 
-Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
+  - Extract it on your computer.
 
-### Remove the top line:
+  - Unity... Preferences... Enter in the path to your Gradle v5.6.4
 
-<pre>
+  - Edit mainTemplate.gradle or baseProjectTemplate.gradle (whichever file contains 'com.android.tools.build:gradle:')
 
-// GENERATED BY UNITY. REMOVE THIS COMMENT TO PREVENT OVERWRITING WHEN EXPORTING AGAIN
+     Change: classpath 'com.android.tools.build:gradle:3.4.0' 
+         To: classpath 'com.android.tools.build:gradle:3.6.0'
 
-</pre>
-
-
-### Remove the following section:
-
-Remove everything in between "**Android Resolver Repos Start**" and "**Android Resolver Repos End**"
-
-_Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018._
-
-<pre>
-
-// Android Resolver Repos Start
-([rootProject] + (rootProject.subprojects as List)).each { project ->
-    project.repositories {
-        def unityProjectPath = $/file:///C:\Dev\samples\unity\Test5/$.replace("\\", "/")
-        maven {
-            url "https://maven.google.com"
-        }
-        mavenLocal()
-        jcenter()
-        mavenCentral()
-    }
-}
-// Android Resolver Repos End
-
-</pre>
-
-
-### Add the following to the **repositories** section:
-<pre>
-
-        maven {
-            url "https://dl.bintray.com/vdopiacorp/fsdk" 
-        }
-
-</pre>
-
-**It should look like:**
-
-<pre>
-
-allprojects {
-    repositories {
-        google()
-        jcenter()
-        flatDir {
-            dirs 'libs'
-        }
-        maven {
-            url "https://dl.bintray.com/vdopiacorp/fsdk" 
-        }
-    }
-}
-
-</pre>
-
-
-Add the following to the **defaultConfig** section:
-
-<pre>
-
-multiDexEnabled true
-
-</pre>
-
-The section should look similar to:
-
-<pre>
-
-    defaultConfig {
-        minSdkVersion **MINSDKVERSION**
-        targetSdkVersion **TARGETSDKVERSION**
-        applicationId '**APPLICATIONID**'
-        ndk {
-            abiFilters **ABIFILTERS**
-        }
-        versionCode **VERSIONCODE**
-        versionName '**VERSIONNAME**'
-        multiDexEnabled true
-    }
-
-</pre>
-
-**Save your changes to mainTemplate.gradle**
+     Make sure to remove the line at the top of the file:
+     <pre>
+     // GENERATED BY UNITY. REMOVE THIS COMMENT TO PREVENT OVERWRITING WHEN EXPORTING AGAIN
+     </pre>
 
 <h2>AndroidManifest.xml</h2>
 
