@@ -1,3 +1,7 @@
+## 10/26/2021
+  - freestar-hyprmx-adapter:6.0.1.0
+    - added new demand source partner HyprMX
+
 ## 10/20/2021
 
   - freestar-vungle-adapter:6.10.2.2
