@@ -28,6 +28,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
+  <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -47,22 +48,12 @@ repositories {
         jcenter()
         mavenCentral()
         maven { url 'https://jitpack.io' }
-        maven { url "https://freestar.jfrog.io/artifactory/freestar-mediation-android-sdk" }
-        maven { url "https://s3.amazonaws.com/moat-sdk-builds" }
-        maven { url "https://sdk.tapjoy.com/" }
+        maven { url 'https://freestar.jfrog.io/artifactory/freestar-mediation-android-sdk' }
+        maven { url 'https://s3.amazonaws.com/moat-sdk-builds' }
+        maven { url 'https://sdk.tapjoy.com/' }
         maven { url 'https://artifact.bytedance.com/repository/pangle' }
-
-        maven {
-          url = uri("https://adsbynimbus-public.s3.amazonaws.com/android/sdks")
-          credentials {
-            username = "*"
-          }
-          content {
-            includeGroup("com.adsbynimbus.openrtb")
-            includeGroup("com.adsbynimbus.android")
-          }
-        }
-
+        maven { url 'https://hyprmx.jfrog.io/artifactory/hyprmx' }
+        maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' }
 }
 </pre>
 
@@ -129,6 +120,7 @@ dependencies {
     implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.18.0.0'
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.0'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
+    implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
 
     implementation 'com.applovin:applovin-sdk:10.3.1'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
@@ -175,6 +167,9 @@ dependencies {
 
     //adcolony
     implementation 'com.adcolony:sdk:4.6.4'
+
+    //hyprmx
+    implementation 'com.hyprmx.android:HyprMX-SDK:6.0.1'
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
