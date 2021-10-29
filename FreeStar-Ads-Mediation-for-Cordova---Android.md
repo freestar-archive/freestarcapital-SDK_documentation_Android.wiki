@@ -62,6 +62,7 @@ to the `application` tag:
  *  2nd parameter can be ONE of the following:
  *  window.plugins.freestarPlugin.BANNER_AD_SIZE_320x50
  *  window.plugins.freestarPlugin.BANNER_AD_SIZE_300x250
+ *  window.plugins.freestarPlugin.BANNER_AD_SIZE_728x90
  * 
  *  3rd parameter can be ONE of the following:
  *  window.plugins.freestarPlugin.BANNER_AD_POSITION_BOTTOM
