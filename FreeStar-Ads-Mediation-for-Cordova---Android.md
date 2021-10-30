@@ -17,7 +17,7 @@ In your Cordova project root folder:
 cordova plugin add @freestar/cordova-plugin-freestar
 </pre>
 
-Once installed or updated, please make sure cordova-plugin-freestar is at least version 1.1.8 by looking within your package.json file.
+Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.1.8** by looking within your **package.json** file.
 
 <h2>config.xml</h2>
 
