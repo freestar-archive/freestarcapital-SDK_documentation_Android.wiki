@@ -21,7 +21,7 @@ Once installed or updated, please make sure cordova-plugin-freestar is at least 
 
 <h2>config.xml</h2>
 
-Add the following to **config.xml** in your root project folder:
+Add the following to **config.xml** in your project root folder:
 
 <pre>
 &lt;preference name="AndroidXEnabled" value="true" /&gt;
