@@ -19,6 +19,16 @@ cordova plugin add @freestar/cordova-plugin-freestar
 
 Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.2.0** by looking within your **package.json** file.
 
+If for any reason the old cordova-plugin-freestar does not get added/updated, try removing the existing plugin before adding:
+<pre>
+cordova plugin remove cordova-plugin-freestar
+</pre>
+
+You can also try to update:
+<pre>
+cordova plugin update @freestar/cordova-plugin-freestar
+</pre>
+
 <h2>config.xml</h2>
 
 Add the following to **config.xml** in your project root folder:
