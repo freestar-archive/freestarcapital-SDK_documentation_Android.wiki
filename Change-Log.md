@@ -1,3 +1,10 @@
+## 11/17/2021
+  - added tracking of the winning bidder
+    - freestar-tam-adapter:8.4.3.3
+    - freestar-nimbus-adapter:1.10.4.1
+    - freestar:4.6.1
+     
+
 ## 10/26/2021
   - freestar-hyprmx-adapter:6.0.1.0
     - added new demand source partner HyprMX
