@@ -12,7 +12,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
 
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
-  <tr>  <td>Amazon TAM</td> <td>8.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
+  <tr>  <td>Amazon TAM</td> <td>9.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.6.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
@@ -160,7 +160,7 @@ dependencies {
     implementation "com.adsbynimbus.openrtb:kotlin:0.7.4"
 
     //Amazon Transparent Ads Marketplace
-    implementation 'com.amazon.android:aps-sdk:8.4.3@aar'
+    implementation 'com.amazon.android:aps-sdk:9.2.1@aar'
 
     //Pangle; also requires play-services-ads-identifier but already in Criteo
     implementation 'com.pangle.global:ads-sdk:3.6.0.4'
