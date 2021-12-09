@@ -244,6 +244,19 @@ Freestar Ads allows for custom targeting parameters that will be sent to our Goo
         adRequest.addCustomTargeting("target2", "value2"); //optional
 </pre>
 
+<h2>App Open Ads</h2>
+
+App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
+
+To utilize App Open Ads in your application, call the following method before calling init:
+
+<pre>
+FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
+FreeStarAds.init(....)
+</pre>
+
+
+
 <h2>Interstitial Ad</h2>
 
 Note: Please do not "prefetch" the next interstial ad on app startup or after dismissals or no-fills; we do this automatically and internally for you.
