@@ -106,12 +106,12 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:4.6.1'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.3.0.0'
+    implementation 'com.freestar.android.ads:freestar:4.6.2'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.3.0.1'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:10.3.1.1'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.4.0'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.0'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.1'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.2'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.2.2'
@@ -173,6 +173,11 @@ dependencies {
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
+
+    //App Open Ads (startup ads)
+    implementation "androidx.lifecycle:lifecycle-runtime:2.1.0"
+    implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
+    implementation "androidx.lifecycle:lifecycle-process:2.4.0"
 
     //end, Freestar
     
