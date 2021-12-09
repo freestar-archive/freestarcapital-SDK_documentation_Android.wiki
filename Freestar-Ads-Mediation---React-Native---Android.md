@@ -82,6 +82,10 @@ import com.freestar.android.ads.FreeStarAds;
     AdRequest adRequest = new AdRequest(this);
     adRequest.addCustomTargeting("someParam1", "someValue1"); //optional targeting param for pre-fetched ads
     adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
+
+    //Uncomment the following line if you wish to utilize App Open Ads in your application
+    //FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   
+
     FreeStarAds.init(this, "XqjhRR", adRequest);  //Use our test key "XqjhRR" for all testing runs
 
     //The following init also works if you don't use custom targeting 
@@ -106,6 +110,19 @@ import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
 import SmallNativeAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
 import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
 </pre>
+
+
+<h3>App Open Ads</h3>
+
+App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
+
+To utilize App Open Ads in your application, call the following method before calling init in MainActivity.java
+
+<pre>
+FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
+FreeStarAds.init(....)
+</pre>
+
 
 <h3>Fullscreen Interstitial Ads</h3>
 
