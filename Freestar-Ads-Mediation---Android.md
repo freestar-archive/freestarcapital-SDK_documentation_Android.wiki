@@ -172,7 +172,7 @@ dependencies {
     implementation 'com.hyprmx.android:HyprMX-SDK:6.0.1'
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
-    //implementation 'com.freestar.android.ads:react-native-android:1.1.0'
+    //implementation 'com.freestar.android.ads:react-native-android:1.1.1'
 
     //App Open Ads (startup ads)
     implementation "androidx.lifecycle:lifecycle-runtime:2.1.0"
