@@ -137,7 +137,7 @@ To utilize App Open Ads in your Android app, call the following method before Fr
 
 <pre>
 FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
-FreeStarAds.init(...)
+FreeStarAds.init(...);
 </pre>
 
 
