@@ -21,6 +21,21 @@ Make sure you uncommented the following line in your app/build.gradle:
 implementation 'com.freestar.android.ads:react-native-android:1.1.1'
 </pre>
 
+<h2>Remove Old Java Files</h2>
+
+In our older integration documentation, there were 3 java source files:
+
+<pre> 
+FreestarReactPackage.java
+FreestarReactBridge.java
+FreestarBannerAdViewManager.java
+</pre>
+ 
+Please remove these as they are now located within the dependency:
+<pre>
+implementation 'com.freestar.android.ads:react-native-android:1.1.1'
+</pre>
+
 
 <h2>Install our npm package</h2>
 
