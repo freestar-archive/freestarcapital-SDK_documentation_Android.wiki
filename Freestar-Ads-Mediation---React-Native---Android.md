@@ -133,11 +133,11 @@ import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeA
 
 App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
 
-To utilize App Open Ads in your application, call the following method before calling init in MainActivity.java
+To utilize App Open Ads in your Android app, call the following method before FreeStarAds.init in MainActivity.java:
 
 <pre>
 FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
-FreeStarAds.init(....)
+FreeStarAds.init(...)
 </pre>
 
 
