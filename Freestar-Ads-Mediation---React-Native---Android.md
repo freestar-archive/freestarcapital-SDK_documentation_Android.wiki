@@ -100,7 +100,7 @@ import com.freestar.android.ads.FreeStarAds;
     adRequest.addCustomTargeting("someParam1", "someValue1"); //optional targeting param for pre-fetched ads
     adRequest.addCustomTargeting("someParam2", "someValue2"); //optional targeting param for pre-fetched ads
 
-    //Uncomment the following line if you wish to utilize App Open Ads in your application
+    //Uncomment the following line if you wish to utilize App Open Ads in your Android app
     //FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   
 
     FreeStarAds.init(this, "XqjhRR", adRequest);  //Use our test key "XqjhRR" for all testing runs
