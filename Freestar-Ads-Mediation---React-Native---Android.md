@@ -29,7 +29,7 @@ In your React Native project root folder, install our Freestar npm package:
 
 <pre>
 npm install --save @freestar/freestar-plugin-react-native
-(the latest version is 1.2.3)
+(the latest npm package version is 1.2.3)
 
 NOTE: if you already have the plugin installed, you should update it:
 
