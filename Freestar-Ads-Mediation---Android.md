@@ -25,7 +25,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>MoPub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.7.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
@@ -113,7 +113,7 @@ dependencies {
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.4.0'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.1'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
-    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.1.2'
+    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.5.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.2.2'
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1.1'
