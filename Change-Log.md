@@ -1,3 +1,8 @@
+## 1/08/2021
+  - Unity Ads - Multiple Instance Support
+    - freestar-unity-adapter:3.7.5.0
+    - More potential revenue from Unity Ads 
+
 ## 12/08/2021
   - added App Open Ads (new ad offering)
   - freestar-admob-adapter:20.3.0.1
