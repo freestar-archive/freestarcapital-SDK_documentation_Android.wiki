@@ -45,7 +45,6 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.g
 <pre>
 repositories {
         google()
-        jcenter()
         mavenCentral()
         maven { url 'https://jitpack.io' }
         maven { url 'https://freestar.jfrog.io/artifactory/freestar-mediation-android-sdk' }
@@ -77,9 +76,12 @@ Merge the following into your <a href="https://github.com/freestarcapital/SDK_do
 <pre>
 android {
 
+    compileSdkVersion 31
+    
     defaultConfig {
 
         minSdkVersion 19  //Important: 19 is the minimum SDK int level supported!
+        targetSdkVersion 31 
    
         multiDexEnabled true
     }
@@ -89,6 +91,10 @@ android {
         sourceCompatibility JavaVersion.VERSION_1_8 
         targetCompatibility JavaVersion.VERSION_1_8 
 
+    }
+
+    packagingOptions {
+        exclude 'META-INF/*.kotlin_module'
     }
 
 }
@@ -175,7 +181,7 @@ dependencies {
     //implementation 'com.freestar.android.ads:react-native-android:1.1.1'
 
     //App Open Ads (startup ads)
-    implementation "androidx.lifecycle:lifecycle-runtime:2.1.0"
+    implementation "androidx.lifecycle:lifecycle-runtime:2.4.0"
     implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
     implementation "androidx.lifecycle:lifecycle-process:2.4.0"
 
