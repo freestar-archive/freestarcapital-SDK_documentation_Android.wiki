@@ -1,3 +1,8 @@
+## 1/24/2021
+  - freestar-google-adapter:20.5.0.0
+    - added new partner support
+  - freestar-admob-adapter:20.5.0.0
+
 ## 1/08/2021
   - Unity Ads - Multiple Instance Support
     - freestar-unity-adapter:3.7.5.0
