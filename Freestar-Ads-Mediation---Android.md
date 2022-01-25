@@ -17,9 +17,9 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
-  <tr>  <td>Facebook</td> <td>6.5.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>20.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>20.3.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Facebook</td> <td>6.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>20.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.5.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>MoPub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
@@ -113,11 +113,11 @@ dependencies {
 
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:4.6.2'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.3.0.1'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.5.0.0'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:10.3.1.1'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.4.0'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.3.0.1'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.5.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:3.7.5.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.2.2'
@@ -130,13 +130,14 @@ dependencies {
 
     implementation 'com.applovin:applovin-sdk:10.3.1'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
-    implementation 'com.google.android.gms:play-services-ads:20.3.0' //11.0.4 minimum is required, 16.0.0 or newer recommended!
+    implementation 'com.google.android.gms:play-services-ads:20.5.0'
+    implementation 'com.google.ads.mediation:facebook:6.8.0.0' //fb fill via gam
     //implementation('com.google.android.ads.consent:consent-library:1.0.8') {
     //    exclude group: 'com.android.support'
     //    exclude group: 'com.google.code.gson', module: 'gson'
     //}
     implementation 'com.mopub.mediation:facebookaudiencenetwork:6.5.1.0'
-    implementation('com.facebook.android:audience-network-sdk:6.5.1') {
+    implementation('com.facebook.android:audience-network-sdk:6.8.0') {
         exclude group: 'com.google.android.exoplayer'
         exclude group: 'com.google.android.gms'
         exclude group: 'com.android.support'
