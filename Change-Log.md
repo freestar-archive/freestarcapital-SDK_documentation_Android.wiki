@@ -10,6 +10,7 @@
 
 ## 12/08/2021
   - added App Open Ads (new ad offering)
+    - freestar:4.6.2
   - freestar-admob-adapter:20.3.0.1
   - freestar-google-adapter:20.3.0.1
   - removed some deprecated GDPR 1.0 code from core
