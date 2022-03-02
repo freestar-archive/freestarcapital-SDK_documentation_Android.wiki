@@ -14,7 +14,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>Amazon TAM</td> <td>9.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AdColony</td> <td>4.6.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>AppLovin</td> <td>10.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
+  <tr>  <td>AppLovin</td> <td>11.1.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
   <tr>  <td>Facebook</td> <td>6.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
@@ -26,9 +26,10 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.10.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Pangle</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Yahoo/Verizon</td> <td>1.14.0</td>  <td>Fullscreen Interstitial, 300x250, 320x50</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -53,6 +54,7 @@ repositories {
         maven { url 'https://artifact.bytedance.com/repository/pangle' }
         maven { url 'https://hyprmx.jfrog.io/artifactory/hyprmx' }
         maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' }
+        maven { url 'https://artifactory.verizonmedia.com/artifactory/maven/' }    
 }
 </pre>
 
