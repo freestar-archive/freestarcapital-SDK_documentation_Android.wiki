@@ -187,7 +187,6 @@ dependencies {
     implementation 'androidx.browser:browser:1.4.0'
 
 
-
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.1'
 
@@ -195,6 +194,12 @@ dependencies {
     implementation "androidx.lifecycle:lifecycle-runtime:2.4.0"
     implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
     implementation "androidx.lifecycle:lifecycle-process:2.4.0"
+
+    //GAM mediation adapters
+    implementation 'com.google.ads.mediation:applovin:11.1.2.0'
+    implementation 'com.google.ads.mediation:adcolony:4.6.5.0'
+    implementation 'com.google.ads.mediation:tapjoy:12.9.0.0'
+    implementation 'com.google.ads.mediation:facebook:6.8.0.0'
 
     //end, Freestar
     
