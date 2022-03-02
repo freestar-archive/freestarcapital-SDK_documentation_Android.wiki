@@ -1,3 +1,9 @@
+## 3/1/2022
+  - freestar:4.6.3
+    - Support new adapters
+  - freestar-applovinmax-adapter:11.1.2.0
+  - freestar-yahoo-adapter:1.14.0.0  
+  
 ## 1/24/2022
   - freestar-google-adapter:20.5.0.0
     - added new partner support
