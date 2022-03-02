@@ -114,9 +114,10 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:4.6.2'
+    implementation 'com.freestar.android.ads:freestar:4.6.3'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.5.0.0'
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:10.3.1.1'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.1.2.0'
+    implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.1.2.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.4.0'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.5.0.0'
@@ -129,8 +130,9 @@ dependencies {
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.1'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
+    implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.0'
 
-    implementation 'com.applovin:applovin-sdk:10.3.1'
+    implementation 'com.applovin:applovin-sdk:11.1.2'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.5.0'
     implementation 'com.google.ads.mediation:facebook:6.8.0.0' //fb fill via gam
@@ -179,6 +181,12 @@ dependencies {
 
     //hyprmx
     implementation 'com.hyprmx.android:HyprMX-SDK:6.0.1'
+
+    //yahoo/verizon
+    implementation 'com.verizon.ads:android-vas-standard-edition:1.14.0'
+    implementation 'androidx.browser:browser:1.4.0'
+
+
 
     //REACT-NATIVE NOTE: Uncomment the line below if your project is React Native
     //implementation 'com.freestar.android.ads:react-native-android:1.1.1'
