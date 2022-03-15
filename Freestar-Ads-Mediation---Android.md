@@ -22,7 +22,6 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google Ads Manager</td> <td>20.5.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
-  <tr>  <td>MoPub</td> <td>5.18.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
@@ -126,7 +125,6 @@ dependencies {
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.2.2'
     implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1.1'
-    implementation 'com.freestar.android.ads.mopub:freestar-mopub-adapter:5.18.0.0'
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.1'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
@@ -140,7 +138,6 @@ dependencies {
     //    exclude group: 'com.android.support'
     //    exclude group: 'com.google.code.gson', module: 'gson'
     //}
-    implementation 'com.mopub.mediation:facebookaudiencenetwork:6.5.1.0'
     implementation('com.facebook.android:audience-network-sdk:6.8.0') {
         exclude group: 'com.google.android.exoplayer'
         exclude group: 'com.google.android.gms'
@@ -148,10 +145,6 @@ dependencies {
     }
     implementation 'com.tapjoy:tapjoy-android-sdk:12.4.2@aar'
     implementation 'com.vungle:publisher-sdk-android:6.10.2'
-    implementation('com.mopub:mopub-sdk:5.18.0@aar') {
-        transitive = true
-        exclude group: 'com.android.support'
-    }
     implementation 'androidx.constraintlayout:constraintlayout:2.0.4' //new dependency requirement
 
     //Note: if you are using Preroll, un-comment the following lines:
