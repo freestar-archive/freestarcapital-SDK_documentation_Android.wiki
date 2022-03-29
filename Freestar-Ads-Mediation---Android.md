@@ -210,8 +210,10 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.freestar.android.sample"&gt;
+    package="com.yourcompany.yourapp"&gt;
 
+
+   <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
 
    &lt;application
         
