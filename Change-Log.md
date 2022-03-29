@@ -1,6 +1,6 @@
 ## 3/29/2022
   - updated native documentation to include permission
-    `&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID" /&gt;`
+    &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID" /&gt;
     in the `AndroidManifest.xml`
 
 ## 3/1/2022
