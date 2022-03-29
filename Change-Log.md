@@ -1,7 +1,7 @@
 ## 3/29/2022
-  - updated native documentation to include permission
+  - updated native documentation to include the following permission in the `AndroidManifest.xml`:
+
     &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID" /&gt;
-    in the `AndroidManifest.xml`
 
 ## 3/1/2022
   - freestar:4.6.3
