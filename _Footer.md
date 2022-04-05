@@ -9,6 +9,28 @@ FreeStarAds.init(...);
 
 If your app is not officially under the Google Play Families program, then you do not need to set the Google Family Policy mode.
 
+<pre>
+    /**
+     * Only set Google Family Policy Mode if your app is required to comply with Google Play’s
+     * Family Policy program.
+     *
+     * @param googleFamilyPolicyMode app: the app is child-directed and will not receive
+     *                               personalize or contextual ads.
+     *                               mixed: the app is directed at mixed audiences.
+     *                               none: (default) the app is not required to comply with Google
+     *                                      Play's Family Policy
+     *
+     * @param onlyNonPersonalizedAds true: if 'mixed' mode, then only personalized or contextual ads
+     *                                     may be served.
+     *                               false: if 'mixed' mode, then personalized or contextual ads
+     *                                      may be served.
+     *                               note:  if 'app' mode, then personalized or contextual ads
+     *                                      may not be served regardless of this parameter.
+     */
+    public static void setGoogleFamilyPolicyMode(GoogleFamilyPolicyMode googleFamilyPolicyMode,
+                                                 boolean onlyNonPersonalizedAds)
+</pre>
+
 
 # GDPR
 Freestar SDK is GDPR compliant.  In order for your users to be able to receive any ad fills in GDPR-affected countries, you, as a publisher, will need to implement a 3rd party Consent Management Platform (CMP).  Freestar SDK will automatically detect user interactions with the CMP and act accordingly. Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details and our recommended list of CMP service providers.
