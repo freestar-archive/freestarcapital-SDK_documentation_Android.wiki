@@ -1,3 +1,14 @@
+## 4/5/2022
+  - Support for Google Play Families policy compliance
+  - freestar:4.6.4
+  - freestar-admob-adapter:20.6.0.0
+  - freestar-applovin-adapter:11.2.2.0
+  - freestar-applovinmax-adapter:11.2.2.0
+  - freestar-adcolony-adapter:4.6.5.0
+  - freestar-google-adapter:20.6.0.0
+  - freestar-unity-adapter:4.1.0.0
+  - freestar-vungle-adapter:6.10.4.0
+
 ## 3/29/2022
   - updated native documentation to include the following permission in the `AndroidManifest.xml`:
 
