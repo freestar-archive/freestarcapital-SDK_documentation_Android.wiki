@@ -11,8 +11,8 @@ If your app is not officially under the Google Play Families program, then you d
 
 <pre>
     /**
-     * Only set Google Family Policy Mode if your app is required to comply with Google Play’s
-     * Family Policy program.
+     * Only set Google Families Policy Mode if your app is required to comply with Google Play’s
+     * Families Policy program.
      *
      * @param googleFamilyPolicyMode app: the app is child-directed and will not receive
      *                               personalize or contextual ads.
