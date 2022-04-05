@@ -1,4 +1,4 @@
-# Privacy - Google Play Family Policy Compliance
+# Privacy - Google Play Families Policy Compliance
 If your game or app is officially under the [Google Play Families](https://play.google.com/console/about/families/) program, Freestar provides such support:
 
 <pre>
