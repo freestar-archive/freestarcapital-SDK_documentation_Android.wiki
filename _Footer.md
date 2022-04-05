@@ -1,8 +1,14 @@
-# Android SDK - Artifactory Update
+# Privacy - Google Play Family Policy Compliance
+If your game or app is officially under the [Google Play Families](https://play.google.com/console/about/families/) program, Freestar provides such support:
 
-Freestar has moved Android SDK binaries distribution to Jfrog Artifactory from Bintray since JFrog sunsetting the Bintray product. Therefore, it requires publishers to make minor changes to their existing gradle file (Project level gradle file) to switch from Bintray to Jfrog Artifactory. If publishers don't make this change they will not be able to access our SDK/Adapters after Jun 30th. All of our new versions of Freestar SDK (from 4.x.x) will be available only in the Jfrog Artifactory. If you are looking to switch to a newer version of Freestar Android SDK it is mandatory to switch to Jfrog Artifactory.
+<pre>
+FreeStarAds.setGoogleFamilyPolicyMode( GoogleFamilyPolicyMode.app, true); //If your app is designed only for children
+//FreeStarAds.setGoogleFamilyPolicyMode( GoogleFamilyPolicyMode.mixed, false);  //If your app is designed for families with children
+FreeStarAds.init(...);
+</pre>
 
-For details please refer to the following link - https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#project-setup
+If your app is not officially under the Google Play Families program, then you do not need to set the Google Family Policy mode.
+
 
 # GDPR
 Freestar SDK is GDPR compliant.  In order for your users to be able to receive any ad fills in GDPR-affected countries, you, as a publisher, will need to implement a 3rd party Consent Management Platform (CMP).  Freestar SDK will automatically detect user interactions with the CMP and act accordingly. Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details and our recommended list of CMP service providers.
