@@ -19,7 +19,7 @@ Make sure you switched to Android:
 
 <h2>Unity Player Settings</h2>
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/other-unity-settings.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/minimum-api.png)
 
 **Other settings: Minimum API Level: 21**
 
@@ -28,7 +28,7 @@ Make sure you switched to Android:
 **Other settings: Api Compatability Level: .NET 4.x**
 
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/publisher-settings.png)
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/publishing-settings.png)
 
 **Publisher Settings:  Custom Gradle Template ✅**
 
@@ -95,6 +95,7 @@ _Note: The reason for removing the entire section is because this causes a build
 
 </pre>
 
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/main-template.png)
 
 Add the following to the **android** root section:
 
@@ -122,7 +123,7 @@ Before going to production, you will need to modify the following values.  For n
 
     &lt;meta-data
         android:name="applovin.sdk.key"
-        android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
+        android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP" /&gt;
 
     &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
 </pre>
