@@ -7,7 +7,7 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 • Unity 2018 or newer
 
-• Minimum Android API Level: 19 or higher
+• Minimum Android API Level: 21 or higher
 
 <h1>Begin</h1>
 
@@ -21,7 +21,7 @@ Make sure you switched to Android:
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/other-unity-settings.png)
 
-**Other settings: Minimum API Level: 19**
+**Other settings: Minimum API Level: 21**
 
 **Other settings: Target API Level:  Highest Installed**
 
@@ -32,15 +32,13 @@ Make sure you switched to Android:
 
 **Publisher Settings:  Custom Gradle Template ✅**
 
-<h2>Install Unity Ads</h2>
+<h2>Do Not Install Unity Ads</h2>
 
-![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/unity-ads.png)
-
-**Package Manager:  Advertisement - make sure 3.4.2 (or higher) is installed.**
+If you try to use Unity Ads Package with FreestarMediation, this will produce a build-time error because FreestarMediation already contains the Unity Ads library.
 
 <h2>Import Custom Package</h2>
 
-Download <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
+Download <a href="https://github.com/freestarcapital/freestar-plugin-unity3d/tree/master/UnityPackage">FreestarMediation.unitypackage</a>
 
 Next, we will import it into Unity as a Custom Package.
 
@@ -98,60 +96,16 @@ _Note: The reason for removing the entire section is because this causes a build
 </pre>
 
 
-### Add the following to the **repositories** section:
-<pre>
-
-        maven {
-            url "https://dl.bintray.com/vdopiacorp/fsdk" 
-        }
-
-</pre>
-
-**It should look like:**
+Add the following to the **android** root section:
 
 <pre>
 
-allprojects {
-    repositories {
-        google()
-        jcenter()
-        flatDir {
-            dirs 'libs'
-        }
-        maven {
-            url "https://dl.bintray.com/vdopiacorp/fsdk" 
-        }
-    }
-}
-
-</pre>
-
-
-Add the following to the **defaultConfig** section:
-
-<pre>
-
-multiDexEnabled true
-
-</pre>
-
-The section should look similar to:
-
-<pre>
-
-    defaultConfig {
-        minSdkVersion **MINSDKVERSION**
-        targetSdkVersion **TARGETSDKVERSION**
-        applicationId '**APPLICATIONID**'
-        ndk {
-            abiFilters **ABIFILTERS**
-        }
-        versionCode **VERSIONCODE**
-        versionName '**VERSIONNAME**'
-        multiDexEnabled true
+    packagingOptions {
+        exclude("META-INF/*.kotlin_module")
     }
 
 </pre>
+
 
 **Save your changes to mainTemplate.gradle**
 
