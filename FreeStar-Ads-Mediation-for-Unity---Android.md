@@ -75,7 +75,9 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 
 Remove everything in between "**Android Resolver Repos Start**" and "**Android Resolver Repos End**"
 
-_Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018._
+Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018.
+
+If this section does not exist in mainTemplate.gradle, then you can ignore.
 
 <pre>
 
@@ -133,7 +135,7 @@ Before going to production, you will need to modify the following values.  For n
 
 Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
 
-This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial and Rewarded ads.  
+This working sample shows how to initialize, implement the ad listeners, and show banner, fullscreen Interstitial and Rewarded ads.  
 **SampleFreestar.scene** is also included.  
 
 Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
