@@ -17,7 +17,6 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AppLovinMAX</td> <td>11.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   
-  <tr>  <td>Facebook</td> <td>6.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
   <tr>  <td>Admob</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
@@ -123,7 +122,6 @@ dependencies {
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.2.1.2'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.1.0.0'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.4.0'
-    implementation 'com.freestar.android.ads.facebook:freestar-facebook-adapter:6.1.0.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.2.1.1'
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:1.10.4.1'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
