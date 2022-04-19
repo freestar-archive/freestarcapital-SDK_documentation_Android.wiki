@@ -76,11 +76,11 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 Add the following to the **android** root section:
 
 <pre>
-
+```
     packagingOptions {
         exclude("META-INF/*.kotlin_module")
     }
-
+```
 </pre>
 
 
