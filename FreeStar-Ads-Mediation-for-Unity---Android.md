@@ -105,6 +105,17 @@ Before going to production, you will need to modify the following values.  For n
 </pre>
 
 
+<h1>Ready to Build Android</h1>
+
+At this point, you should be able to build Android.  If you encounter the following dialogs, hit 'YES'.
+
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/gradle-update1.png)
+
+OR
+
+![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/gradle-update2.png)
+
+
 <h1>Freestar Initialization and Displaying Ads</h1>
 
 Take a look at **SampleFreestarAds.cs** which was imported into your Unity project.
