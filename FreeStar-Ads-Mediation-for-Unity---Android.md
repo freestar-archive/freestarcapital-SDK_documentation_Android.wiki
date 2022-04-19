@@ -71,32 +71,6 @@ Edit **[Unity Project Folder]/Assets/Plugins/Android/mainTemplate.gradle**
 </pre>
 
 
-### Remove the following section:
-
-Remove everything in between "**Android Resolver Repos Start**" and "**Android Resolver Repos End**"
-
-Note: The reason for removing the entire section is because this causes a build issue, specifically in Unity 2018.
-
-If this section does not exist in mainTemplate.gradle, then you can ignore.
-
-<pre>
-
-// Android Resolver Repos Start
-([rootProject] + (rootProject.subprojects as List)).each { project ->
-    project.repositories {
-        def unityProjectPath = $/file:///C:\Dev\samples\unity\Test5/$.replace("\\", "/")
-        maven {
-            url "https://maven.google.com"
-        }
-        mavenLocal()
-        jcenter()
-        mavenCentral()
-    }
-}
-// Android Resolver Repos End
-
-</pre>
-
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/images/unity-images/main-template.png)
 
 Add the following to the **android** root section:
