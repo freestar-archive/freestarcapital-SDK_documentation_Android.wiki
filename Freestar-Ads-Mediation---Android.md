@@ -107,7 +107,7 @@ Merge the following dependencies into your <a href="https://github.com/freestarc
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/build.gradle  (example app-level build.gradle)
 
-<pre>
+```
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
@@ -194,7 +194,7 @@ dependencies {
 
     //end, Freestar
     
-</pre>
+```
 
 
 <h3>AndroidManifest.xml</h3>
