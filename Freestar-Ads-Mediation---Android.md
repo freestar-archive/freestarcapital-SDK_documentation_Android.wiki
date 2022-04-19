@@ -41,7 +41,7 @@ Merge in the following repositories to your <a href="https://github.com/freestar
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/build.gradle  (top-level build.gradle example)
 
-<pre>
+```
 repositories {
         google()
         mavenCentral()
@@ -54,7 +54,7 @@ repositories {
         maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' }
         maven { url 'https://artifactory.verizonmedia.com/artifactory/maven/' }    
 }
-</pre>
+```
 
 Use build tools version 4.0.1 or greater:
 
