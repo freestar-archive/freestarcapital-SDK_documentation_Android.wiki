@@ -18,23 +18,9 @@ Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android
 After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
 Make sure you uncommented the following line in your app/build.gradle:
 <pre>
-implementation 'com.freestar.android.ads:react-native-android:1.1.1'
+implementation 'com.freestar.android.ads:react-native-android:1.1.2'
 </pre>
 
-<h2>Remove Old Java Files</h2>
-
-In our older integration documentation, there were 3 java source files:
-
-<pre> 
-FreestarReactPackage.java
-FreestarReactBridge.java
-FreestarBannerAdViewManager.java
-</pre>
- 
-Please remove these as they are now located within the dependency:
-<pre>
-implementation 'com.freestar.android.ads:react-native-android:1.1.1'
-</pre>
 
 
 <h2>Install our npm package</h2>
@@ -44,7 +30,7 @@ In your React Native project root folder, install our Freestar npm package:
 
 <pre>
 npm install --save @freestar/freestar-plugin-react-native
-(the latest npm package version is 1.2.3)
+(the latest npm package version is 1.2.6)
 
 NOTE: if you already have the plugin installed, you should update it:
 
@@ -146,12 +132,15 @@ FreeStarAds.init(...);
 We start by subscribing to the Interstitial callbacks:
 
 <pre>
-FreestarReactBridge.subscribeToInterstitialCallbacks((eventName, placement) => {
+FreestarReactBridge.subscribeToInterstitialCallbacks2((eventName, placement, eventMap) => {
        if(eventName === "onInterstitialLoaded") {
 
          if (placement == 'not defined') {  //Important: Check if the placement comes in as the literal 'not defined'
              placement = null;
          }
+
+         Alert.alert('Interstitial: ' + eventMap.winningBidder);
+
          FreestarReactBridge.showInterstitialAd(placement);  //placement cannot be empty string '', but can be null or any string.
 
        } else if (eventName === "onInterstitialClicked") {
@@ -184,7 +173,7 @@ FreestarReactBridge.loadInterstitialAd(null);
 We start by subscribing to the Rewarded callbacks:
 
 <pre>
-FreestarReactBridge.subscribeToRewardCallbacks((eventName, placement, rewardName = '', rewardAmount = 0) => {
+FreestarReactBridge.subscribeToRewardCallbacks2((eventName, placement, rewardName = '', rewardAmount = 0, eventMap) => {
      if (eventName === "onRewardedFailed") {
 
           Alert.alert('Reward Ad not available');
@@ -192,6 +181,8 @@ FreestarReactBridge.subscribeToRewardCallbacks((eventName, placement, rewardName
      } else if (eventName === "onRewardedDismissed") {
 
      } else if(eventName === "onRewardedLoaded") {
+
+         Alert.alert('Rewarded: ' + eventMap.winningBidder);
 
          if (placement == 'not defined') {  //Important: Check if the placement comes in as the literal 'not defined'
              placement = null;  
@@ -244,6 +235,12 @@ FreestarReactBridge.loadRewardAd(null);
          onBannerAdLoaded={someBannerLoadedHandler}
          onBannerAdFailedToLoad={someBannerFailedHandler}
       /&gt;
+</pre>
+
+<pre>
+function someBannerLoadedHandler({ eventMap }) {
+   console.log('loaded native ad. placement: ' + eventMap.placement + ' winningBidder: ' + eventMap.winningBidder);
+}
 </pre>
 
 <h3>Medium Rectangle Banner Ad 300x250 - MREC</h3>
