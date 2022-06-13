@@ -239,7 +239,7 @@ FreestarReactBridge.loadRewardAd(null);
 
 <pre>
 function someBannerLoadedHandler({ eventMap }) {
-   console.log('loaded native ad. placement: ' + eventMap.placement + ' winningBidder: ' + eventMap.winningBidder);
+   console.log('loaded banner ad. placement: ' + eventMap.placement + ' winningBidder: ' + eventMap.winningBidder);
 }
 </pre>
 
@@ -307,6 +307,13 @@ function someBannerLoadedHandler({ eventMap }) {
          onNativeAdFailedToLoad={someNativeFailedHandler}
       /&gt;
 </pre>
+
+<pre>
+function someNativeLoadedHandler({ eventMap }) {
+   console.log('loaded native ad. placement: ' + eventMap.placement + ' winningBidder: ' + eventMap.winningBidder);
+}
+</pre>
+
 
 <h3>Medium Native Ad 360x350</h3>
 
