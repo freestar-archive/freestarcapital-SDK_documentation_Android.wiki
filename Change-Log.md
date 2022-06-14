@@ -1,3 +1,6 @@
+## 6/13/2022
+  - Updated React Native for Android - expose winning bidder on fills.
+
 ## 4/5/2022
   - Support for Google Play Families policy compliance
   - freestar:4.6.4
