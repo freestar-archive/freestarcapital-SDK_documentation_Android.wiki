@@ -23,32 +23,34 @@ Start displaying Freestar Ads in your Xamarin app today by following the simple 
 
 <h2>NuGet Dependencies</h2>
 In Visual Studio, INSTALL the following NuGet packages:
-<table>
-<tr><td>NuGet Package Name</td><td>Version</td></tr>
-<tr><td>Xamarin.Android.Support.Compat</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.Core.UI</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.Fragment</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.Annotations</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.VersionedParcelable</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.v4</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.Android.Support.Media.Compat</td><td>28.0.0.3</td></tr>
-<tr><td>Xamarin.GooglePlayServices.Ads</td><td>71.1720.1</td></tr>
-<tr><td>Xamarin.Facebook.AudienceNetwork.Android</td><td>5.+</td></tr>
-<tr><td>xam.android.freestar_ads</td><td>3.2.2.2</td></tr>
-<tr><td>xam.android.freestar_adcolony_adapter</td><td>4.1.2.1</td></tr>
-<tr><td>xam.android.freestar_admob_adapter</td><td>17.2.0.1</td></tr>
-<tr><td>xam.android.freestar_amazon_adapter</td><td>5.9.0</td></tr>
-<tr><td>xam.android.freestar_applovin_adapter</td><td>9.11.6.2</td></tr>
-<tr><td>xam.android.freestar_gam_adapter</td><td>17.2.0.1</td></tr>
-<tr><td>xam.android.freestar_criteo_adapter</td><td>3.4.0</td></tr>
-<tr><td>xam.android.freestar_facebook_adapter</td><td>5.8.0.1</td></tr>
-<tr><td>xam.android.freestar_unityads_adapter</td><td>3.4.0</td></tr>
-</table>
+
+<pre>
+Square.OkIO
+Xamarin.Android.FreestarAdmobAdapter
+Xamarin.Android.FreestarAds
+Xamarin.Android.FreestarGamAdapter
+Xamarin.Android.FreestarNimbusAdapter
+Xamarin.Android.FreestarTamAdapter
+Xamarin.Android.FreestarGamAdapter
+Xamarin.Android.FreestarYahooAdapter
+Xamarin.Android.JetBrains.KotlinX_Serialization_Json
+Xamarin.AndroidX.Activity
+Xamarin.AndroidX.AppCompat
+Xamarin.AndroidX.Arch.Core.Common
+Xamarin.AndroidX.ConstraintLayout
+Xamarin.AndroidX.Lifecycle.Runtime
+Xamarin.AndroidX.Migration
+Xamarin.AndroidX.MultiDex
+Xamarin.Essentials
+Xamarin.GooglePlayServices.Ads
+Xamarin.Kotlin.StdLib.Jdk8
+Xamarin.KotlinX.Coroutines.Android
+XamarinLibrary.Xamarin.Android.Squareup.Okhttp3.OkHttp
+</pre>
 
 <h2>AndroidManifest.xml</h2>
 
 Please add the following meta-data tags to the <code>Application</code> tag of the <code>AndroidManifest.xml</code>
-<i>Note: The Google and AppLovin values below are non-production values.</i>
 
 <pre>
     &lt;meta-data
