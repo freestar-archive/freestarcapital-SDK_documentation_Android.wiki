@@ -5,15 +5,11 @@ Freestar Ads Mediation provides support for Xamarin Android in C# by providing t
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
-  <tr>  <td>AdColony</td> <td>4.1.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>5.9.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>AppLovin</td> <td>9.11.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  
-  <tr>  <td>Admob</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>17.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Facebook Ads</td> <td>5.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.11.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon)</td> <td>9.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Yahoo (Verizon)</td> <td>1.14.0</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -23,7 +19,7 @@ Start displaying Freestar Ads in your Xamarin app today by following the simple 
 
 • Before we begin, you must have a working Xamarin app running on an Android device.  This document will not show how to create a Xamarin app for Android as that would be beyond the scope of Freestar Ads Mediation.
 
-• Your Xamarin app must target <code>MonoAndroid 9.0 or higher</code>.
+• Your Xamarin app must target <code>MonoAndroid 12.0 or higher</code>.
 
 <h2>NuGet Dependencies</h2>
 In Visual Studio, INSTALL the following NuGet packages:
@@ -58,10 +54,6 @@ Please add the following meta-data tags to the <code>Application</code> tag of t
     &lt;meta-data
         android:name="com.google.android.gms.ads.APPLICATION_ID"
         android:value="ca-app-pub-3940256099942544~3347511713"/&gt;
-
-    &lt;meta-data
-        android:name="applovin.sdk.key"
-        android:value="qwFfGU-34yfW7sQ0boTdLe5GOlb6TG1HAHxRnwUrs8M--o-aZSCv5IAT1naV1bnCuidec6UTFsSEdRqCv15_JG" /&gt;
 
     &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
 </pre>
