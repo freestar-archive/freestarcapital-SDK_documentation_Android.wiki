@@ -19,9 +19,9 @@ Start displaying Freestar Ads in your Xamarin app today by following the simple 
 
 • Before we begin, you must have a working Xamarin app running on an Android device.  This document will not show how to create a Xamarin app for Android as that would be beyond the scope of Freestar Ads Mediation.
 
-• Your Xamarin app must target <code>MonoAndroid 12.0 or higher (Android Version 31)</code>.
+• Your Xamarin app must target <code>MonoAndroid 12.0 or higher (Android API Level 31)</code>.
 
-• Recommend Minimum Android Version 21
+• Recommend Minimum Android API Level 21
 
 <h2>NuGet Dependencies</h2>
 In Visual Studio, INSTALL the following NuGet packages:
