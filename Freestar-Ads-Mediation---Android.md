@@ -127,7 +127,6 @@ dependencies {
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.1'
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:1.13.1.0'
 
-    implementation 'com.applovin:applovin-sdk:11.3.3'
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.6.0'
     implementation('com.google.android.ads.consent:consent-library:1.0.8') {
@@ -219,11 +218,6 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-3940256099942544~3347511713"/&gt;
 
-       &lt;meta-data
-            android:name="applovin.sdk.key"
-            android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP" /&gt;
-
-            
    &lt;/application&gt;
 
 </pre>
