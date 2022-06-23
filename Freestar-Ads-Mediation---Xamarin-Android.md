@@ -27,9 +27,8 @@ Start displaying Freestar Ads in your Xamarin app today by following the simple 
 In Visual Studio, INSTALL the following NuGet packages:
 
 <pre>
-Square.OkIO
-Xamarin.Android.FreestarAdmobAdapter
 Xamarin.Android.FreestarAds
+Xamarin.Android.FreestarAdmobAdapter
 Xamarin.Android.FreestarGamAdapter
 Xamarin.Android.FreestarNimbusAdapter
 Xamarin.Android.FreestarTamAdapter
@@ -48,6 +47,7 @@ Xamarin.GooglePlayServices.Ads
 Xamarin.Kotlin.StdLib.Jdk8
 Xamarin.KotlinX.Coroutines.Android
 XamarinLibrary.Xamarin.Android.Squareup.Okhttp3.OkHttp
+Square.OkIO
 </pre>
 
 <h2>AndroidManifest.xml</h2>
