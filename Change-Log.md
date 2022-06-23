@@ -1,3 +1,9 @@
+## 6/23/2022
+  - Core (freestar:4.6.5) corner case bug fixes
+  - Yahoo Native Ads (freestar-yahoo-adapter:1.14.0.1)
+  - Prebid Support (freestar-prebid-adapter:1.13.1.0)
+  - Support for User-level Metrics via SDK (backend support coming soon!)
+
 ## 6/13/2022
   - Updated React Native for Android - expose winning bidder on fills.
 
