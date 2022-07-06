@@ -21,7 +21,6 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
   <tr>  <td>Nimbus</td> <td>1.11.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
-  <tr>  <td>Prebid</td> <td>1.13.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.10.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -125,7 +124,6 @@ dependencies {
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.1'
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:1.13.1.0'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.6.0'
@@ -184,10 +182,6 @@ dependencies {
     implementation 'com.google.ads.mediation:adcolony:4.8.0.0'
     implementation 'com.google.ads.mediation:tapjoy:12.10.0.0'
     implementation 'com.google.ads.mediation:facebook:6.8.0.0'
-
-    //prebid
-    implementation 'org.prebid:prebid-mobile-sdk-core:1.13.1'
-    implementation 'org.prebid:prebid-mobile-sdk:1.13.1'
 
     //end, FreeStar
     
