@@ -20,7 +20,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google Ads Manager</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   
-  <tr>  <td>Nimbus</td> <td>1.11.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.10</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.10.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -155,9 +155,9 @@ dependencies {
     implementation "com.google.code.gson:gson:2.8.5"
 
     //nimbus
-    implementation "com.adsbynimbus.android:nimbus:1.11.4" // Full Nimbus SDK with NimbusAdManager
-    implementation "com.adsbynimbus.android:extension-okhttp:1.11.4" // Use OkHttp with NimbusAdManager
-    implementation "com.adsbynimbus.android:extension-facebook:1.11.4"
+    implementation "com.adsbynimbus.android:nimbus:1.10.10"
+    implementation "com.adsbynimbus.android:extension-okhttp:1.10.10"
+    implementation "com.adsbynimbus.android:extension-facebook:1.10.10"
     implementation "com.adsbynimbus.openrtb:kotlin:0.7.4"
 
     //pangle; also requires play-services-ads-identifier but already in criteo
