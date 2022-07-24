@@ -51,6 +51,7 @@ repositories {
         maven { url 'https://hyprmx.jfrog.io/artifactory/hyprmx' }
         maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' }
         maven { url 'https://artifactory.verizonmedia.com/artifactory/maven/' }    
+        maven { url "https://maven.ogury.co" }
 }
 ```
 
@@ -123,6 +124,7 @@ dependencies {
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.0'
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.1'
+    implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.3.0.0'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.6.0'
@@ -171,6 +173,9 @@ dependencies {
     //yahoo
     implementation 'com.verizon.ads:android-vas-standard-edition:1.14.0'
     implementation 'androidx.browser:browser:1.4.0'
+
+    //ogury
+    implementation 'co.ogury:ogury-sdk:5.3.0'
 
     //App Open Support
     implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
