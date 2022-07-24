@@ -1,3 +1,7 @@
+## 7/24/2022
+  - Core (freestar:4.6.6) added Ogury Support
+  - Ogury Adapter (freestar-ogury-adapter:5.3.0.0)
+
 ## 6/23/2022
   - Core (freestar:4.6.5) corner case bug fixes
   - Yahoo Native Ads (freestar-yahoo-adapter:1.14.0.1)
