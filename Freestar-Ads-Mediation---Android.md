@@ -111,7 +111,7 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:4.6.5'
+    implementation 'com.freestar.android.ads:freestar:4.6.6'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.6.0.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.0'
