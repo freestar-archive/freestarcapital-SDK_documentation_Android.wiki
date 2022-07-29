@@ -22,6 +22,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Nimbus</td> <td>1.10.10</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Preroll</td> </tr>
   <tr>  <td>Ogury</td> <td>5.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.2</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.10.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -125,6 +126,7 @@ dependencies {
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.0'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.1'
     implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.3.0.0'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.1'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:20.6.0'
@@ -176,6 +178,9 @@ dependencies {
 
     //ogury
     implementation 'co.ogury:ogury-sdk:5.3.0'
+
+    //prebid
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.0.2.1'
 
     //App Open Support
     implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
