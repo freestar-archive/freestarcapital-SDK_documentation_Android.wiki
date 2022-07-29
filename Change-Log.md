@@ -1,3 +1,6 @@
+## 7/28/2022
+  - Prebid Adapter added
+
 ## 7/24/2022
   - Core (freestar:4.6.6) added Ogury Support
   - Ogury Adapter (freestar-ogury-adapter:5.3.0.0)
