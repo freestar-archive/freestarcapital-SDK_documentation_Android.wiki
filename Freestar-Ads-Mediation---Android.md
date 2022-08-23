@@ -116,8 +116,8 @@ dependencies {
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:4.6.6'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.6.0.0'
-    implementation 'com.freestar.android.ads.admob:freestar-applovin-adapter:11.3.3.0'
-    implementation 'com.freestar.android.ads.admob:freestar-applovinmax-adapter:11.3.3.0'
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.0'
+    implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.3.3.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.0'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.6.0.0'
