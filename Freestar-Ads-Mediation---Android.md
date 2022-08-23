@@ -15,6 +15,8 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Admob</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Amazon TAM</td> <td>9.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
+  <tr>  <td>AppLovin</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
+  <tr>  <td>AppLovinMAX</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
@@ -114,6 +116,8 @@ dependencies {
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:4.6.6'
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.6.0.0'
+    implementation 'com.freestar.android.ads.admob:freestar-applovin-adapter:11.3.3.0'
+    implementation 'com.freestar.android.ads.admob:freestar-applovinmax-adapter:11.3.3.0'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.3'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.0'
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.6.0.0'
@@ -145,6 +149,9 @@ dependencies {
 
     //amazon tam
     implementation 'com.amazon.android:aps-sdk:9.2.1@aar'
+
+    //applovin & applovinMAX
+    implementation 'com.applovin:applovin-sdk:11.3.3'
 
     //Note: if you are using Preroll, un-comment the following lines:
     //start preroll
