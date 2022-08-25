@@ -1,5 +1,7 @@
 ## 8/24/2022
   - Added ThumbnailAd product
+    - freestar:4.6.7
+    - freestar-ogury-adapter:5.3.0.1
 
 ## 7/28/2022
   - Prebid Adapter added
