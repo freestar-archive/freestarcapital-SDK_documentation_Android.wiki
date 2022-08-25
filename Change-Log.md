@@ -1,3 +1,6 @@
+## 8/24/2022
+  - Added ThumbnailAd product
+
 ## 7/28/2022
   - Prebid Adapter added
 
