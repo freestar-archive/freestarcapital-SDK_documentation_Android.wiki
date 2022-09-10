@@ -241,6 +241,11 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
 Freestar Ads must be initialized before you start requesting ads.
 
 <pre>
+
+        import com.freestar.android.ads.AdRequest;
+        import com.freestar.android.ads.FreeStarAds;
+
+
         //You may use application or activity context
         adRequest = new AdRequest(context);
         adRequest.addCustomTargeting("some target", "my value"); //optional
