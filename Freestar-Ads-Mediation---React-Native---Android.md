@@ -37,25 +37,6 @@ NOTE: if you already have the plugin installed, you should update it:
 npm update --save @freestar/freestar-plugin-react-native
 </pre>
 
-<h2>Modify MainApplication.java</h2>
-
-In Android Studio, open <b>MainApplication.java</b>
-
-In the <b>getPackages()</b> method, add our <b>FreestarReactPackage</b>:
-
-It should look <i>something</i> similar to this:
-
-<pre>
-    @Override
-    protected List<ReactPackage> getPackages() {
-      List<ReactPackage> packages = new PackageList(this).getPackages();
-      packages.add(new ModuleRegistryAdapter(mModuleRegistryProvider));
-      packages.add(new com.freestar.android.ads.react.FreestarReactPackage());  //This is the only Freestar line in this file
-      return packages;
-    }
-</pre>
-
-
 <h2>Modify MainActivity.java</h2>
 
 In Android Studio, open <b>MainActivity.java</b>
@@ -67,6 +48,7 @@ In the <b>onCreate</b> method of <b>MainActivity.java</b> initialize Freestar.  
 //Put these import statements at the top
 import com.freestar.android.ads.AdRequest;
 import com.freestar.android.ads.FreeStarAds;  
+import android.os.Bundle;
 
   @Override
   public void onCreate(Bundle savedInstanceState) {
