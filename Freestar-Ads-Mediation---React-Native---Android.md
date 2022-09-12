@@ -80,7 +80,39 @@ import android.os.Bundle;
   }
 </pre>
 
+<h2>Modify MainApplication.java</h2>
 
+In Android Studio, open <b>MainApplication.java</b>
+
+Please add FreestarReactPackage:  `packages.add(new com.freestar.android.ads.react.FreestarReactPackage());`
+
+It may look something like the following:
+
+<pre>
+  private final ReactNativeHost mReactNativeHost =
+      new ReactNativeHost(this) {
+        @Override
+        public boolean getUseDeveloperSupport() {
+          return BuildConfig.DEBUG;
+        }
+
+        @Override
+        protected List<ReactPackage> getPackages() {
+          @SuppressWarnings("UnnecessaryLocalVariable")
+          List<ReactPackage> packages = new PackageList(this).getPackages();
+          // Packages that cannot be autolinked yet can be added manually here, for example:
+          // packages.add(new MyReactNativePackage());
+            packages.add(new com.freestar.android.ads.react.FreestarReactPackage());
+          return packages;
+        }
+
+        @Override
+        protected String getJSMainModuleName() {
+          return "index";
+        }
+      };
+
+</pre>
 
 <h2>Displaying Ads</h2>
 
