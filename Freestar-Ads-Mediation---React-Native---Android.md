@@ -360,7 +360,7 @@ FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a
 FreeStarAds.init(...);
 </pre>
 
-<h2>Sample App</h2>
+<h1>Sample App</h1>
 
-Please have a look at our sample code to see how it all works: <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React_Native_Android_Sample/AwesomeProject/App.js">App.js</a>
+Please have a look at our sample code to see how it all works: <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/App.js">App.js</a>
 
