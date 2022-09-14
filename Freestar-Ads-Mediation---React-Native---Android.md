@@ -1,4 +1,4 @@
-Freestar Ads Mediation provides support for React Native 
+## Instructions for setting up React Native app for Android
 
 <h2>Getting Started</h2>
 Start displaying Freestar Ads in your existing React Native app running on Android today by following the simple steps below.
@@ -127,6 +127,10 @@ import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
 import SmallNativeAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
 import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
 </pre>
+
+<h2>Network Security Config</h2>
+
+Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/network_security_config.xml) to the <b>[ProjectRoot]/android/app/src/main/res</b> folder.
 
 
 <h3>App Open Ads</h3>
