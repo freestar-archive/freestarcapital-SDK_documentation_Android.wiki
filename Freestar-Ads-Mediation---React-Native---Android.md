@@ -115,7 +115,14 @@ It may look something like the following:
 
 </pre>
 
-<h2>Displaying Ads</h2>
+
+<h2>Network Security Config</h2>
+
+Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/network_security_config.xml) to the <b>[ProjectRoot]/android/app/src/main/res</b> folder.
+
+
+
+<h1>Displaying Ads</h1>
 
 The final piece to the puzzle is displaying ads in React Native js code. 
 
@@ -127,22 +134,6 @@ import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
 import SmallNativeAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
 import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeAd';
-</pre>
-
-<h2>Network Security Config</h2>
-
-Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/network_security_config.xml) to the <b>[ProjectRoot]/android/app/src/main/res</b> folder.
-
-
-<h3>App Open Ads</h3>
-
-App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
-
-To utilize App Open Ads in your Android app, call the following method before FreeStarAds.init in MainActivity.java:
-
-<pre>
-FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
-FreeStarAds.init(...);
 </pre>
 
 
@@ -357,6 +348,19 @@ function someNativeLoadedHandler({ nativeEvent}) {
 </pre>
 For more information on how to optionally customize the look and feel of the **SmallNativeAd** or **MediumNativeAd** please see our <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Android Native Ad Unit</href> document.
 
+
+<h3>App Open Ads</h3>
+
+App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
+
+To utilize App Open Ads in your Android app, call the following method before FreeStarAds.init in <b>MainActivity.java</b>:
+
+<pre>
+FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
+FreeStarAds.init(...);
+</pre>
+
+<h2>Sample App</h2>
 
 Please have a look at our sample code to see how it all works: <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React_Native_Android_Sample/AwesomeProject/App.js">App.js</a>
 
