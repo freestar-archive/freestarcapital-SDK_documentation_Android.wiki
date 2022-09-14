@@ -1,7 +1,8 @@
 ## Instructions for setting up React Native app for Android
 
 <h2>Getting Started</h2>
-Start displaying Freestar Ads in your existing React Native app running on Android today by following the simple steps below.
+
+Start displaying Freestar Ads in your existing React Native app running on Android by following the simple steps below.
 
 <h2>Requirements</h2>
 
