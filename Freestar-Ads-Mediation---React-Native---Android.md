@@ -137,7 +137,7 @@ import MediumNativeAd from '@freestar/freestar-plugin-react-native/MediumNativeA
 </pre>
 
 
-<h3>Fullscreen Interstitial Ads</h3>
+## Fullscreen Interstitial Ads
 
 We start by subscribing to the Interstitial callbacks:
 
@@ -178,7 +178,7 @@ Note: Please do not "prefetch" the next interstial ad on app startup or after di
 FreestarReactBridge.loadInterstitialAd(null);
 </pre>
 
-<h3>Fullscreen Rewarded Ads</h3>
+## Fullscreen Rewarded Ads
 
 We start by subscribing to the Rewarded callbacks:
 
@@ -253,7 +253,7 @@ function someBannerLoadedHandler({ nativeEvent}) {
 }
 </pre>
 
-<h3>Medium Rectangle Banner Ad 300x250 - MREC</h3>
+## Medium Rectangle Banner Ad 300x250 - MREC
 
 <pre>
       &lt;BannerAd
@@ -296,7 +296,7 @@ function someBannerLoadedHandler({ nativeEvent}) {
       /&gt;
 </pre>
 
-<h3>Small Native Ad 360x100</h3>
+## Small Native Ad 360x100
 
 <pre>
       //Note: The ad width should actually be the full screen width.  360 (below) is for demonstration purposes.
@@ -325,7 +325,7 @@ function someNativeLoadedHandler({ nativeEvent}) {
 </pre>
 
 
-<h3>Medium Native Ad 360x350</h3>
+## Medium Native Ad 360x350
 
 <pre>
       //Note: The ad width should actually be the full screen width.  360 (below) is for demonstration purposes.
@@ -349,7 +349,7 @@ function someNativeLoadedHandler({ nativeEvent}) {
 For more information on how to optionally customize the look and feel of the **SmallNativeAd** or **MediumNativeAd** please see our <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Android Native Ad Unit</href> document.
 
 
-<h3>App Open Ads</h3>
+## App Open Ads
 
 App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
 
@@ -359,6 +359,58 @@ To utilize App Open Ads in your Android app, call the following method before Fr
 FreeStarAds.requestAppOpenAds("app-open-ad-placement", true, null);   //Obtain a proper placement from our Solutions Team
 FreeStarAds.init(...);
 </pre>
+
+
+
+## Thumbnail Ad Unit
+
+Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay your application content.  They are _not_ part of your layout design, but you can choose their initial screen location when they first appear.  Users can drag them around and can close them via an 'X' button, similar to YouTube 'mini-player' mode.
+
+### Load Thumbnail Ad:
+
+<pre>
+    FreestarReactBridge.loadInterstitialAd(null);  //Optional placement or null for default placement
+</pre>
+
+### Display Thumbnail Ad:
+
+Subscribe the Thumbnail Ad callbacks:
+
+<pre>
+FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName, placement, eventMap) => {
+
+    if(eventName === "onThumbnailAdLoaded") {
+
+      console.log("Thumbnail Ad: " + eventMap.winningBidder);
+
+      if (placement == 'not defined')
+         placement = null;
+
+         /*
+            'bottomLeft' or 'bottomRight' or 'topLeft' or 'topRight' are possible initial screen
+             location values of the Thumbnail Ad or you can simply pass null.
+             The last 2 parameters are the X and Y margin.
+         */
+         FreestarReactBridge.showThumbnailAd(placement, 'bottomLeft', 0, 0);
+
+    } else if (eventName === "onThumbnailAdClicked") {
+
+      Alert.alert('Thumbnail Ad clicked');
+
+    } else if (eventName === "onThumbnailAdShown") {
+
+    } else if (eventName === "onThumbnailAdFailed") {
+
+        Alert.alert('Thumbnail Ad not available');
+
+    } else if (eventName === "onThumbnailAdDismissed") {
+
+    } else {
+       console.log("unknown event");
+    }
+});</pre>
+
+
 
 <h1>Sample App</h1>
 
