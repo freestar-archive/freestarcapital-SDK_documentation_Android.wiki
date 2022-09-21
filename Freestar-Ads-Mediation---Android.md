@@ -484,6 +484,14 @@ Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay
 ### Load Thumbnail Ad:
 
 <pre>
+        import com.freestar.android.ads.AdRequest;
+        import com.freestar.android.ads.ThumbnailAd;
+        import com.freestar.android.ads.ThumbnailAdGravity;
+        import com.freestar.android.ads.ThumbnailAdListener;
+
+        ...
+
+        AdRequest adRequest = new AdRequest(context);
         ThumbnailAd thumbnailAd = new ThumbnailAd(context);
         thumbnailAd.setListener(...);
         thumbnailAd.loadAd(adRequest);        
@@ -496,8 +504,8 @@ In your listener implementation:
 <pre>
     @Override
     public void onThumbnailAdLoaded(String placement) {       
-        thumbnailAd.setGravity(ThumbnailAdGravity.topLeft);  //optional
-        thumbnailAd.setMargins(10,10); //in DP               //optional
+        thumbnailAd.setGravity(ThumbnailAdGravity.topLeft);  //optional initial location; default is bottomLeft
+        thumbnailAd.setMargins(10,10); //in DP               //optional margins in DP; default is 0 and 0
         thumbnailAd.show();
     }
 </pre>
