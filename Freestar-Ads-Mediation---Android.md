@@ -443,7 +443,7 @@ When the user has closed the rewarded ad, the following callback will occur:
 </blockquote>
 
 
-
+<!--
 <h2>Preroll Ad</h2>
 
 Freestar supports preroll video ads.
@@ -473,6 +473,7 @@ When the preroll ad is ready, the <strong>onPrerollAdLoaded</strong> callback wi
 As mentioned in the <a href="#dependencies">dependencies</a> section above, please take of note of the preroll-specific dependencies.
 
 Please see the <code>MainActivity.java</code> of our sample app at the bottom of this page to see how preroll ads work.
+-->
 
 
 <h2>Native Ad Unit</h2>
