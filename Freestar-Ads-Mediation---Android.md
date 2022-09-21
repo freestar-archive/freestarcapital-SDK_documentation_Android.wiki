@@ -496,8 +496,8 @@ In your listener implementation:
 <pre>
     @Override
     public void onThumbnailAdLoaded(String placement) {       
-        thumbnailAd.setGravity(ThumbnailAdGravity.topLeft);
-        thumbnailAd.setMargins(10,10); //in DP
+        thumbnailAd.setGravity(ThumbnailAdGravity.topLeft);  //optional
+        thumbnailAd.setMargins(10,10); //in DP               //optional
         thumbnailAd.show();
     }
 </pre>
