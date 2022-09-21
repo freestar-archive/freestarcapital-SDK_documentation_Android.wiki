@@ -389,7 +389,7 @@ FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName, placement, event
          /*
             'bottomLeft' or 'bottomRight' or 'topLeft' or 'topRight' are possible initial screen
              location values of the Thumbnail Ad or you can simply pass null.
-             The last 2 parameters are the X and Y margin.
+             The last 2 parameters are the X and Y margin in DP.  In this sample, we just use 0 and 0.
          */
          FreestarReactBridge.showThumbnailAd(placement, 'bottomLeft', 0, 0);
 
