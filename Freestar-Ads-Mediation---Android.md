@@ -477,6 +477,30 @@ Please see the <code>MainActivity.java</code> of our sample app at the bottom of
 Freestar supports <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Native Ad format</a> where you may customize the look and feel of the ad itself.  
 
 
+<h2>Thumbnail Ad Unit</h2>
+
+Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay your application content.  They are _not_ part of your layout design, but you can choose their initial screen location when they first appear.  Users can drag them around and can close them via an 'X' button, similar to YouTube 'mini-player' mode.
+
+### Load Thumbnail Ad:
+
+<pre>
+        ThumbnailAd thumbnailAd = new ThumbnailAd(context);
+        thumbnailAd.setListener(...);
+        thumbnailAd.loadAd(adRequest);        
+</pre>
+
+### Display Thumbnail Ad:
+
+In your listener implementation:
+
+<pre>
+    @Override
+    public void onThumbnailAdLoaded(String placement) {       
+        thumbnailAd.setGravity(ThumbnailAdGravity.topLeft);
+        thumbnailAd.setMargins(10,10); //in DP
+        thumbnailAd.show();
+    }
+</pre>
 
 <h2>Sample Project</h2>
 <b>
