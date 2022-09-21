@@ -180,6 +180,9 @@ dependencies {
     implementation 'com.google.ads.mediation:tapjoy:12.10.0.0'
     implementation 'com.google.ads.mediation:facebook:6.11.0.1'
 
+    //uncomment if your app is a React Native app
+    //implementation 'com.freestar.android.ads:react-native-android:1.1.3'
+
     //end, FreeStar
     
 ```
