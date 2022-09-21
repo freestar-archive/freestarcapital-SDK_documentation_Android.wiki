@@ -349,7 +349,7 @@ function someNativeLoadedHandler({ nativeEvent}) {
 For more information on how to optionally customize the look and feel of the **SmallNativeAd** or **MediumNativeAd** please see our <a href="https://github.com/freestarcapital/SDK_documentation_Android/wiki/Android-Native-Ad-Unit">Android Native Ad Unit</href> document.
 
 
-## App Open Ads
+## App Open Ad
 
 App Open Ad is a fullscreen ad that shows when the app starts (including 'cold starts') and when the app is resumed from the background.
 
@@ -362,7 +362,7 @@ FreeStarAds.init(...);
 
 
 
-## Thumbnail Ad Unit
+## Thumbnail Ad
 
 Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay your application content.  They are _not_ part of your layout design, but you can choose their initial screen location when they first appear.  Users can drag them around and can close them via an 'X' button, similar to YouTube 'mini-player' mode.
 
