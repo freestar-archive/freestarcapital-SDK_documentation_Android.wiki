@@ -1,5 +1,10 @@
+## 9/21/2022
+  - Added initialization optimizations to the core mediation SDK (init config).
+  - Updated all adapters to take advantage of the (above) core changes.
+  - Updated the React Native plugin to support Thumbnail Ads.
+
 ## 8/24/2022
-  - Added ThumbnailAd product
+  - Added Thumbnail Ad product
     - freestar:4.6.7
     - freestar-ogury-adapter:5.3.0.1
 
