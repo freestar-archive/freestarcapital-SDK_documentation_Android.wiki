@@ -374,7 +374,7 @@ Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay
 
 ### Display Thumbnail Ad:
 
-Subscribe the Thumbnail Ad callbacks:
+Subscribe to the Thumbnail Ad callbacks:
 
 <pre>
 FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName, placement, eventMap) => {
@@ -388,7 +388,7 @@ FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName, placement, event
 
          /*
             'bottomLeft' or 'bottomRight' or 'topLeft' or 'topRight' are possible initial screen
-             location values of the Thumbnail Ad or you can simply pass null.
+             location values of the Thumbnail Ad or you can simply pass null (default bottomLeft).
              The last 2 parameters are the X and Y margin in DP.  In this sample, we just use 0 and 0.
          */
          FreestarReactBridge.showThumbnailAd(placement, 'bottomLeft', 0, 0);
