@@ -369,7 +369,7 @@ Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay
 ### Load Thumbnail Ad:
 
 <pre>
-    FreestarReactBridge.loadInterstitialAd(null);  //Optional placement or null for default placement
+    FreestarReactBridge.loadThumbnailAd(null);  //Optional placement or null for default placement
 </pre>
 
 ### Display Thumbnail Ad:
