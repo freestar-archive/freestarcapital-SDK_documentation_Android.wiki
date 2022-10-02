@@ -18,7 +18,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>AppLovin</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AppLovinMAX</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -133,7 +133,7 @@ dependencies {
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.2'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
-    implementation 'com.google.android.gms:play-services-ads:20.6.0'
+    implementation 'com.google.android.gms:play-services-ads:21.2.0'
     implementation 'com.google.android.ads.consent:consent-library:1.0.8'
     implementation 'com.facebook.android:audience-network-sdk:6.11.0'
     implementation 'com.tapjoy:tapjoy-android-sdk:12.10.0@aar'
