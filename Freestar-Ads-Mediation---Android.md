@@ -14,9 +14,9 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Admob</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
-  <tr>  <td>Amazon TAM</td> <td>9.2.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
-  <tr>  <td>AppLovin</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
-  <tr>  <td>AppLovinMAX</td> <td>11.3.3</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
+  <tr>  <td>Amazon TAM</td> <td>9.5.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
+  <tr>  <td>AppLovin</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
+  <tr>  <td>AppLovinMAX</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
@@ -135,16 +135,16 @@ dependencies {
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
     implementation 'com.google.android.gms:play-services-ads:21.2.0'
     implementation 'com.google.android.ads.consent:consent-library:1.0.8'
-    implementation 'com.facebook.android:audience-network-sdk:6.11.0'
+    implementation 'com.facebook.android:audience-network-sdk:6.12.0'
     implementation 'com.tapjoy:tapjoy-android-sdk:12.10.0@aar'
 
     implementation 'com.vungle:publisher-sdk-android:6.10.5'
 
     //amazon tam
-    implementation 'com.amazon.android:aps-sdk:9.2.1@aar'
+    implementation 'com.amazon.android:aps-sdk:9.5.3@aar'
 
     //applovin & applovinMAX
-    implementation 'com.applovin:applovin-sdk:11.3.3'
+    implementation 'com.applovin:applovin-sdk:11.5.2'
 
     //nimbus
     implementation "com.adsbynimbus.android:nimbus:2.0.0"
