@@ -58,6 +58,14 @@ to the `application` tag:
             android:value="XqjhRR" /&gt;
 </pre>
 
+Also, add `android:exported="true"` to the `MainActivity` tag as follows:
+
+<pre>
+        &lt;activity
+            android:name="MainActivity"
+            android:exported="true"           
+</pre>
+
 **Important Note: The above are test values that will need to be changed before releasing to production.**
 
 
