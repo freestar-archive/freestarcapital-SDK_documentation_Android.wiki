@@ -40,8 +40,18 @@ Add the following to **config.xml** in your project root folder:
 
 <h2>AndroidManifest.xml</h2>
 
-Add the following to **[Cordova project root]/platforms/android/app/src/main/AndroidManifest.xml**
-to the `application` tag:
+Edit **[Cordova project root]/platforms/android/app/src/main/AndroidManifest.xml**
+
+Add `android:usesCleartextTraffic="true"` to the `application` tag property as follows:
+
+<pre>
+    &lt;application
+        ...
+        android:usesCleartextTraffic="true"&gt;
+
+</pre>
+
+Add the following tags under the `application` tag:
 
 <pre>
         &lt;meta-data
@@ -58,7 +68,7 @@ to the `application` tag:
             android:value="XqjhRR" /&gt;
 </pre>
 
-Also, add `android:exported="true"` to the `MainActivity` tag as follows:
+Finally, add `android:exported="true"` to the `MainActivity` tag as follows:
 
 <pre>
         &lt;activity
