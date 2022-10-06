@@ -73,7 +73,10 @@ Finally, add `android:exported="true"` to the `MainActivity` tag as follows:
 <pre>
         &lt;activity
             android:name="MainActivity"
-            android:exported="true"           
+            android:exported="true"
+            ...
+        &gt;
+                       
 </pre>
 
 **Important Note: The above are test values that will need to be changed before releasing to production.**
