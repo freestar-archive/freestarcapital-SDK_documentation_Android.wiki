@@ -70,7 +70,9 @@ Add the following tags under the `application` tag:
             android:value="XqjhRR" /&gt;
 </pre>
 
-Finally, add `android:exported="true"` to the `MainActivity` tag property as follows:
+**Important Note: The above are test values that will need to be changed before releasing to production.**
+
+Finally, add (if not already exists) `android:exported="true"` to the `MainActivity` tag property as follows:
 
 <pre>
         &lt;activity
@@ -81,7 +83,6 @@ Finally, add `android:exported="true"` to the `MainActivity` tag property as fol
                        
 </pre>
 
-**Important Note: The above are test values that will need to be changed before releasing to production.**
 
 
 <h2>Banner Ads</h2>
