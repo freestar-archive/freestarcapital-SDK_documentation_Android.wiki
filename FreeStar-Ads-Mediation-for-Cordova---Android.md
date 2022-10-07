@@ -5,11 +5,24 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working Cordova app running on an Android device.  
+• You must have a working Cordova app running on an Android device.  
 
-• Make sure you have the latest version of Android Studio.
+• Latest version of Android Studio.  And using SDK Manager:
+
+Android SDK's Installed:
+`Android 33`
+`Android 32 `
+`Android 31 (12)`
+`Android 30 (11) `
+
+Android Build Tools Installed:
+`33`
+`32`
+`31`
+`30`
 
 • Works with Cordova-Android 10.x
+
 
 <h2>Install our npm package</h2>
 
