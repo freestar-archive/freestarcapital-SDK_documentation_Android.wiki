@@ -9,7 +9,7 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 • Make sure you have the latest version of Android Studio.
 
-* Works with Cordova-Android 10.x
+• Works with Cordova-Android 10.x
 
 <h2>Install our npm package</h2>
 
