@@ -9,6 +9,8 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 • Make sure you have the latest version of Android Studio.
 
+* Works with Cordova-Android 10.x
+
 <h2>Install our npm package</h2>
 
 In your Cordova project root folder:
@@ -17,7 +19,7 @@ In your Cordova project root folder:
 cordova plugin add @freestar/cordova-plugin-freestar
 </pre>
 
-Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.2** by looking within your **package.json** file.
+Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.4** by looking within your **package.json** file.
 
 If for any reason the old cordova-plugin-freestar does not get added/updated, try removing the existing plugin before adding:
 <pre>
