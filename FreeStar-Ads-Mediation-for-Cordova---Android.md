@@ -42,7 +42,7 @@ Add the new `cordova-plugin-freestar`:
 cordova plugin add @freestar/cordova-plugin-freestar@1.3.5
 ```
 
-Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.5** by looking within your **package.json** file.
+Once installed, please make sure `cordova-plugin-freestar` is at least **version 1.3.5** by looking within your **package.json** file.
 
 <h2>config.xml</h2>
 
