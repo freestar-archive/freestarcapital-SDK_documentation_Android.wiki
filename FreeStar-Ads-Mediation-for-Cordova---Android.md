@@ -68,7 +68,7 @@ Add the following tags under the `application` tag:
             android:value="XqjhRR" /&gt;
 </pre>
 
-Finally, add `android:exported="true"` to the `MainActivity` tag as follows:
+Finally, add `android:exported="true"` to the `MainActivity` tag property as follows:
 
 <pre>
         &lt;activity
