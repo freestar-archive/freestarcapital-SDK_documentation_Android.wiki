@@ -15,16 +15,19 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 In your Cordova project root folder:
 
-First, remove the old cordova-plugin-freestar:
-<pre>
+First, remove the old `cordova-plugin-freestar`:
+
+```
 cordova plugin remove cordova-plugin-freestar
-</pre>
+```
 
-You may also need to delete your existing `package-lock.json` since that has a reference to the old plugin.
+**Note:** You may also need to delete your existing `package-lock.json` since that has a reference to the old plugin version.
 
-<pre>
+Add the new `cordova-plugin-freestar`:
+
+```
 cordova plugin add @freestar/cordova-plugin-freestar@1.3.5
-</pre>
+```
 
 Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.5** by looking within your **package.json** file.
 
@@ -32,9 +35,9 @@ Once installed or updated, please make sure cordova-plugin-freestar is at least 
 
 Add the following to **config.xml** in your project root folder:
 
-<pre>
+```
 &lt;preference name="AndroidXEnabled" value="true" /&gt;
-</pre>
+```
 
 
 <h2>AndroidManifest.xml</h2>
@@ -52,7 +55,7 @@ Add `android:usesCleartextTraffic="true"` to the `application` tag property as f
 
 Add the following tags under the `application` tag:
 
-<pre>
+```
         &lt;meta-data
             android:name="com.google.android.gms.version"
             android:value="@integer/google_play_services_version" /&gt;
@@ -65,7 +68,7 @@ Add the following tags under the `application` tag:
         &lt;meta-data
             android:name="com.freestar.android.ads.API_KEY"
             android:value="XqjhRR" /&gt;
-</pre>
+```
 
 **Important Note: The above are test values that will need to be changed before releasing to production.**
 
