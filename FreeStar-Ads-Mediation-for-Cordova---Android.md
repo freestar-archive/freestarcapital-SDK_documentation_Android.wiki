@@ -15,21 +15,18 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 In your Cordova project root folder:
 
-<pre>
-cordova plugin add @freestar/cordova-plugin-freestar
-</pre>
-
-Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.5** by looking within your **package.json** file.
-
-If for any reason the old cordova-plugin-freestar does not get added/updated, try removing the existing plugin before adding:
+First, remove the old cordova-plugin-freestar:
 <pre>
 cordova plugin remove cordova-plugin-freestar
 </pre>
 
-You can also try to update:
+You may also need to delete your existing `package-lock.json` since that has a reference to the old plugin.
+
 <pre>
-cordova plugin update @freestar/cordova-plugin-freestar
+cordova plugin add @freestar/cordova-plugin-freestar@1.3.5
 </pre>
+
+Once installed or updated, please make sure cordova-plugin-freestar is at least **version 1.3.5** by looking within your **package.json** file.
 
 <h2>config.xml</h2>
 
