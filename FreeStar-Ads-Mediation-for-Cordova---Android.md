@@ -21,7 +21,7 @@ First, remove the old `cordova-plugin-freestar`:
 cordova plugin remove cordova-plugin-freestar
 ```
 
-**Note:** You may also need to delete your existing `package-lock.json` since that has a reference to the old plugin version.
+**Note:** You may also need to delete your existing `package-lock.json`.
 
 Add the new `cordova-plugin-freestar`:
 
