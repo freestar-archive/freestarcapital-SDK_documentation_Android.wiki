@@ -247,7 +247,7 @@ window.plugins.freestarPlugin.setTestModeEnabled( true|false, 'optional hash' );
 </pre>
 
 
-# Sample Cordova App
+# Sample Freestar Cordova App
 
-Check out our <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Cordova-Sample/hello">Cordova sample</a>.
+Check out our <a href="https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Cordova-Sample/hello">Cordova Sample</a>.
 
