@@ -49,7 +49,10 @@ Once installed, please make sure `cordova-plugin-freestar` is at least **version
 Add the following to **config.xml** in your project root folder:
 
 ```
+
 <preference name="AndroidXEnabled" value="true" />
+
+
 ```
 
 
