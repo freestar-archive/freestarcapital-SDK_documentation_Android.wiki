@@ -72,18 +72,20 @@ Add `android:usesCleartextTraffic="true"` to the `application` tag property as f
 Add the following tags under the `application` tag:
 
 ```
-        &lt;meta-data
+
+        <meta-data
             android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version" /&gt;
-        &lt;meta-data
+            android:value="@integer/google_play_services_version" />
+        <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" /&gt;
-        &lt;meta-data
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+        <meta-data
             android:name="applovin.sdk.key"
-            android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP" /&gt;
-        &lt;meta-data
+            android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP" />
+        <meta-data
             android:name="com.freestar.android.ads.API_KEY"
-            android:value="XqjhRR" /&gt;
+            android:value="XqjhRR" />
+
 ```
 
 **Important Note: The above are test values that will need to be changed before releasing to production.**
