@@ -21,8 +21,9 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
    `31`
    `30`
 
-• Works with Cordova-Android 10.x
+• Works with Cordova-Android 10.x and higher
 
+• Note: No longer supports Cordova-Android 9.x
 
 <h2>Install our npm package</h2>
 
