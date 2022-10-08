@@ -9,17 +9,17 @@ Maximize your revenue and start displaying Freestar Mediation Ads in your existi
 
 • Latest version of Android Studio.  And using SDK Manager:
 
-Android SDK's Installed:
-`Android 33`
-`Android 32 `
-`Android 31 (12)`
-`Android 30 (11) `
+  Android SDK's Installed:
+    `Android 33`
+    `Android 32 `
+    `Android 31 (12)`
+    `Android 30 (11) `
 
-Android Build Tools Installed:
-`33`
-`32`
-`31`
-`30`
+  Android Build Tools Installed:
+   `33`
+   `32`
+   `31`
+   `30`
 
 • Works with Cordova-Android 10.x
 
@@ -49,7 +49,7 @@ Once installed, please make sure `cordova-plugin-freestar` is at least **version
 Add the following to **config.xml** in your project root folder:
 
 ```
-&lt;preference name="AndroidXEnabled" value="true" /&gt;
+<preference name="AndroidXEnabled" value="true" />
 ```
 
 
