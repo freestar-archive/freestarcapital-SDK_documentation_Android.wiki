@@ -218,6 +218,22 @@ Please remember to include `android:networkSecurityConfig="@xml/network_security
 
 </pre>
 
+
+
+* Add `android:exported="true"` to your `MainActivity` activity tag (Your main launcher activity):
+
+<pre>
+
+        &lt;activity
+            android:exported="true"
+            android:name=".MainActivity"
+            ...
+        &lt;/activity&gt;
+
+</pre>
+
+
+
 See the <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml">AndroidManifest.xml</a>:
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml
