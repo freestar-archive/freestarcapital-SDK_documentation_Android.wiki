@@ -222,6 +222,13 @@ See the <a href="https://github.com/freestarcapital/SDK_documentation_Android/bl
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml
 
+
+<h2>Network Security Config</h2>
+
+Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/xml/network_security_config.xml) to the <b>[ProjectRoot]/app/src/main/res/xml</b> folder (If folder does not exist, please create it).
+
+
+
 <h2>Initialize Freestar Ads</h2>
 
 Freestar Ads must be initialized before you start requesting ads.
