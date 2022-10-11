@@ -196,7 +196,7 @@ Note: The values will be different for your final production build.
 
 Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of your **AndroidManifest.xml**
 
-Do not forget to include `android:networkSecurityConfig="@xml/network_security_config"` in the `application` property tag.
+Please remember to include `android:networkSecurityConfig="@xml/network_security_config"` in the `application` property tag.
 
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
