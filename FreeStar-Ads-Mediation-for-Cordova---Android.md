@@ -91,7 +91,7 @@ Add the following tags under the `application` tag:
 
 **Important Note: The above are test values that will need to be changed before releasing to production.**
 
-Finally, add (if not already exists) `android:exported="true"` to the `MainActivity` tag property as follows:
+Add (if not already exists) `android:exported="true"` to the `MainActivity` tag property as follows:
 
 <pre>
         &lt;activity
@@ -101,6 +101,11 @@ Finally, add (if not already exists) `android:exported="true"` to the `MainActiv
         &gt;
                        
 </pre>
+
+<h2>Network Security Config</h2>
+
+Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/network_security_config.xml) to the <b>[Cordova project root]/platforms/android/app/src/main/res/xml</b> folder.  If that folder does not exist, please create.
+
 
 
 
