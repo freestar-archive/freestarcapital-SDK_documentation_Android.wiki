@@ -104,7 +104,7 @@ Add (if not already exists) `android:exported="true"` to the `MainActivity` tag 
 
 <h2>Network Security Config</h2>
 
-Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/network_security_config.xml) to the <b>[Cordova project root]/platforms/android/app/src/main/res/xml</b> folder.  If that folder does not exist, please create.
+Add [network_security_config.xml](https://github.com/freestarcapital/SDK_documentation_Android/blob/master/React-Native-Android-Sample/AwesomeProject/android/app/src/main/res/xml/network_security_config.xml) to the <b>[Cordova project root]/platforms/android/app/src/main/res/xml</b> folder.  If that folder does not exist, please create.
 
 
 
