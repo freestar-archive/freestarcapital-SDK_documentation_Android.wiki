@@ -196,7 +196,8 @@ Note: The values will be different for your final production build.
 
 Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of your **AndroidManifest.xml**
 
-Please remember to include `android:networkSecurityConfig="@xml/network_security_config"` in the `application` property tag.
+*  Include `android:networkSecurityConfig="@xml/network_security_config"` in the `application` property tag.
+*  Add `android:exported="true"` to your `MainActivity` activity tag (Your main launcher activity):
 
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;
@@ -206,7 +207,13 @@ Please remember to include `android:networkSecurityConfig="@xml/network_security
 
    &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID" /&gt;
 
-   &lt;application android:networkSecurityConfig="@xml/network_security_config"
+   &lt;application android:networkSecurityConfig="@xml/network_security_config" /&lt;
+
+        &lt;activity
+            android:exported="true"
+            android:name=".MainActivity"
+            ...
+        &lt;/activity&gt;
         
        &lt;meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/&gt;
 
@@ -217,22 +224,6 @@ Please remember to include `android:networkSecurityConfig="@xml/network_security
    &lt;/application&gt;
 
 </pre>
-
-
-
-* Add `android:exported="true"` to your `MainActivity` activity tag (Your main launcher activity):
-
-<pre>
-
-        &lt;activity
-            android:exported="true"
-            android:name=".MainActivity"
-            ...
-        &lt;/activity&gt;
-
-</pre>
-
-
 
 See the <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/AndroidManifest.xml">AndroidManifest.xml</a>:
 
