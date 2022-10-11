@@ -13,7 +13,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Admob</td> <td>20.6.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Amazon TAM</td> <td>9.5.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AppLovin</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AppLovinMAX</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
