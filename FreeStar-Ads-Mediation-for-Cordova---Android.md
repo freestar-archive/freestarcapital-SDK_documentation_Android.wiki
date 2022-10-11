@@ -61,11 +61,12 @@ Add the following to **config.xml** in your project root folder:
 
 Edit **[Cordova project root]/platforms/android/app/src/main/AndroidManifest.xml**
 
-Add `android:usesCleartextTraffic="true"` to the `application` tag property as follows:
+Add the following properties the `application` tag property as such:
 
 <pre>
     &lt;application
         ...
+        android:networkSecurityConfig="@xml/network_security_config"
         android:usesCleartextTraffic="true"&gt;
 
 </pre>
