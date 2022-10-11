@@ -207,7 +207,7 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
 
    &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID" /&gt;
 
-   &lt;application android:networkSecurityConfig="@xml/network_security_config" /&lgt;
+   &lt;application android:networkSecurityConfig="@xml/network_security_config" /&gt;
 
         &lt;activity
             android:exported="true"
