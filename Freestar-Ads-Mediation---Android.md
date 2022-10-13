@@ -183,7 +183,9 @@ dependencies {
     //uncomment if your app is a React Native app
     //implementation 'com.freestar.android.ads:react-native-android:1.1.3'
 
-    //Note: if you want to use Preroll video ads, un-comment the following lines:
+    //Note: If you want to use Preroll video ads, un-comment the following lines:
+    //Important: Preroll is not compatible with Nimbus, so remove all 3 Nimbus
+    //dependencies (above) before using Preroll video ads.
     //start preroll
     //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.23.0'
     //implementation 'com.google.android.exoplayer:exoplayer-core:2.13.3'
