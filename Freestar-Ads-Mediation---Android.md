@@ -183,6 +183,14 @@ dependencies {
     //uncomment if your app is a React Native app
     //implementation 'com.freestar.android.ads:react-native-android:1.1.3'
 
+    //Note: if you want to use Preroll video ads, un-comment the following lines:
+    //start preroll
+    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.23.0'
+    //implementation 'com.google.android.exoplayer:exoplayer-core:2.13.3'
+    //implementation 'com.google.android.exoplayer:exoplayer-ui:2.13.3'
+    //implementation 'com.google.android.exoplayer:extension-ima:2.13.3'
+    //end preroll
+
     //end, FreeStar
     
 ```
