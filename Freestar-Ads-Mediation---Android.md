@@ -185,7 +185,8 @@ dependencies {
 
     //Note: If you want to use Preroll video ads, un-comment the following lines:
     //Important: Preroll is not compatible with Nimbus, so remove all 3 Nimbus
-    //dependencies (above) before using Preroll video ads.
+    //dependencies (above) before using Preroll video ads (freestar-nimbus-adapter, 
+    //and nimbus section).
     //start preroll
     //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.23.0'
     //implementation 'com.google.android.exoplayer:exoplayer-core:2.13.3'
