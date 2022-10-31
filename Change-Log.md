@@ -1,3 +1,10 @@
+## 10/27/2022
+  - Updated React Native: UI bug fixes and performance improvements
+    - There are new requirements such as adding network_security_config.xml
+    - Please see:
+          https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---React-Native---Android
+    
+
 ## 9/21/2022
   - Added initialization optimizations to the core mediation SDK (init config).
   - Updated all adapters to take advantage of the (above) core changes.
