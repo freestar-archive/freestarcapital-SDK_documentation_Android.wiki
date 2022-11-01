@@ -1,3 +1,7 @@
+## 11/1/2022
+  - Updated core SDK with minor performance improvements and bug fixes
+    - implementation 'com.freestar.android.ads:freestar:5.0.1'
+
 ## 10/27/2022
   - Updated React Native: UI bug fixes and performance improvements
     - There are new requirements such as adding network_security_config.xml
