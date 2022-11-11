@@ -1,3 +1,7 @@
+## 11/11/2022
+  - Updated core SDK with minor performance improvements around memory management
+    - implementation 'com.freestar.android.ads:freestar:5.0.2'
+
 ## 11/1/2022
   - Updated core SDK with minor performance improvements and bug fixes
     - implementation 'com.freestar.android.ads:freestar:5.0.1'
