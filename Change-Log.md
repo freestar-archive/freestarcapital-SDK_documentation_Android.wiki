@@ -1,3 +1,7 @@
+## 11/27/2022
+  - Fix rare crash in core SDK that is not replicable.
+    - implementation 'com.freestar.android.ads:freestar:5.0.3'
+
 ## 11/11/2022
   - Updated core SDK with minor performance improvements around memory management
     - implementation 'com.freestar.android.ads:freestar:5.0.2'
