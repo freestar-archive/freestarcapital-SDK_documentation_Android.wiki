@@ -21,7 +21,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google Ads Manager</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Nimbus</td> <td>2.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Nimbus</td> <td>2.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Ogury</td> <td>5.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.2</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
@@ -124,7 +124,7 @@ dependencies {
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.1.0.1'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.4.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.10.0.0'
-    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.0.0.0'
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.0.0'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.1'
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.1'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.3'
@@ -146,8 +146,8 @@ dependencies {
     implementation 'com.applovin:applovin-sdk:11.5.2'
 
     //nimbus
-    implementation "com.adsbynimbus.android:nimbus:2.0.0"
-    implementation "com.adsbynimbus.android:extension-facebook:2.0.0"
+    implementation "com.adsbynimbus.android:nimbus:2.1.0"
+    implementation "com.adsbynimbus.android:extension-facebook:2.1.0"
 
     //pangle; also requires play-services-ads-identifier but already in criteo
     implementation 'com.pangle.global:ads-sdk:3.7.1.4'
@@ -187,10 +187,10 @@ dependencies {
     //dependencies (above) before using Preroll video ads (freestar-nimbus-adapter, 
     //and nimbus section).
     //start preroll
-    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.23.0'
-    //implementation 'com.google.android.exoplayer:exoplayer-core:2.13.3'
-    //implementation 'com.google.android.exoplayer:exoplayer-ui:2.13.3'
-    //implementation 'com.google.android.exoplayer:extension-ima:2.13.3'
+    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.24.0'
+    //implementation 'com.google.android.exoplayer:exoplayer-core:2.15.1'
+    //implementation 'com.google.android.exoplayer:exoplayer-ui:2.15.1'
+    //implementation 'com.google.android.exoplayer:extension-ima:2.15.1'
     //end preroll
 
     //end, FreeStar
