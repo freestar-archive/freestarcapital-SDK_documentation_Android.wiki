@@ -1,3 +1,7 @@
+## 12/05/2022
+  - Fix race condition initialization crash in Nimbus adapter
+    - implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.0.0'
+
 ## 11/27/2022
   - Fix rare crash in core SDK that is not replicable.
     - implementation 'com.freestar.android.ads:freestar:5.0.3'
