@@ -40,7 +40,7 @@ cordova plugin remove cordova-plugin-freestar
 Add the new `cordova-plugin-freestar`:
 
 ```
-cordova plugin add @freestar/cordova-plugin-freestar@1.3.6
+cordova plugin add @freestar/cordova-plugin-freestar@1.3.7
 ```
 
 Once installed, please make sure `cordova-plugin-freestar` is at least **version 1.3.6** by looking within your **package.json** file.
