@@ -1,3 +1,12 @@
+## 12/13/2022
+  - Fyber - added as mediation partner
+    - implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
+  - HyprMx - fixed rare crash when app in background
+    - implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.3.0'
+  - Google Ads Manager and AdMob - updated to latest
+    - implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.3.0.0'
+    - implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.3.0.0'
+  
 ## 12/05/2022
   - Fix race condition initialization crash in Nimbus adapter
     - implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.0.0'
