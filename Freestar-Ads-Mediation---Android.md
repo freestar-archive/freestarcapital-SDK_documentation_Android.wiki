@@ -13,19 +13,20 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Admob</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>21.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Amazon TAM</td> <td>9.5.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AppLovin</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AppLovinMAX</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>21.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>21.3.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
-  <tr>  <td>HyprMX</td> <td>6.0.1</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Nimbus</td> <td>2.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Ogury</td> <td>5.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
+  <tr>  <td>HyprMX</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Nimbus</td> <td>2.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Ogury</td> <td>5.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.2</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.10.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.11.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Yahoo/Verizon</td> <td>1.14.0</td>  <td>Fullscreen Interstitial, 300x250, 320x50</td> </tr>
@@ -64,7 +65,7 @@ Use build tools version 4.0.1 or greater:
 buildscript {
 
     dependencies {
-        classpath("com.android.tools.build:gradle:4.0.1")  //Make sure to use 4.0.1  or greater
+        classpath("com.android.tools.build:gradle:4.0.1")  //Make sure to use 4.0.1 or greater
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
     }
@@ -78,12 +79,12 @@ Merge the following into your <a href="https://github.com/freestarcapital/SDK_do
 <pre>
 android {
 
-    compileSdkVersion 31
+    compileSdkVersion 33 (or greater)
     
     defaultConfig {
 
         minSdkVersion 21  //Important: 21 is the minimum SDK int level supported!
-        targetSdkVersion 31 
+        targetSdkVersion 33 (or greater)
    
     }
 
@@ -114,28 +115,28 @@ dependencies {
 
     //begin Freestar
     implementation 'com.freestar.android.ads:freestar:5.0.3'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:20.6.0.1'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.3.0.0'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.1'
     implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.3.3.1'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.4'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.1'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:20.6.0.1'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.3.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.4.0.1'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.1.0.1'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.4.1'
     implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.10.0.0'
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.0.0'
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.1'
-    implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.1.1'
+    implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.3.0'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.3'
     implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.3.0.2'
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.2'
+    implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
-    implementation 'com.google.android.gms:play-services-ads:21.2.0'
-    implementation 'com.google.android.ads.consent:consent-library:1.0.8'
+    implementation 'com.google.android.gms:play-services-ads:21.3.0'
     implementation 'com.facebook.android:audience-network-sdk:6.12.0'
-    implementation 'com.tapjoy:tapjoy-android-sdk:12.10.0@aar'
+    implementation 'com.tapjoy:tapjoy-android-sdk:12.11.1@aar'
 
     implementation 'com.vungle:publisher-sdk-android:6.10.5'
 
@@ -143,11 +144,11 @@ dependencies {
     implementation 'com.amazon.android:aps-sdk:9.5.3@aar'
 
     //applovin & applovinMAX
-    implementation 'com.applovin:applovin-sdk:11.5.2'
+    implementation 'com.applovin:applovin-sdk:11.5.5'
 
     //nimbus
-    implementation "com.adsbynimbus.android:nimbus:2.1.0"
-    implementation "com.adsbynimbus.android:extension-facebook:2.1.0"
+    implementation "com.adsbynimbus.android:nimbus:2.1.1"
+    implementation "com.adsbynimbus.android:extension-facebook:2.1.1"
 
     //pangle; also requires play-services-ads-identifier but already in criteo
     implementation 'com.pangle.global:ads-sdk:3.7.1.4'
@@ -156,28 +157,29 @@ dependencies {
     implementation 'com.adcolony:sdk:4.8.0'
 
     //hyprmx
-    implementation 'com.hyprmx.android:HyprMX-SDK:6.0.1'
+    implementation 'com.hyprmx.android:HyprMX-SDK:6.0.3'
 
     //yahoo
     implementation 'com.verizon.ads:android-vas-standard-edition:1.14.0'
     implementation 'androidx.browser:browser:1.4.0'
 
     //ogury
-    implementation 'co.ogury:ogury-sdk:5.3.0'
+    implementation 'co.ogury:ogury-sdk:5.4.0'
 
     //prebid
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.0.2.1'
 
     //App Open Support
-    implementation "androidx.lifecycle:lifecycle-common-java8:2.4.0"
-    implementation "androidx.lifecycle:lifecycle-runtime:2.4.0"
-    implementation "androidx.lifecycle:lifecycle-process:2.4.0"
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
 
     //GAM mediation adapters
-    implementation 'com.google.ads.mediation:applovin:11.3.3.0'
-    implementation 'com.google.ads.mediation:adcolony:4.6.5.0'
-    implementation 'com.google.ads.mediation:tapjoy:12.10.0.0'
-    implementation 'com.google.ads.mediation:facebook:6.11.0.1'
+    implementation 'com.google.ads.mediation:applovin:11.5.5.0'
+    implementation 'com.google.ads.mediation:adcolony:4.8.0.0'
+    implementation 'com.google.ads.mediation:tapjoy:12.11.1.0'
+    implementation 'com.google.ads.mediation:facebook:6.12.0.0'
 
     //uncomment if your app is a React Native app
     //implementation 'com.freestar.android.ads:react-native-android:1.1.4'
@@ -258,7 +260,7 @@ Freestar Ads must be initialized before you start requesting ads.
         import com.freestar.android.ads.FreeStarAds;
 
 
-        //You may use application or activity context
+        //You may use application or activity context (activity context is preferred due to multiple partners)
         adRequest = new AdRequest(context);
         adRequest.addCustomTargeting("some target", "my value"); //optional
         FreeStarAds.init(context, "XqjhRR", adRequest);    //Use our test key until our solutions team creates your own key!
