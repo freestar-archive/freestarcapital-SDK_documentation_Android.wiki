@@ -1,3 +1,7 @@
+## 12/27/2022
+  - Removed unreferenced sensitive code from SDK that was causing issues with Google Play Store.
+    - implementation 'com.freestar.android.ads:freestar:5.0.4'
+
 ## 12/13/2022
   - Fyber - added as mediation partner
     - implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
