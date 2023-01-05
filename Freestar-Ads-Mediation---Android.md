@@ -182,7 +182,7 @@ dependencies {
     implementation 'com.google.ads.mediation:facebook:6.12.0.0'
 
     //uncomment if your app is a React Native app
-    //implementation 'com.freestar.android.ads:react-native-android:1.1.4'
+    //implementation 'com.freestar.android.ads:react-native-android:1.1.5'
 
     //Note: If you want to use Preroll video ads, un-comment the following lines:
     //Important: Preroll is not compatible with Nimbus, so remove all 3 Nimbus
