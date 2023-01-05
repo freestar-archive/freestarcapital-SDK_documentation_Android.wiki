@@ -1,3 +1,7 @@
+## 1/5/2023
+  - Fixed issue in React Native for Android where winning bidder was not returning on fullscreen ad shown events.
+    - implementation 'com.freestar.android.ads:react-native-android:1.1.5'
+
 ## 12/27/2022
   - Removed unreferenced sensitive code from SDK that was causing issues with Google Play Store.
     - implementation 'com.freestar.android.ads:freestar:5.0.4'
