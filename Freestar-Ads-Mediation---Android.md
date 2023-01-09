@@ -169,6 +169,9 @@ dependencies {
     //prebid
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.0.2.1'
 
+    //fyber
+    implementation 'com.fyber:marketplace-sdk:8.2.0'
+
     //App Open Support
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
