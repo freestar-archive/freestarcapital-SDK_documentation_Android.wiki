@@ -238,6 +238,9 @@ Merge the following &lt;meta-data&gt; tags into the &lt;application&gt; tag of y
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-3940256099942544~3347511713"/&gt;
 
+       &lt;meta-data android:name="applovin.sdk.key"
+            android:value="hO52kFtMvEo_AoeRzED0_XXfS1B1VQp9GW50yudJO-eUUTOmRBLl3c-2GyTevLNspll_fN5PLTbAHOakoTuHuP"/&gt;
+
    &lt;/application&gt;
 
 </pre>
