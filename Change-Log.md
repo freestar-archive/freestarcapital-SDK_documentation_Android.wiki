@@ -1,3 +1,11 @@
+## 1/27/2023
+  - Core SDK 
+    - Ad Quality support 
+      - implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
+    - Utilize V4 server upgrade
+  - Added multi-instance support to Ogury adapter
+    - implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.4.0.0'
+
 ## 1/5/2023
   - Fixed issue in React Native for Android where winning bidder was not returning on fullscreen ad shown events.
     - implementation 'com.freestar.android.ads:react-native-android:1.1.5'
