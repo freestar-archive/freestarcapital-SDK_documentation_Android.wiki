@@ -1,3 +1,10 @@
+## 2/8/2023
+  - Core SDK
+    - Added 'PaidEvent' support; allows app developers to view real-time CPM events for all ad impressions.
+    - implementation 'com.freestar.android.ads:freestar:5.1.0'
+  - AppLovinMAX - pass UserId along to AppLovinMAX partner.
+    - implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.5.5.0' 
+
 ## 1/27/2023
   - Core SDK 
     - Ad Quality support 
