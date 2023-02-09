@@ -19,7 +19,7 @@ Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android
 After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
 Make sure you uncommented the following line in your app/build.gradle:
 <pre>
-implementation 'com.freestar.android.ads:react-native-android:1.1.5'
+implementation 'com.freestar.android.ads:react-native-android:1.2.0'
 </pre>
 
 
@@ -31,7 +31,7 @@ In your React Native project root folder, install our Freestar npm package:
 
 <pre>
 npm install --save @freestar/freestar-plugin-react-native
-(the latest npm package version is 1.2.9)
+(the latest npm package version is 1.3.0)
 
 NOTE: if you already have the plugin installed, you should update it:
 
@@ -410,7 +410,51 @@ FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName, placement, event
     }
 });</pre>
 
+# PaidEvent
 
+A `PaidEvent` occurs when an ad is shown on the screen.  PaidEvent contains the following information:
+
+<table>
+  <tr> <td>adType</td> <td>The type of ad that got paid for, which is one of the following [interstitial | banner | rewardvideo | preroll | native | thumbnail]</td> </tr>
+  <tr> <td>adSize</td> <td>The size of the ad that got paid, which is one of the following [320x50 | 300x250 | 320x480 | 180x180 | 0x0 (native)]</td> </tr>
+  <tr> <td>placement</td> <td>The ad placement; can be `not defined` if it was not specified in the original ad request, which is fine.</td> </tr>
+  <tr> <td>nativeAdTemplate</td> <td>Applies only to native ads and is the size of the native ad template requested: [small | medium] </td> </tr>
+  <tr> <td>cpm</td> <td>Real-time CPM</td> </tr>
+  <tr> <td>winningPartner</td> <td>The partner who won the auction.</td> </tr>
+  <tr> <td>winningBidder</td> <td>If the winningPartner(above) supports server-to-server mediation, then this may be set to the highest bidder from that sub-auction.</td> </tr>
+  <tr> <td>userId</td> <td>The UserId set by `FreestarReactBridge.setUserId('my-test-user-id');`  Here for convenience.</td> </tr>
+  <tr> <td>ifa</td> <td>If available on device, this is the IAB-specific Advertising ID</td> </tr>
+  <tr> <td>status</td> <td>Typically, the status will be `OK`, which means no problems occurred for this PaidEvent.  _However_, there can be a status of `"NA"` (Not Available) - In some cases, the reported CPM (above) is not available from the winningPartner, therefore an estimated CPM was used. </td> </tr>
+</table>
+
+Setup OnPaid listener:
+
+<pre>
+FreestarReactBridge.setUserId('my-test-user-id');  //This is optional
+
+FreestarReactBridge.subscribeToOnPaidEvents((eventName, paidEvent) => {
+
+   if(eventName === "onPaidEvent") {
+     console.log(
+
+               "PaidEvent{ " +
+                   "adType='" + paidEvent.adType + '\'' +
+                   ", adSize='" + paidEvent.adSize + '\'' +
+                   ", placement='" + paidEvent.placement + '\'' +
+                   ", nativeAdTemplate=" + paidEvent.nativeAdTemplate +
+                   ", cpm=" + paidEvent.cpm +
+                   ", winningPartner='" + paidEvent.winningPartner + '\'' +
+                   ", winnerBidder='" + paidEvent.winningBidder + '\'' +
+                   ", userId='" + paidEvent.userId + '\'' +
+                   ", ifa='" + paidEvent.ifa + '\'' +
+                   ", status='" + paidEvent.status + '\'' +
+                   '}'
+
+     );
+   }
+});
+
+</pre>
 
 <h1>Sample App</h1>
 
