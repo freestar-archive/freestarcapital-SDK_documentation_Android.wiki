@@ -553,6 +553,25 @@ In your listener implementation:
     }
 </pre>
 
+
+### Listen for PaidEvent:
+
+A 'PaidEvent' occurs when an ad is shown on the screen.  PaidEvent consists of the following information:
+
+<table>
+  <tr> <td>adType</td> <td>[interstitial | banner | rewardvideo | preroll | native | thumbnail]</td> </tr>
+  <tr> <td>adSize</td> <td>[320x50 | 300x250 | 320x480 | 180x180 | 0x0]</td> </tr>
+  <tr> <td>placement</td> <td>The ad placement; can be null</td> </tr>
+  <tr> <td>nativeAdTemplate</td> <td>[small | medium] Can be null if adType is not 'native'</td> </tr>
+  <tr> <td>cpm</td> <td>Real-time CPM</td> </tr>
+  <tr> <td>winningPartner</td> <td>The partner who won the auction.</td> </tr>
+  <tr> <td>winningBidder</td> <td>If the winningPartner(above) supports server-to-server mediation, then this may be set to the highest bidder.</td> </tr>
+  <tr> <td>userId</td> <td>The UserId set by FreestarAds.setUserId(..)  Here for convenience.</td> </tr>
+  <tr> <td>ifa</td> <td>If available on device, this is the IAB-specific Advertising ID</td> </tr>
+  <tr> <td>status</td> <td>NA = Not Available. In rare cases, the reported cpm (above) is not available from the winningPartner so an educated estimate was used. </td> </tr>
+</table>
+
+
 <h2>Sample Project</h2>
 <b>
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/java/com/freestar/android/sample/MainActivity.java">MainActivity</a>:
