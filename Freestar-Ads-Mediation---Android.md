@@ -554,7 +554,7 @@ In your listener implementation:
 </pre>
 
 
-### Listen for PaidEvent:
+# PaidEvent
 
 A 'PaidEvent' occurs when an ad is shown on the screen.  PaidEvent consists of the following information:
 
@@ -571,6 +571,18 @@ A 'PaidEvent' occurs when an ad is shown on the screen.  PaidEvent consists of t
   <tr> <td>status</td> <td>NA = Not Available. In rare cases, the reported cpm (above) is not available from the winningPartner so an educated estimate was used. </td> </tr>
 </table>
 
+There are two ways to listen for PaidEvents; either by setting a global OnPaidEvent handler or individually per each ad unit type request:
+
+<pre>
+FreeStarAds.setOnPaidEventListener( [Your Global OnPaidEvent handler] );
+</pre>
+
+or
+
+<pre>
+BannerAd bannerAd = new BannerAd();
+bannerAd.setOnPaidEventListener( [Your OnPaidEvent handler for this Banner Ad] );
+</pre>
 
 <h2>Sample Project</h2>
 <b>
