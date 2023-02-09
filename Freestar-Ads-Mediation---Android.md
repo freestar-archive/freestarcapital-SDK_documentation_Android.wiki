@@ -568,7 +568,7 @@ A `PaidEvent` occurs when an ad is shown on the screen.  PaidEvent contains the 
   <tr> <td>winningBidder</td> <td>If the winningPartner(above) supports server-to-server mediation, then this may be set to the highest bidder from that sub-auction.</td> </tr>
   <tr> <td>userId</td> <td>The UserId set by `FreestarAds.setUserId(...)`  Here for convenience.</td> </tr>
   <tr> <td>ifa</td> <td>If available on device, this is the IAB-specific Advertising ID</td> </tr>
-  <tr> <td>status</td> <td>Typically the status will be `null`, which means no problems occurred for this PaidEvent.  _However_, there can be a status of `"NA"` (Not Available) - In some cases, the reported CPM (above) is not available from the winningPartner, therefore an estimated CPM was used. </td> </tr>
+  <tr> <td>status</td> <td>Typically, the status will be `null`, which means no problems occurred for this PaidEvent.  _However_, there can be a status of `"NA"` (Not Available) - In some cases, the reported CPM (above) is not available from the winningPartner, therefore an estimated CPM was used. </td> </tr>
 </table>
 
 There are two ways to listen for PaidEvents; either by setting a global OnPaidEvent handler or individually per each ad unit type request:
