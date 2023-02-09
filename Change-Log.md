@@ -4,6 +4,8 @@
     - implementation 'com.freestar.android.ads:freestar:5.1.0'
   - AppLovinMAX - pass UserId along to AppLovinMAX partner.
     - implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.5.5.0' 
+  - React Native Plugin - Updated to support PaidEvent.  
+    - @freestar/freestar-plugin-react-native (1.3.0)
 
 ## 1/27/2023
   - Core SDK 
