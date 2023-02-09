@@ -430,7 +430,7 @@ A `PaidEvent` occurs when an ad is shown on the screen.  PaidEvent contains the 
 Setup OnPaid listener:
 
 <pre>
-FreestarReactBridge.setUserId('my-test-user-id');  //This is optional
+FreestarReactBridge.setUserId('my-test-user-id');  //Optional
 
 FreestarReactBridge.subscribeToOnPaidEvents((eventName, paidEvent) => {
 
