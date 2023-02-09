@@ -559,16 +559,16 @@ In your listener implementation:
 A 'PaidEvent' occurs when an ad is shown on the screen.  PaidEvent consists of the following information:
 
 <table>
-  <tr> <td>adType</td> <td>[interstitial | banner | rewardvideo | preroll | native | thumbnail]</td> </tr>
-  <tr> <td>adSize</td> <td>[320x50 | 300x250 | 320x480 | 180x180 | 0x0]</td> </tr>
-  <tr> <td>placement</td> <td>The ad placement; can be null</td> </tr>
-  <tr> <td>nativeAdTemplate</td> <td>[small | medium] Can be null if adType is not 'native'</td> </tr>
+  <tr> <td>adType</td> <td>The type of ad that got paid, which is one of the following [interstitial | banner | rewardvideo | preroll | native | thumbnail]</td> </tr>
+  <tr> <td>adSize</td> <td>The size of the ad that got paid, which is one of the following [320x50 | 300x250 | 320x480 | 180x180 | 0x0]</td> </tr>
+  <tr> <td>placement</td> <td>The ad placement; can be null if it was not specified in the original ad request.</td> </tr>
+  <tr> <td>nativeAdTemplate</td> <td>Applies only to native ads and is the size of the native ad template requested: [small | medium] </td> </tr>
   <tr> <td>cpm</td> <td>Real-time CPM</td> </tr>
   <tr> <td>winningPartner</td> <td>The partner who won the auction.</td> </tr>
-  <tr> <td>winningBidder</td> <td>If the winningPartner(above) supports server-to-server mediation, then this may be set to the highest bidder.</td> </tr>
+  <tr> <td>winningBidder</td> <td>If the winningPartner(above) supports server-to-server mediation, then this may be set to the highest bidder from that sub-auction.</td> </tr>
   <tr> <td>userId</td> <td>The UserId set by FreestarAds.setUserId(..)  Here for convenience.</td> </tr>
   <tr> <td>ifa</td> <td>If available on device, this is the IAB-specific Advertising ID</td> </tr>
-  <tr> <td>status</td> <td>NA = Not Available. In rare cases, the reported cpm (above) is not available from the winningPartner so an educated estimate was used. </td> </tr>
+  <tr> <td>status</td> <td>NA = Not Available. In some cases, the reported cpm (above) is not available from the winningPartner so an educated estimate was used. </td> </tr>
 </table>
 
 There are two ways to listen for PaidEvents; either by setting a global OnPaidEvent handler or individually per each ad unit type request:
