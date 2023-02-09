@@ -406,7 +406,7 @@ Freestar now supports Adaptive Banner Ads, which are 320x50 banner ads that will
 To start displaying Adaptive Banner Ads today, follow the same instructions per our standard banner ads (above).  We recommend setting your ad container dimensions to WRAP_CONTENT x WRAP_CONTENT.  Then, call the following method before or after our init method:
 
 <pre>
-FreeStarAds.init(....)
+FreeStarAds.init(...);
 FreeStarAds.showAdaptiveBannerAdsWhenAvailable( true );  //default is false
 </pre>
 
