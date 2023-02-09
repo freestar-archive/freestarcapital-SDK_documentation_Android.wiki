@@ -13,13 +13,13 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Admob</td> <td>21.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>21.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Amazon TAM</td> <td>9.5.3</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AppLovin</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AppLovinMAX</td> <td>11.5.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Fyber</td> <td>8.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>21.3.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>21.5.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -114,13 +114,13 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:5.0.5'
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.3.0.0'
+    implementation 'com.freestar.android.ads:freestar:5.1.0'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.0'
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.1'
     implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.3.3.1'
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:8.4.3.4'
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.1'
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.3.0.0'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.0'
     implementation 'com.freestar.android.ads.criteo:freestar-criteo-adapter:4.4.0.1'
     implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.1.0.1'
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.4.1'
@@ -130,7 +130,7 @@ dependencies {
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.3.0'
     implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.3'
     implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.4.0.0'
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.2'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.3'
     implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
 
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
