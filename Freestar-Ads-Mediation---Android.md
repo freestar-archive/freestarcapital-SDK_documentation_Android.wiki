@@ -584,7 +584,9 @@ BannerAd bannerAd = new BannerAd();
 bannerAd.setOnPaidEventListener( [Your OnPaidEvent handler for this Banner Ad] );
 </pre>
 
-<h2>Sample Project</h2>
+`OnPaidEventListener` can be set on any ad unit type, not just `BannerAd`.
+
+#Sample Project
 <b>
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/java/com/freestar/android/sample/MainActivity.java">MainActivity</a>:
 </b>
