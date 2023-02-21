@@ -1,3 +1,12 @@
+## 2/21/2023
+  - Core SDk
+    - Fixed rare duplicate event tracker bug
+    - Removed fullscreen ad prefetch from initialization to avoid occasional concurrent rejects(conflicts) per certain partners - increase fill rate for 
+early publisher ad requests.
+    - implementation 'com.freestar.android.ads:freestar:5.1.1'
+  - React Native - improve fullscreen caching logic within the React Native plugin to help increase fill rate.
+    - implementation 'com.freestar.android.ads:react-native-android:1.2.1'
+
 ## 2/8/2023
   - Core SDK
     - Added [PaidEvent](https://github.com/freestarcapital/SDK_documentation_Android/wiki/Freestar-Ads-Mediation---Android#paidevent) support; allows app developers to view real-time CPM events for all ad impressions.
