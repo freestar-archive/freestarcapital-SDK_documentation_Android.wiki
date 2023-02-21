@@ -19,7 +19,7 @@ Follow the <a href="https://github.com/freestarcapital/SDK_documentation_Android
 After making the changes to <b>build.gradle and AndroidManifest.xml</b>, return here.  It should not take very long.
 Make sure you uncommented the following line in your app/build.gradle:
 <pre>
-implementation 'com.freestar.android.ads:react-native-android:1.2.0'
+implementation 'com.freestar.android.ads:react-native-android:1.2.1'
 </pre>
 
 
