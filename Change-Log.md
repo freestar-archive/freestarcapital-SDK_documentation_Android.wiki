@@ -1,3 +1,8 @@
+## 3/1/2023
+  - Updated Freestar React Native Plugin
+    - added `unsubscribeFromOnPaidEvents` to correspond to `subscribeToOnPaidEvents`
+    - @freestar/freestar-plugin-react-native (1.3.1)
+
 ## 2/21/2023
   - Core SDk
     - Fixed rare duplicate event tracker bug
