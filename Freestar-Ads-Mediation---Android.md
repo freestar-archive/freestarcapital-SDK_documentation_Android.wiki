@@ -407,6 +407,36 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src
             ads:FreeStarAdSize="BANNER"/&gt;
 </pre>
 
+<h3>Banner Ad - NativeAd Compete/Small Banner Backfill</h3>
+Recently added to MREC Banner Ads (300x250) is the ability for MREC sized Banner Ads to internally compete with our Native Ads (Medium Template).  The ad with the best eCPM will be rendered.  The purpose is to increase MREC fill-rate and eCPM.  By default, this feature is not enabled.  It can be enabled/disabled remotely via the admin dashboard.
+
+Another feature added to MREC Banner Ads (300x250) is the ability to backfill with Small Banner Ads (320x50).  This feature is also controllable via the admin dashboard and is not enabled by default.
+
+The following is sample code illustrating how to render these new MREC features:
+
+<pre>
+        BannerAd bannerAd = new BannerAd(activity);
+        bannerAd.setOnBannerAdSizeChangedListener(OnBannerAdSizeChangedListener);
+        bannerAd.setAdSize(AdSize.MEDIUM_RECTANGLE_300_250);
+        bannerAd.loadAd(request);
+
+    @Override
+    public void onBannerAdSizeChanged(AdSize adSize, boolean isNativeAd) {
+        Logger.i(TAG,"onBannerAdSizeChanged: " + adSize + " isNative: " + isNativeAd);
+        if (adSize.equals(AdSize.NATIVE)) {
+            findViewById(R.id.mrec_container)
+                    .setLayoutParams(new LinearLayout.LayoutParams(dpToPx(350),dpToPx(280)));
+        } else if (adSize.equals(AdSize.BANNER_320_50)) {
+            findViewById(R.id.mrec_container)
+                    .setLayoutParams(new LinearLayout.LayoutParams(dpToPx(320),dpToPx(50)));
+        } else if (adSize.equals(AdSize.MEDIUM_RECTANGLE_300_250)) { //mrec
+            findViewById(R.id.mrec_container)
+                    .setLayoutParams(new LinearLayout.LayoutParams(dpToPx(300),dpToPx(250)));
+        }
+    }
+</pre>
+
+The above is taken from our sample app code.
 
 <h2>Adaptive Banner Ad (new)</h2>
 
