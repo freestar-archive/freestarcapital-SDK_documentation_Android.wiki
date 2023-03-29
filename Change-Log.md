@@ -5,8 +5,8 @@
     - Updated partner SDKs (see partner matrix under Native)
   - Updated TAM (Amazon) adapter
     - added video interstitial with static interstitial backfill capability
-      implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:9.7.0.0'
-      implementation 'com.amazon.android:aps-sdk:9.7.0@aar'
+      - implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:9.7.0.0'
+      - implementation 'com.amazon.android:aps-sdk:9.7.0@aar'
 
 ## 3/1/2023
   - Updated Freestar React Native Plugin
