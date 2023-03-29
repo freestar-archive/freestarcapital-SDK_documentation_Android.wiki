@@ -1,3 +1,13 @@
+## 3/29/2023
+  - Core SDK
+    - added `MREC / Native Ad Compete` and `MREC / Small Banner Backfill` feature (remotely toggled)
+    - implementation 'com.freestar.android.ads:freestar:5.1.2'
+    - Updated partner SDKs (see partner matrix under Native)
+  - Updated TAM (Amazon) adapter
+    - added video interstitial with static interstitial backfill capability
+      implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:9.7.0.0'
+      implementation 'com.amazon.android:aps-sdk:9.7.0@aar'
+
 ## 3/1/2023
   - Updated Freestar React Native Plugin
     - added `unsubscribeFromOnPaidEvents` to correspond with `subscribeToOnPaidEvents`
