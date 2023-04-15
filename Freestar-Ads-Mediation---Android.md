@@ -113,28 +113,31 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/bui
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
-    //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:5.1.2'
-
     //Freestar Ad Quality
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
 
-    //GAM, AdMob
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.0'
+    //Google Ads Manager (GAM)
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.0'
     implementation 'com.google.android.gms:play-services-ads:21.5.0'
-    implementation 'com.facebook.android:audience-network-sdk:6.13.7' //req'd for mediation in GAM
+
+    //AdMob
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.0'
+    implementation 'com.google.android.gms:play-services-ads:21.5.0'  //can remove if already used
 
     //GAM mediation adapters
     implementation 'com.google.ads.mediation:applovin:11.8.2.0'
     implementation 'com.google.ads.mediation:adcolony:4.8.0.0'
     implementation 'com.google.ads.mediation:tapjoy:12.11.1.0'
     implementation 'com.google.ads.mediation:facebook:6.13.7.0'
+    implementation 'com.facebook.android:audience-network-sdk:6.13.7' //req'd for mediation in GAM
 
-    //AppLovin, AppLovinMAX
-    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.1'
+    //AppLovinMAX
     implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.5.5.0'
     implementation 'com.applovin:applovin-sdk:11.8.2'
+
+    //AppLovin
+    implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.1'
+    implementation 'com.applovin:applovin-sdk:11.8.2' //can remove if already used
 
     //Amazon TAM (Transparent Ads Marketplace)
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:9.7.0.0'
@@ -200,7 +203,7 @@ dependencies {
 
     //Note: If you want to use Preroll video ads, un-comment the following lines:
     //Important: Preroll is not compatible with Nimbus, so remove all 3 Nimbus
-    //dependencies (above) before using Preroll video ads (freestar-nimbus-adapter, 
+    //dependencies (above) before using Preroll video ads (freestar-nimbus-adapter,
     //and nimbus section).
     //start preroll
     //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.24.0'
