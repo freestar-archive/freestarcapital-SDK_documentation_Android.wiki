@@ -113,6 +113,9 @@ https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/bui
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
+    //begin Freestar
+    implementation 'com.freestar.android.ads:freestar:5.1.2'
+
     //Freestar Ad Quality
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
 
