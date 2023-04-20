@@ -114,7 +114,7 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:5.1.2'
+    implementation 'com.freestar.android.ads:freestar:5.1.3'
 
     //Freestar Ad Quality
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
@@ -166,7 +166,7 @@ dependencies {
     implementation 'com.tapjoy:tapjoy-android-sdk:12.11.1@aar'
 
     //Nimbus
-    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.0.0'
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.1.0'
     implementation "com.adsbynimbus.android:nimbus:2.1.1"
     implementation "com.adsbynimbus.android:extension-facebook:2.1.1"
 
