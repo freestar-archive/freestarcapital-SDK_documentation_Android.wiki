@@ -1,3 +1,12 @@
+## 4/20/2023
+  - Core SDK
+    - added remote cache control per partner for banner and MREC ads
+    - implementation 'com.freestar.android.ads:freestar:5.1.3'
+
+  - Nimbus Adapter 
+    - under rare circumstances, Nimbus can crash if not initialized properly on a new ad request
+    - implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.1.0'
+
 ## 3/29/2023
   - Core SDK
     - added `MREC / Native Ad Compete` and `MREC / Small Banner Backfill` feature (remotely toggled)
