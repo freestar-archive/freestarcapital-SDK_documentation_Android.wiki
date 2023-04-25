@@ -405,12 +405,34 @@ See <strong>com.freestar.android.ads.BannerAd</strong> in the <a href="https://g
 
 https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/src/main/res/layout/activity_main.xml
 
+Small Banner Example:
+
 <pre>
             &lt;com.freestar.android.ads.BannerAd xmlns:ads="http://schemas.android.com/apk/res-auto"
             android:id="@+id/freestarBannerAd_2"
             android:layout_width="320dp"
             android:layout_height="50dp"
             ads:FreeStarAdSize="BANNER"/&gt;
+</pre>
+
+MREC Example:
+
+<pre>
+            &lt;com.freestar.android.ads.BannerAd xmlns:ads="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/freestarBannerAd_2"
+            android:layout_width="300dp"
+            android:layout_height="250dp"
+            ads:FreeStarAdSize="MEDIUM_RECTANGLE"/&gt;
+</pre>
+
+Leaderboard Example:
+
+<pre>
+            &lt;com.freestar.android.ads.BannerAd xmlns:ads="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/freestarBannerAd_2"
+            android:layout_width="728dp"
+            android:layout_height="90dp"
+            ads:FreeStarAdSize="LEADERBOARD"/&gt;
 </pre>
 
 <h3>Banner Ad - NativeAd Compete/Small Banner Backfill</h3>
