@@ -1,3 +1,6 @@
+## 5/16/2023
+   - Support Nimbus SDK 2.5.0 - earlier versions were causing a race condition crash.
+
 ## 4/20/2023
   - Core SDK
     - added remote cache control per partner for banner and MREC ads
