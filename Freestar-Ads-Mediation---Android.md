@@ -22,7 +22,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Google Ads Manager</td> <td>21.5.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Nimbus</td> <td>2.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Nimbus</td> <td>2.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Ogury</td> <td>5.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.2</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
@@ -167,8 +167,8 @@ dependencies {
 
     //Nimbus
     implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.1.0'
-    implementation "com.adsbynimbus.android:nimbus:2.1.1"
-    implementation "com.adsbynimbus.android:extension-facebook:2.1.1"
+    implementation "com.adsbynimbus.android:nimbus:2.5.0"
+    implementation "com.adsbynimbus.android:extension-facebook:2.5.0"
 
     //Pangle
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.1'
