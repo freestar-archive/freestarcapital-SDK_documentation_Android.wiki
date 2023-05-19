@@ -92,11 +92,14 @@ layout folder and rename it to **my_other_medium_native_template.xml**
 Modify **my_other_medium_native_template.xml** however you desire without removing any of the original tags/ids.  You can modify the height or width, colors, margins/paddings, re-arrange things, change fonts, etc.
 
 To utilize the original native ad:
-`NativeAd originalNativeAd = new NativeAd(context);`
-`originalNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );`
+<pre>
+NativeAd originalNativeAd = new NativeAd(context);
+originalNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );
+</pre>
 
 To display the new native ad:
-`NativeAd newNativeAd = new NativeAd(context);`
-`newNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );`
-`newNativeAd.setCustomTemplateResourceId( R.layout.my_other_medium_native_template );`
-
+<pre>
+NativeAd newNativeAd = new NativeAd(context);
+newNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );
+newNativeAd.setCustomTemplateResourceId( R.layout.my_other_medium_native_template );
+</pre>
