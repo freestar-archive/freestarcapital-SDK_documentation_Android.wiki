@@ -25,11 +25,10 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Nimbus</td> <td>2.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Ogury</td> <td>5.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.2</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.1.0</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.11.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.12.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Yahoo/Verizon</td> <td>1.14.0</td>  <td>Fullscreen Interstitial, 300x250, 320x50</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -114,17 +113,21 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:5.1.3'
+    implementation 'com.freestar.android.ads:freestar-beta:5.1.4-beta01'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.5.1'
+    implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
 
     //Freestar Ad Quality
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
 
     //Google Ads Manager (GAM)
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.0'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.1'
     implementation 'com.google.android.gms:play-services-ads:21.5.0'
 
     //AdMob
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.0'
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.1'
     implementation 'com.google.android.gms:play-services-ads:21.5.0'  //can remove if already used
 
     //GAM mediation adapters
@@ -166,40 +169,32 @@ dependencies {
     implementation 'com.tapjoy:tapjoy-android-sdk:12.11.1@aar'
 
     //Nimbus
-    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.1.1.0'
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.5.0.0'
     implementation "com.adsbynimbus.android:nimbus:2.5.0"
     implementation "com.adsbynimbus.android:extension-facebook:2.5.0"
 
     //Pangle
-    implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.6.0.1'
+    implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.7.1.4'
     implementation 'com.pangle.global:ads-sdk:3.7.1.4'
+
+    //Prebid
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.1.0.1'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.1.0.1'
+    implementation 'com.google.android.exoplayer:exoplayer-core:2.15.1'
+    implementation 'com.google.android.exoplayer:exoplayer-ui:2.15.1'
+    implementation 'com.google.android.exoplayer:extension-ima:2.15.1'
 
     //HyprMX
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.3.0'
     implementation 'com.hyprmx.android:HyprMX-SDK:6.0.3'
 
-    //Yahoo Ads
-    implementation 'com.freestar.android.ads.yahoo:freestar-yahoo-adapter:1.14.0.3'
-    implementation 'com.verizon.ads:android-vas-standard-edition:1.14.0'
-    implementation 'androidx.browser:browser:1.4.0'
-
     //Ogury
     implementation 'com.freestar.android.ads.ogury:freestar-ogury-adapter:5.4.0.0'
     implementation 'co.ogury:ogury-sdk:5.4.0'
 
-    //Prebid
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.0.2.3'
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.0.2.1'
-
     //Fyber
     implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
     implementation 'com.fyber:marketplace-sdk:8.2.0'
-
-    //AppOpen Ads
-    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
-    implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
-    implementation 'androidx.lifecycle:lifecycle-runtime:2.5.1'
-    implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
 
     //uncomment if your app is a React Native app
     //implementation 'com.freestar.android.ads:react-native-android:1.2.1'
