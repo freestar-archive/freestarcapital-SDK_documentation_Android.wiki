@@ -25,7 +25,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Nimbus</td> <td>2.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Ogury</td> <td>5.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.1.0</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.1.0</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.11.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.12.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
