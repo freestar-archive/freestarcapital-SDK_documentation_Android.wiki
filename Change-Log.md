@@ -1,5 +1,5 @@
 ## 5/19/2023
-  - Core SDK
+  - Core SDK v5.1.4
     - added ability to support multiple custom native ad templates
   - Prebid 
     - Video Interstitials
