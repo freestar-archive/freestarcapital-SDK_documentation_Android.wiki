@@ -1,3 +1,12 @@
+## 5/19/2023
+  - Core SDK
+    - added ability to support multiple custom native ad templates
+  - Prebid 
+    - Video Interstitials
+    - Native Ads
+  - Updated the following adapters:
+    - AdMob, Google Ads Manager, Nimbus, Pangle
+
 ## 5/16/2023
    - Support Nimbus SDK 2.5.0 - earlier versions were causing a race condition crash.
 
