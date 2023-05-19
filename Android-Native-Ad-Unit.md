@@ -81,6 +81,22 @@ or
 **freestar_small_native_template.xml 
 _please do not remove any elements or rename any id's_**.
 
+### Custom Native Ad Templates
 
+You can also have multiple Native Ads templates in your app.  Simply copy  **freestar_medium_native_template.xml** 
+or **freestar_small_native_template.xml** and rename them to something different in your res/layout folder.
 
+For example, let's say you want your app to display 2 different medium sized Native Ads.  Copy **freestar_medium_native_template.xml** to your 
+layout folder and rename it to **my_other_medium_native_template.xml**
+
+Modify **my_other_medium_native_template.xml** however you desire without removing any of the original tags/ids.  You can modify the height or width, colors, margins/paddings, re-arrange things, change fonts, etc.
+
+To utilize the original native ad:
+`NativeAd originalNativeAd = new NativeAd(context);`
+`originalNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );`
+
+To display the new native ad:
+`NativeAd newNativeAd = new NativeAd(context);`
+`newNativeAd.setTemplate( NativeAd.TEMPLATE_MEDIUM );`
+`newNativeAd.setCustomTemplateResourceId( R.layout.my_other_medium_native_template );`
 
