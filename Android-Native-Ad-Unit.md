@@ -87,7 +87,7 @@ You can also have multiple Native Ads templates in your app.  Simply copy  **fre
 or **freestar_small_native_template.xml** and rename them to something different in your res/layout folder.
 
 For example, let's say you want your app to display 2 different medium sized Native Ads.  Copy **freestar_medium_native_template.xml** to your 
-layout folder and rename it to **my_other_medium_native_template.xml**
+layout folder and rename it to **my_other_medium_native_template.xml** (example)
 
 Modify **my_other_medium_native_template.xml** however you desire without removing any of the original tags/ids.  You can modify the height or width, colors, margins/paddings, re-arrange things, change fonts, etc.
 
