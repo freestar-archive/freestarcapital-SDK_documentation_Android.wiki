@@ -5,7 +5,7 @@
     - Video Interstitials
     - Native Ads
   - Updated the following adapters:
-    - AdMob, Google Ads Manager, Nimbus, Pangle
+    - AdMob, Google Ads Manager, Nimbus, Pangle, Prebid
 
 ## 5/16/2023
    - Support Nimbus SDK 2.5.0 - earlier versions were causing a race condition crash.
