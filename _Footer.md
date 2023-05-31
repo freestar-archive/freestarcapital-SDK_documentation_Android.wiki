@@ -55,7 +55,7 @@ FreeStarAds.setAutomatedTestMode( FreeStarAds.AutomatedTestMode.LIMITED_MEDIATIO
 
 Again, this is only for your automated tests and not for production use.
 
-# Release Build
+# Release Build - Proguard
 
 Final note when creating your release build: if you use **proguard or minify**, please add our <a href="https://github.com/freestarcapital/SDK_documentation_Android/blob/master/app/proguard-rules.pro">proguard rules</a> to your app proguard file.
 
