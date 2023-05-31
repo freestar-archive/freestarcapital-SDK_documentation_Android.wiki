@@ -1,3 +1,7 @@
+## 5/30/2023
+  - Added Smaato demand source partner. 
+    - Interstitial, Banner/MREC, Native
+
 ## 5/19/2023
   - Core SDK v5.1.4
     - added ability to support multiple custom native ad templates
