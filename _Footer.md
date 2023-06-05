@@ -32,8 +32,9 @@ If your app is not officially under the Google Play Families program, then you d
 </pre>
 
 If you use the above code, then our SDK will automatically and internally utilize Google methods:
-setTagForChildDirectedTreatment(true) and 
-setMaxAdContentRating( Rated G )
+
+`setTagForChildDirectedTreatment(true) and `
+`setMaxAdContentRating( Rated G )`
 
 
 # GDPR
