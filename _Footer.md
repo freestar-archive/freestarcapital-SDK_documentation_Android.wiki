@@ -31,6 +31,10 @@ If your app is not officially under the Google Play Families program, then you d
                                                  boolean onlyNonPersonalizedAds)
 </pre>
 
+If you use the above code, then our SDK will automatically and internally utilize Google methods:
+setTagForChildDirectedTreatment(true) and 
+setMaxAdContentRating( Rated G )
+
 
 # GDPR
 Freestar SDK is GDPR compliant.  In order for your users to be able to receive any ad fills in GDPR-affected countries, you, as a publisher, will need to implement a 3rd party Consent Management Platform (CMP).  Freestar SDK will automatically detect user interactions with the CMP and act accordingly. Please see our <a target="_blank" href="https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ">Freestar GDPR Frequently Asked Questions</a> for complete details and our recommended list of CMP service providers.
