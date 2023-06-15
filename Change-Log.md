@@ -1,3 +1,9 @@
+## 6/12/2023
+  - Added Smaato Rewarded Video
+
+## 6/8/2023
+  - Prebid Adapter decoupled from GAM
+
 ## 5/30/2023
   - Added Smaato demand source partner. 
     - Interstitial, Banner/MREC, Native
