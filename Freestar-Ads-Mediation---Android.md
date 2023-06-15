@@ -29,7 +29,7 @@ This document describes how to integrate the Freestar SDK into your native Andro
   <tr>  <td>Tapjoy</td> <td>12.11.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.12.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Smaato</td> <td>22.1.1</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, Native</td> </tr>
+  <tr>  <td>Smaato</td> <td>22.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -202,7 +202,7 @@ dependencies {
     implementation 'com.fyber:marketplace-sdk:8.2.0'
 
     //Smaato
-    implementation 'com.freestar.android.ads.smaato:freestar-smaato-adapter:22.1.1.0'
+    implementation 'com.freestar.android.ads.smaato:freestar-smaato-adapter:22.1.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-unified-bidding:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-native:22.1.1'
