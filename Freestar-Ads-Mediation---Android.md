@@ -117,7 +117,7 @@ dependencies {
     //begin Freestar
 
     //Freestar Core
-    implementation 'com.freestar.android.ads:freestar:5.1.4'
+    implementation 'com.freestar.android.ads:freestar:5.1.5'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
