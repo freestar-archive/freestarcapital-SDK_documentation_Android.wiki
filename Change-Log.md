@@ -1,3 +1,7 @@
+## 6/15/2023
+  - Core SDK v5.1.5
+    - Addressed Strict-Mode issues
+
 ## 6/12/2023
   - Added Smaato Rewarded Video
 
