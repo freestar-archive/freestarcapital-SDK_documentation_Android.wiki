@@ -13,21 +13,21 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Admob</td> <td>21.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
-  <tr>  <td>Amazon TAM</td> <td>9.7.0</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
-  <tr>  <td>AppLovin</td> <td>11.8.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
-  <tr>  <td>AppLovinMAX</td> <td>11.8.2</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
+  <tr>  <td>Admob</td> <td>22.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Amazon TAM</td> <td>9.8.2</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
+  <tr>  <td>AppLovin</td> <td>11.10.1</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
+  <tr>  <td>AppLovinMAX</td> <td>11.10.1</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Fyber</td> <td>8.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>21.5.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
-  <tr>  <td>Google IMA SDK</td> <td>3.23.0</td>  <td>Preroll</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.2.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>22.1.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google IMA SDK</td> <td>3.24.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Nimbus</td> <td>2.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
+  <tr>  <td>Nimbus</td> <td>2.10.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Ogury</td> <td>5.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.1.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 300x250, Native</td> </tr>
   <tr>  <td>Prebid</td> <td>2.1.0</td>  <td>Fullscreen Interstitial, Banner 320x50, 300x250, Native</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.11.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>13.0.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>4.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50, 728x90</td> </tr>
   <tr>  <td>Vungle</td> <td>6.12.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Smaato</td> <td>22.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, Native</td> </tr>
 </table>
@@ -53,8 +53,7 @@ repositories {
         maven { url 'https://sdk.tapjoy.com/' }
         maven { url 'https://artifact.bytedance.com/repository/pangle' }
         maven { url 'https://hyprmx.jfrog.io/artifactory/hyprmx' }
-        maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' }
-        maven { url 'https://artifactory.verizonmedia.com/artifactory/maven/' }    
+        maven { url 'https://adsbynimbus-public.s3.amazonaws.com/android/sdks' } 
         maven { url "https://maven.ogury.co" }
         maven { url "https://s3.amazonaws.com/smaato-sdk-releases/" }
 }
@@ -115,10 +114,7 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-
-    //Freestar Core
     implementation 'com.freestar.android.ads:freestar:5.1.5'
-    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-runtime:2.5.1'
@@ -129,30 +125,30 @@ dependencies {
 
     //Google Ads Manager (GAM)
     implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.1'
-    implementation 'com.google.android.gms:play-services-ads:21.5.0'
+    implementation 'com.google.android.gms:play-services-ads:22.1.0'
 
     //AdMob
     implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.1'
-    implementation 'com.google.android.gms:play-services-ads:21.5.0'  //can remove if already used
+    implementation 'com.google.android.gms:play-services-ads:22.1.0'  //can remove if already used
 
     //GAM mediation adapters
-    implementation 'com.google.ads.mediation:applovin:11.8.2.0'
+    implementation 'com.google.ads.mediation:applovin:11.10.1.0'
     implementation 'com.google.ads.mediation:adcolony:4.8.0.0'
-    implementation 'com.google.ads.mediation:tapjoy:12.11.1.0'
-    implementation 'com.google.ads.mediation:facebook:6.13.7.0'
-    implementation 'com.facebook.android:audience-network-sdk:6.13.7' //req'd for mediation in GAM
+    implementation 'com.google.ads.mediation:tapjoy:13.0.1.0'
+    implementation 'com.google.ads.mediation:facebook:6.14.0.0'
+    implementation 'com.facebook.android:audience-network-sdk:6.14.0' //req'd for mediation in GAM
 
     //AppLovinMAX
     implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.5.5.0'
-    implementation 'com.applovin:applovin-sdk:11.8.2'
+    implementation 'com.applovin:applovin-sdk:11.10.1'
 
     //AppLovin
     implementation 'com.freestar.android.ads.applovin:freestar-applovin-adapter:11.3.3.1'
-    implementation 'com.applovin:applovin-sdk:11.8.2' //can remove if already used
+    implementation 'com.applovin:applovin-sdk:11.10.1' //can remove if already used
 
     //Amazon TAM (Transparent Ads Marketplace)
     implementation 'com.freestar.android.ads.tam:freestar-tam-adapter:9.7.0.0'
-    implementation 'com.amazon.android:aps-sdk:9.7.0@aar'
+    implementation 'com.amazon.android:aps-sdk:9.8.2'
 
     //AdColony
     implementation 'com.freestar.android.ads.adcolony:freestar-adcolony-adapter:4.6.5.1'
@@ -163,20 +159,20 @@ dependencies {
     implementation 'com.criteo.publisher:criteo-publisher-sdk:4.4.0'
 
     //Unity Ads
-    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.1.0.1'
+    implementation 'com.freestar.android.ads.unityads:freestar-unity-adapter:4.7.1.0'
 
     //Vungle
     implementation 'com.freestar.android.ads.vungle:freestar-vungle-adapter:6.10.4.1'
     implementation 'com.vungle:publisher-sdk-android:6.12.1'
 
     //Tapjoy
-    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:12.10.0.0'
-    implementation 'com.tapjoy:tapjoy-android-sdk:12.11.1@aar'
+    implementation 'com.freestar.android.ads.tapjoy:freestar-tapjoy-adapter:13.0.1.0'
+    implementation 'com.tapjoy:tapjoy-android-sdk:13.0.1@aar'
 
     //Nimbus
-    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.5.0.0'
-    implementation "com.adsbynimbus.android:nimbus:2.5.0"
-    implementation "com.adsbynimbus.android:extension-facebook:2.5.0"
+    implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.10.0.0'
+    implementation "com.adsbynimbus.android:nimbus:2.10.0"
+    implementation "com.adsbynimbus.android:extension-facebook:2.10.0"
 
     //Pangle
     implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.7.1.4'
@@ -199,11 +195,10 @@ dependencies {
 
     //Fyber
     implementation 'com.freestar.android.ads.fyber:freestar-fyber-adapter:8.2.0.1'
-    implementation 'com.fyber:marketplace-sdk:8.2.0'
+    implementation 'com.fyber:marketplace-sdk:8.2.3'
 
     //Smaato
     implementation 'com.freestar.android.ads.smaato:freestar-smaato-adapter:22.1.1.1'
-    implementation 'com.smaato.android.sdk:smaato-sdk-unified-bidding:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-native:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-banner:22.1.1'
