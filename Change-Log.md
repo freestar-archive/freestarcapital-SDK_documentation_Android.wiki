@@ -1,5 +1,12 @@
 ## 6/24/2023
-  - Multiple partner SDK updates, including a variety of Freestar Adapter updates
+  - Partner SDK Updates
+    Google Ads SDK 22.1.0 and corresponding Google Mediation Adapters
+    AppLovin 11.10.1 
+    Amazon TAM
+    UnityAds 4.7.1
+    Tapjoy 13.0.1
+    Fyber 8.2.3
+    Nimbus 2.10.0
 
 ## 6/15/2023
   - Core SDK v5.1.5
