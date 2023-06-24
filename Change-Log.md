@@ -1,3 +1,6 @@
+## 6/24/2023
+  - Multiple partner SDK updates, including a variety of Freestar Adapter updates
+
 ## 6/15/2023
   - Core SDK v5.1.5
     - Addressed Strict-Mode issues
