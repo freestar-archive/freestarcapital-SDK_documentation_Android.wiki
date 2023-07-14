@@ -1,3 +1,7 @@
+## 7/14/2023
+  - Updated prebid-mobile SDK fork to 2.1.1.0 to improve stability.
+    - please use exoplayer 2.19.0 for additional stability.
+
 ## 6/24/2023
   - Partner SDK Updates:
     Google Ads SDK 22.1.0 and corresponding Google Mediation Adapters, AppLovin 11.10.1, Amazon TAM 9.8.2, UnityAds 4.7.1, Tapjoy 13.0.1, Fyber 8.2.3, Nimbus 2.10.0
