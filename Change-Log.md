@@ -1,3 +1,7 @@
+## 7/25/2023
+  - Core SDK v5.1.6
+    - Added internal enhancements to CORE SDK (Dynamic MREC/NativeAd Placement)
+
 ## 7/14/2023
   - Updated prebid-mobile SDK fork to 2.1.1.0 to improve stability.
     - please use exoplayer 2.19.0 for additional stability.
