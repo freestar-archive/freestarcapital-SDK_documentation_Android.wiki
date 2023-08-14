@@ -13,13 +13,13 @@ This document describes how to integrate the Freestar SDK into your native Andro
 <table>
   <tr>  <td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   <tr>  <td>AdColony</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
-  <tr>  <td>Admob</td> <td>22.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>22.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Amazon TAM</td> <td>9.8.2</td>  <td>Fullscreen Interstitial, Banner 300x250, 320x50, 728x90</td> </tr>  
   <tr>  <td>AppLovin</td> <td>11.10.1</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>AppLovinMAX</td> <td>11.10.1</td>  <td>Fullscreen Interstitial, Rewarded, Banner 300x250, 320x50</td> </tr>  
   <tr>  <td>Criteo</td> <td>4.4.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
   <tr>  <td>Fyber</td> <td>8.2.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>22.1.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>22.2.0</td>  <td>Fullscreen Interstitial & Rewarded, 300x250, 320x50, 728x90, Native</td> </tr>
   <tr>  <td>Google IMA SDK</td> <td>3.24.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>HyprMX</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.10.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, 320x50, 728x90</td> </tr>
@@ -125,12 +125,12 @@ dependencies {
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
 
     //Google Ads Manager (GAM)
-    implementation 'com.freestar.android.ads.google:freestar-google-adapter:21.5.0.1'
-    implementation 'com.google.android.gms:play-services-ads:22.1.0'
+    implementation 'com.freestar.android.ads.google:freestar-google-adapter:22.2.0.0'
+    implementation 'com.google.android.gms:play-services-ads:22.2.0'
 
     //AdMob
-    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:21.5.0.1'
-    implementation 'com.google.android.gms:play-services-ads:22.1.0'  //can remove if already used
+    implementation 'com.freestar.android.ads.admob:freestar-admob-adapter:22.2.0.0'
+    implementation 'com.google.android.gms:play-services-ads:22.2.0'  //can remove if already used
 
     //GAM mediation adapters
     implementation 'com.google.ads.mediation:applovin:11.10.1.0'
@@ -180,12 +180,12 @@ dependencies {
     implementation 'com.pangle.global:ads-sdk:3.7.1.4'
 
     //Prebid
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.1.0.2'
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.1.1.0'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.1.1.1'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.1.1.1'
     implementation 'com.google.android.exoplayer:exoplayer-core:2.19.0'
     implementation 'com.google.android.exoplayer:exoplayer-ui:2.19.0'
     implementation 'com.google.android.exoplayer:extension-ima:2.19.0'
-    implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0" 
+    implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
 
     //HyprMX
     implementation 'com.freestar.android.ads.hyprmx:freestar-hyprmx-adapter:6.0.3.0'
@@ -215,7 +215,7 @@ dependencies {
     //dependencies (above) before using Preroll video ads (freestar-nimbus-adapter,
     //and nimbus section).
     //start preroll
-    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.24.0'
+    //implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.28.0'
     //implementation 'com.google.android.exoplayer:exoplayer-core:2.19.0'
     //implementation 'com.google.android.exoplayer:exoplayer-ui:2.19.0'
     //implementation 'com.google.android.exoplayer:extension-ima:2.19.0'
