@@ -1,5 +1,5 @@
 ## 8/14/2023
-  - AdMob and GAM Adapter Updated (22.2.0.0)
+  - AdMob and GAM Adapters Updated (22.2.0.0)
     - Added "freestar" as RequestAgent for tracking purposes.
   - Prebid Adapter Updated (2.1.1.1) 
     - Native Ads bug fix (back support for Native Ad 1.1 Specs re: click and event trackers)
