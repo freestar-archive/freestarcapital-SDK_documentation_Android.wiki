@@ -114,7 +114,7 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     //begin Freestar
-    implementation 'com.freestar.android.ads:freestar:5.1.7'
+    implementation 'com.freestar.android.ads:freestar:5.1.8'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-common-java8:2.5.1'
@@ -140,7 +140,7 @@ dependencies {
     implementation 'com.facebook.android:audience-network-sdk:6.14.0' //req'd for mediation in GAM
 
     //AppLovinMAX
-    implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.10.1.0'
+    implementation 'com.freestar.android.ads.applovinmax:freestar-applovinmax-adapter:11.10.1.1'
     implementation 'com.applovin:applovin-sdk:11.10.1'
 
     //AppLovin
@@ -176,11 +176,11 @@ dependencies {
     implementation "com.adsbynimbus.android:extension-facebook:2.10.0"
 
     //Pangle
-    implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.7.1.5'
+    implementation 'com.freestar.android.ads.pangle:freestar-pangle-adapter:3.7.1.6'
     implementation 'com.pangle.global:ads-sdk:3.7.1.4'
 
     //Prebid
-    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.1.1.2'
+    implementation 'com.freestar.android.ads.prebid:freestar-prebid-adapter:2.1.1.3'
     implementation 'com.freestar.android.ads.prebid:freestar-prebid-core:2.1.1.1'
     implementation 'com.google.android.exoplayer:exoplayer-core:2.19.0'
     implementation 'com.google.android.exoplayer:exoplayer-ui:2.19.0'
@@ -200,7 +200,7 @@ dependencies {
     implementation 'com.fyber:marketplace-sdk:8.2.3'
 
     //Smaato
-    implementation 'com.freestar.android.ads.smaato:freestar-smaato-adapter:22.1.1.2'
+    implementation 'com.freestar.android.ads.smaato:freestar-smaato-adapter:22.1.1.3'
     implementation 'com.smaato.android.sdk:smaato-sdk:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-native:22.1.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-banner:22.1.1'
