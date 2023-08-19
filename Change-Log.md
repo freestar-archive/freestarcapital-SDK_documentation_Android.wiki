@@ -1,7 +1,10 @@
 ## 8/19/2023
   - Core SDK 5.1.8
-  - Native Ad enhancements to AppLovinMAX, Smaato, Prebid, Pangle
     - Some minor changes to Freestar small and medium Native Ad templates
+  - Native Ad enhancements to AppLovinMAX, Smaato, Prebid, Pangle
+  - If using previous templates and have customized them, please update to the latest templates and re-customize.
+    - https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Native-Ads-Templates/res/layout
+    
   - Updated Nimbus and Prebid adapter with Identity support
 
 ## 8/17/2023
