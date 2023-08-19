@@ -3,7 +3,7 @@
     - Some minor changes to Freestar small and medium Native Ad templates
   - Native Ad enhancements to AppLovinMAX, Smaato, Prebid, Pangle
   - If using previous templates and have customized them, please update to the latest templates and re-customize.
-    - https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Native-Ads-Templates/res/layout
+    [Small and Medium Native Ad Templates](https://github.com/freestarcapital/SDK_documentation_Android/tree/master/Native-Ads-Templates/res/layout)
     
   - Updated Nimbus and Prebid adapter with Identity support
 
