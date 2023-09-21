@@ -1,3 +1,11 @@
+## 9/21/2023
+  - Core SDK 5.2.0
+    - Freestar Identity 
+    - Updated USPrivacy String (CCPA) Support
+  - Multiple Adapters Updated
+    - Nimbus Adapter Memory Fixes
+      - implementation 'com.freestar.android.ads.nimbus:freestar-nimbus-adapter:2.10.0.2' 
+
 ## 8/19/2023
   - Core SDK 5.1.8
     - Some minor changes to Freestar small and medium Native Ad templates
