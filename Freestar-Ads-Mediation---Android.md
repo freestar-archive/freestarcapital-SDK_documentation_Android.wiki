@@ -122,10 +122,10 @@ dependencies {
     implementation 'androidx.lifecycle:lifecycle-runtime:2.5.1'
     implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
 
-    //Freestar Ad Quality
+    //Freestar Ad Quality (optional)
     implementation 'com.freestar.android.ads.quality:quality:5.0.3.2'
 
-    //Freestar Identity
+    //Freestar Identity (optional)
     implementation 'com.freestar.android.ads.identity:identity:2.0.6'
     implementation 'com.liveramp:ats:v2.1.0'
     implementation "androidx.preference:preference-ktx:1.2.0"
@@ -219,12 +219,6 @@ dependencies {
     implementation 'com.smaato.android.sdk:smaato-sdk-banner:22.3.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-interstitial:22.3.1'
     implementation 'com.smaato.android.sdk:smaato-sdk-rewarded-ads:22.3.1'
-
-    //Smaato Bid
-//    implementation 'com.freestar.android.ads.smaatobid:freestar-smaato-bid-adapter-beta:22.3.1.0-beta03'
-//    implementation 'com.smaato.android.sdk:smaato-sdk:22.3.1'
-//    implementation 'com.smaato.android.sdk:smaato-sdk-unified-bidding:22.3.1'
-//    implementation 'com.smaato.android.sdk:smaato-sdk-native:22.3.1'
 
 
     //uncomment if your app is a React Native app
